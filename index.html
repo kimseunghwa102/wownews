@@ -5,6 +5,7 @@
 <meta name="description" content="Daily finance & economy morning briefing · 금융·경제 조간 · 金融・経済 朝刊 · Bản tin tài chính buổi sáng">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="WOW News"><meta name="theme-color" content="#101418">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffd84a'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial' font-weight='900' text-anchor='middle' fill='%23101418'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=IBM+Plex+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -13,10 +14,12 @@
    PICTURE: dateline + market tape + yellow slab holding today's three lines
    COLOUR/TYPE: white / ink #101418, warm yellow #ffd84a only behind the brief, slate; Manrope + IBM Plex Sans KR + Noto Sans JP
    LAYOUT: one 760px column, sticky region tabs, ruled article list; red=up/blue=down (Korean convention) */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--mut:light-dark(#5b6672,#9aa5b1);--line:light-dark(#e3e7eb,#252c34);--soft:light-dark(#f3f5f7,#171d24);--y:#ffd84a;--up:light-dark(#d32f2f,#ff7070);--dn:light-dark(#1764c0,#6eaaff);--fs:16px}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light dark;--bg:#fff;--ink:#101418;--mut:#5b6672;--line:#e3e7eb;--soft:#f3f5f7;--y:#ffd84a;--up:#d32f2f;--dn:#1764c0;--fs:16px}
+@media (prefers-color-scheme:dark){:root{--bg:#101418;--ink:#eef1f4;--mut:#9aa5b1;--line:#252c34;--soft:#171d24;--up:#ff7070;--dn:#6eaaff}}
+:root[data-theme=light]{color-scheme:light;--bg:#fff;--ink:#101418;--mut:#5b6672;--line:#e3e7eb;--soft:#f3f5f7;--up:#d32f2f;--dn:#1764c0}
+:root[data-theme=dark]{color-scheme:dark;--bg:#101418;--ink:#eef1f4;--mut:#9aa5b1;--line:#252c34;--soft:#171d24;--up:#ff7070;--dn:#6eaaff}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs)/1.6 Manrope,"IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs)/1.6 Manrope,"IBM Plex Sans KR",system-ui,sans-serif;overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 [lang=ja]{font-family:"Noto Sans JP","IBM Plex Sans KR",sans-serif}
 .wrap{max-width:760px;margin:0 auto;padding:0 16px}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
@@ -73,7 +76,7 @@ header.top{padding:18px 0 8px}
 .act .on{background:var(--ink);color:var(--bg)}
 .msg{padding:48px 4px;text-align:center;color:var(--mut)}.msg b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
 .foot{padding:28px 0 60px;font-size:12.5px;color:var(--mut);text-align:center}
-.sheet{position:fixed;inset:0;background:rgba(0,0,0,.4);display:none;align-items:flex-end;justify-content:center;z-index:20}
+.sheet{position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(0,0,0,.4);display:none;align-items:flex-end;justify-content:center;z-index:20}
 .sheet.open{display:flex}
 .sheet .in{background:var(--bg);width:100%;max-width:520px;max-height:75vh;overflow:auto;border-radius:18px 18px 0 0;padding:16px}
 .sheet h2{font-size:17px;margin:0 0 10px}
@@ -82,7 +85,7 @@ header.top{padding:18px 0 8px}
 .new{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:999px;padding:0 18px;height:44px;font-weight:700;display:none;z-index:15}
 .lbtn{display:inline-flex;gap:6px;align-items:center;height:36px;padding:0 10px;margin-right:4px;border:1px solid var(--line);border-radius:999px;font-weight:700;font-size:13px;white-space:nowrap}.lbtn svg{width:16px;height:16px;flex:none}
 @media(max-width:520px){.bs{display:none}.brand .tools .ib{min-width:36px}}.lbtn:hover{background:var(--soft)}
-.welcome{position:fixed;inset:0;z-index:30;background:var(--bg);display:none;align-items:center;justify-content:center;padding:24px;overflow:auto}
+.welcome{position:fixed;top:0;right:0;bottom:0;left:0;-webkit-overflow-scrolling:touch;z-index:30;background:var(--bg);display:none;align-items:center;justify-content:center;padding:24px;overflow:auto}
 .welcome.open{display:flex}
 .welcome .box{position:relative;width:100%;max-width:420px;text-align:center}
 .welcome .wx{position:absolute;top:-8px;right:-8px}
@@ -93,6 +96,7 @@ header.top{padding:18px 0 8px}
 .lg button{height:62px;border-radius:14px;border:1.5px solid var(--line);font-size:19px;font-weight:700;display:flex;align-items:center;justify-content:space-between;padding:0 20px;text-align:start}
 .lg button span{font-size:13px;color:var(--mut);font-weight:500}
 .lg button:hover,.lg button[aria-current=true]{border-color:var(--ink)}
+@supports not (aspect-ratio:1){.tools>*+*,.tape>*+*,.tabs .row>*+*,.act>*+*,.chips>*+*{margin-left:6px}.lg>*+*{margin-top:10px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <div class="wrap">
@@ -131,210 +135,490 @@ header.top{padding:18px 0 8px}
  </div>
 </div></div>
 <script>
+if(!Array.prototype.flatMap){Array.prototype.flatMap=function(f,t){return [].concat.apply([],this.map(f,t))}}
 {
-const LI={ko:0,en:1,ja:2,vi:3},LOC={ko:'ko-KR',en:'en-US',ja:'ja-JP',vi:'vi-VN'};
-const T={
- ko:{bsub:'금융·경제 조간',today:'오늘 판',past:'지난 판',pub:t=>t+' 발행',cnt:n=>n+'건',rd:n=>'읽음 '+n,brief:'오늘의 세 줄',all:'전체',saved:'저장',q:'키워드 검색 (예: 금리, 엔화, VinFast)',allrd:'이 화면 모두 읽음',opening:['판을 펼치는 중','잠시만요.'],foot:'매일 오전 5:37(하노이) 자동 발행 · 기사 요약은 AI가 작성 · 원문 링크로 확인하세요',pastEds:'지난 판',newEd:'새 판이 나왔어요 · 보기',hot:'핵심',orig:'원문 ↗',save:'☆ 저장',savedOn:'★ 저장됨',markRead:'읽음 표시',readOn:'✓ 읽음',both:'둘 다',every:'모두',langs:'언어',noRes:'검색 결과가 없어요',noItems:'이 지역 기사가 아직 없어요',savedEmpty:['저장한 기사가 없어요','기사 아래 ☆ 저장을 누르면 여기에 모여요.'],savedT:'저장한 기사',unsave:'저장 해제',notFound:['이 판을 찾을 수 없어요','다른 날짜를 골라 주세요.'],loadFail:['불러오지 못했어요','잠시 후 다시 열어 주세요.'],slow:['연결이 늦어지고 있어요','네트워크를 확인하고 잠시 후 다시 열어 주세요.'],noDb:['뉴스를 불러올 수 없어요','claude.ai에 로그인한 상태에서 열어 주세요.'],noEd:['아직 발행된 판이 없어요','매일 오전 5:37(하노이)에 새 판이 나와요.'],noPast:'아직 지난 판이 없어요',loading:'불러오는 중',prev:'이전 판',next:'다음 판',smaller:'글자 작게',larger:'글자 크게',lang:'한국어'},
- en:{bsub:'Finance & economy morning briefing',today:"Today's edition",past:'Past edition',pub:t=>'Published '+t,cnt:n=>n+' stories',rd:n=>n+' read',brief:'Today in 3 lines',all:'All',saved:'Saved',q:'Search (e.g. rates, yen, VinFast)',allrd:'Mark all on screen as read',opening:['Opening the edition','One moment.'],foot:'Published daily at 5:37 a.m. Hanoi time · Summaries are written by AI — check the original links',pastEds:'Past editions',newEd:'A new edition is out · View',hot:'Top',orig:'Source ↗',save:'☆ Save',savedOn:'★ Saved',markRead:'Mark read',readOn:'✓ Read',both:'Both',every:'All',langs:'Language',noRes:'No matching stories',noItems:'No stories for this region yet',savedEmpty:['No saved stories','Tap ☆ Save under a story to keep it here.'],savedT:'Saved stories',unsave:'Remove',notFound:['Edition not found','Please pick another date.'],loadFail:["Couldn't load",'Please try again in a moment.'],slow:['The connection is slow','Check your network and try again shortly.'],noDb:["Can't load the news",'Open this page while signed in to claude.ai.'],noEd:['No edition yet','A new edition comes out daily at 5:37 a.m. Hanoi time.'],noPast:'No past editions yet',loading:'Loading',prev:'Previous edition',next:'Next edition',smaller:'Smaller text',larger:'Larger text',lang:'EN'},
- ja:{bsub:'金融・経済 朝刊',today:'今日の紙面',past:'過去の紙面',pub:t=>t+' 発行',cnt:n=>n+'件',rd:n=>'既読 '+n,brief:'今日の3行',all:'すべて',saved:'保存',q:'キーワード検索（例：金利、円、VinFast）',allrd:'この画面をすべて既読にする',opening:['紙面を準備中','少々お待ちください。'],foot:'毎朝5:37（ハノイ時間）に自動発行 · 要約はAIが作成 · 原文リンクでご確認ください',pastEds:'過去の紙面',newEd:'新しい紙面が出ました · 見る',hot:'注目',orig:'原文 ↗',save:'☆ 保存',savedOn:'★ 保存済み',markRead:'既読にする',readOn:'✓ 既読',both:'両方',every:'すべて',langs:'言語',noRes:'該当する記事はありません',noItems:'この地域の記事はまだありません',savedEmpty:['保存した記事はありません','記事の下の「☆ 保存」を押すとここに集まります。'],savedT:'保存した記事',unsave:'保存を解除',notFound:['この紙面は見つかりません','別の日付を選んでください。'],loadFail:['読み込めませんでした','しばらくしてから開き直してください。'],slow:['接続に時間がかかっています','ネットワークを確認して、しばらくしてから開き直してください。'],noDb:['ニュースを読み込めません','claude.aiにログインした状態で開いてください。'],noEd:['まだ紙面がありません','毎朝5:37（ハノイ時間）に新しい紙面が出ます。'],noPast:'過去の紙面はまだありません',loading:'読み込み中',prev:'前の紙面',next:'次の紙面',smaller:'文字を小さく',larger:'文字を大きく',lang:'日本語'},
- vi:{bsub:'Bản tin tài chính – kinh tế buổi sáng',today:'Số hôm nay',past:'Số trước',pub:t=>'Phát hành '+t,cnt:n=>n+' tin',rd:n=>'Đã đọc '+n,brief:'Hôm nay trong 3 dòng',all:'Tất cả',saved:'Đã lưu',q:'Tìm kiếm (vd: lãi suất, yên, VinFast)',allrd:'Đánh dấu đã đọc tất cả',opening:['Đang mở bản tin','Chờ một chút.'],foot:'Tự động phát hành lúc 5:37 sáng hằng ngày (giờ Hà Nội) · Tóm tắt do AI viết — hãy kiểm tra bài gốc',pastEds:'Các số trước',newEd:'Đã có số mới · Xem',hot:'Nổi bật',orig:'Bài gốc ↗',save:'☆ Lưu',savedOn:'★ Đã lưu',markRead:'Đánh dấu đã đọc',readOn:'✓ Đã đọc',both:'Cả hai',every:'Tất cả',langs:'Ngôn ngữ',noRes:'Không có kết quả',noItems:'Chưa có tin cho khu vực này',savedEmpty:['Chưa lưu tin nào','Nhấn ☆ Lưu bên dưới bài để lưu tại đây.'],savedT:'Tin đã lưu',unsave:'Bỏ lưu',notFound:['Không tìm thấy số này','Hãy chọn ngày khác.'],loadFail:['Không tải được','Vui lòng thử lại sau ít phút.'],slow:['Kết nối đang chậm','Kiểm tra mạng và thử lại sau.'],noDb:['Không tải được tin','Hãy mở trang khi đã đăng nhập claude.ai.'],noEd:['Chưa có số nào','Số mới phát hành lúc 5:37 sáng hằng ngày (giờ Hà Nội).'],noPast:'Chưa có số trước',loading:'Đang tải',prev:'Số trước',next:'Số sau',smaller:'Chữ nhỏ hơn',larger:'Chữ lớn hơn',lang:'VI'}};
-const SECS=[
- {id:'jp',n:['일본','Japan','日本','Nhật Bản'],t:['일본','Japan','日本','Nhật'],sub:'日本',langs:['ja','en','ko','vi'],c:'#e03131'},
- {id:'west',n:['미국·이스라엘·영국','US · Israel · UK','米国・イスラエル・英国','Mỹ · Israel · Anh'],t:['미·이·영','US·IL·UK','米・イ・英','Mỹ·Israel·Anh'],sub:'US · Israel · UK',langs:['en','ko','ja','vi'],c:'#3b5bdb'},
- {id:'global',n:['글로벌 종합','Global','グローバル','Toàn cầu'],t:['글로벌','Global','世界','Thế giới'],sub:'World',langs:['ko','en','ja','vi'],c:'#0c8599'},
- {id:'vn',n:['베트남','Vietnam','ベトナム','Việt Nam'],t:['베트남','Vietnam','ベトナム','Việt Nam'],sub:'Việt Nam',langs:['ko','en','vi','ja'],c:'#e8590c'},
- {id:'kr',n:['한국','Korea','韓国','Hàn Quốc'],t:['한국','Korea','韓国','Hàn Quốc'],sub:'대한민국',langs:['ko','en','ja','vi'],c:'#5f3dc4'}];
-const CCN={US:['미국','US','米国','Mỹ'],IL:['이스라엘','Israel','イスラエル','Israel'],UK:['영국','UK','英国','Anh'],GB:['영국','UK','英国','Anh'],CN:['중국','China','中国','Trung Quốc'],EU:['유럽','Europe','欧州','Châu Âu'],DE:['독일','Germany','ドイツ','Đức'],FR:['프랑스','France','フランス','Pháp'],IN:['인도','India','インド','Ấn Độ'],JP:['일본','Japan','日本','Nhật Bản'],KR:['한국','Korea','韓国','Hàn Quốc'],VN:['베트남','Vietnam','ベトナム','Việt Nam'],SA:['사우디','Saudi Arabia','サウジアラビア','Ả Rập Xê Út'],AE:['UAE','UAE','UAE','UAE'],RU:['러시아','Russia','ロシア','Nga'],UA:['우크라이나','Ukraine','ウクライナ','Ukraina'],TW:['대만','Taiwan','台湾','Đài Loan'],HK:['홍콩','Hong Kong','香港','Hồng Kông'],SG:['싱가포르','Singapore','シンガポール','Singapore'],ID:['인도네시아','Indonesia','インドネシア','Indonesia'],AU:['호주','Australia','豪州','Úc'],CA:['캐나다','Canada','カナダ','Canada'],BR:['브라질','Brazil','ブラジル','Brazil'],MX:['멕시코','Mexico','メキシコ','Mexico'],CH:['스위스','Switzerland','スイス','Thụy Sĩ'],TR:['튀르키예','Türkiye','トルコ','Thổ Nhĩ Kỳ'],IR:['이란','Iran','イラン','Iran'],GL:['글로벌','Global','世界','Toàn cầu']};
-const TAGS=[['금리','Rates','金利','Lãi suất'],['환율','FX','為替','Tỷ giá'],['증시','Stocks','株式','Chứng khoán'],['실적','Earnings','決算','Kết quả kinh doanh'],['정책','Policy','政策','Chính sách'],['통화정책','Monetary policy','金融政策','Chính sách tiền tệ'],['무역','Trade','貿易','Thương mại'],['부동산','Real estate','不動産','Bất động sản'],['에너지','Energy','エネルギー','Năng lượng'],['원유','Oil','原油','Dầu thô'],['크립토','Crypto','暗号資産','Tiền mã hóa'],['M&A','M&A','M&A','M&A'],['고용','Jobs','雇用','Việc làm'],['기업','Companies','企業','Doanh nghiệp'],['물가','Inflation','物価','Lạm phát'],['경기','Economy','景気','Kinh tế'],['원자재','Commodities','商品市況','Hàng hóa'],['투자','Investment','投資','Đầu tư'],['벤처','Startups','スタートアップ','Khởi nghiệp'],['채권','Bonds','債券','Trái phiếu'],['수출','Exports','輸出','Xuất khẩu'],['전망','Outlook','見通し','Triển vọng'],['인프라','Infrastructure','インフラ','Hạ tầng'],['성장','Growth','成長','Tăng trưởng'],['세제','Tax','税制','Thuế'],['은행','Banks','銀行','Ngân hàng'],['AI','AI','AI','AI']];
-const TAGI={};TAGS.forEach(r=>r.forEach(x=>{TAGI[x]=r}));
-const MK={'코스피':['코스피','KOSPI','KOSPI','KOSPI'],'코스닥':['코스닥','KOSDAQ','KOSDAQ','KOSDAQ'],'닛케이225':['닛케이225','Nikkei 225','日経平均','Nikkei 225'],'S&P500':['S&P500','S&P 500','S&P500','S&P 500'],'나스닥':['나스닥','Nasdaq','ナスダック','Nasdaq'],'美 10년물':['美 10년물','US 10Y','米10年債','TPCP Mỹ 10 năm'],'금':['금','Gold','金','Vàng'],'은':['은','Silver','銀','Bạc'],'비트코인':['비트코인','Bitcoin','ビットコイン','Bitcoin'],'브렌트':['브렌트','Brent','ブレント','Brent'],'달러인덱스':['달러인덱스','Dollar index','ドル指数','Chỉ số USD']};
-const LN={ko:'한',en:'EN',ja:'日本語',vi:'VI'},SHOW={ko:'한국어 요약 보기',en:'Show English summary',ja:'日本語の要約を見る',vi:'Xem tóm tắt tiếng Việt'};
-const norm=ed=>{const e=JSON.parse(JSON.stringify(ed||{})),tr=e.tr||{};for(const k in (e.sections||{}))for(const it of (e.sections[k].items||[])){const t=tr[it.id];if(t){it.title=Object.assign({},t.title,it.title);it.sum=Object.assign({},t.sum,it.sum)}}return e};
-const LS={get(k,d){try{const v=localStorage.getItem('md:'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('md:'+k,JSON.stringify(v))}catch(e){}}};
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const okUrl=u=>typeof u==='string'&&u.startsWith('https://')?u:'';
-const $=id=>document.getElementById(id);
-const navL=(navigator.language||'ko').slice(0,2),ui0=LS.get('ui',null);
-const st={ui:ui0&&T[ui0]?ui0:(T[navL]?navL:'ko'),db:null,uid:null,dates:[],date:null,ed:null,cache:{},follow:true,tab:LS.get('tab','all'),mode:Object.assign({jp:'both',west:'both',global:'both',vn:'both',kr:'both'},LS.get('mode',{})),cc:'all',q:'',read:new Set(),saved:LS.get('saved',[]),fs:LS.get('fs',16),savedRef:null};
-document.documentElement.style.setProperty('--fs',st.fs+'px');
-const L=()=>T[st.ui],ix=()=>LI[st.ui];
-const sname=s=>s.n[ix()],stab=s=>s.t[ix()];
-const ccName=c=>{const r=CCN[c];return r?r[ix()]:c};
-const tagName=t=>{const r=TAGI[t];return r?r[ix()]:t};
-const mkName=k=>{const r=MK[k];return r?r[ix()]:k};
-const pick=(o,l)=>o==null?'':typeof o==='string'?o:(o[l]||o.ko||o.en||'');
-const fmtDate=d=>{const x=new Date(d+'T12:00:00'),loc=LOC[st.ui];let long,short;try{long=x.toLocaleDateString(loc,{month:'long',day:'numeric',weekday:'long'});short=x.toLocaleDateString(loc,{month:'numeric',day:'numeric',weekday:'short'})}catch(e){long=short=d}return {long,short}};
-const fmtAt=a=>{if(!a)return '';const x=new Date(a);if(isNaN(x))return '';return x.toLocaleTimeString(LOC[st.ui],{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Asia/Ho_Chi_Minh'})};
-const items=s=>{const a=st.ed?.sections?.[s]?.items;return Array.isArray(a)?a:[]};
-const key=(s,it,i)=>s+':'+(it.id||i);
-const txt=(o,l)=>o&&typeof o==='object'?(o[l]||''):(typeof o==='string'&&(l==='ko'||l==='ja')?o:'');
-const allKeys=()=>SECS.flatMap(s=>items(s.id).map((it,i)=>key(s.id,it,i)));
-const isSaved=k=>st.saved.some(x=>x.k===k&&x.date===st.date);
-
-function chrome(){
- const t=L();document.documentElement.lang=st.ui;
- $('bsub').textContent=t.bsub;$('langl').textContent=t.lang;$('lang').setAttribute('aria-label',t.langs);
- $('fsd').setAttribute('aria-label',t.smaller);$('fsu').setAttribute('aria-label',t.larger);
- $('prev').setAttribute('aria-label',t.prev);$('next').setAttribute('aria-label',t.next);$('cal').setAttribute('aria-label',t.pastEds);
- $('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);$('allrd').title=t.allrd;$('allrd').setAttribute('aria-label',t.allrd);
- $('foot').textContent=t.foot;$('pastt').textContent=t.pastEds;$('newb').textContent=t.newEd;
- document.querySelectorAll('#lg button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.ui===st.ui)));
-}
-function head(){
- const d=st.date,t=L();
- if(!d){$('dt').innerHTML=esc(t.noEd[0])+'<small>'+esc(t.noEd[1])+'</small>';return}
- const f=fmtDate(d),n=allKeys().length,today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Ho_Chi_Minh'});
- $('dt').innerHTML=esc(f.long)+'<small>'+esc(d===today?t.today:t.past)+(st.ed?' · '+esc(t.pub(fmtAt(st.ed.generated_at)))+' · '+esc(t.cnt(n))+' · '+esc(t.rd(st.read.size)):' · '+esc(t.loading))+'</small>';
- const i=st.dates.findIndex(x=>x.date===d);
- $('prev').disabled=i<0||i>=st.dates.length-1;$('next').disabled=i<=0;
- $('pg').style.width=(n?Math.round(st.read.size/n*100):0)+'%';
-}
-function markets(){
- const m=Array.isArray(st.ed?.markets)?st.ed.markets:[],asof=pick(st.ed?.markets_asof,st.ui);
- $('mk').innerHTML=m.length?'<div class="tape">'+m.map(x=>{const c=String(x.c||''),cl=c.startsWith('+')?'up':c.startsWith('-')||c.startsWith('−')?'dn':'';return '<div class="tk"><span>'+esc(mkName(x.k))+'</span><b>'+esc(x.v)+'</b><em class="'+cl+'">'+esc(c)+'</em></div>'}).join('')+'</div>'+(asof?'<p class="asof">'+esc(asof)+'</p>':''):'';
-}
-function brief(){
- const B=st.ed?.brief||{},b=B[st.ui]||B.ko||B.en,bl=B[st.ui]?st.ui:(B.ko?'ko':'en');
- $('br').innerHTML=Array.isArray(b)&&b.length?'<div class="brief"><h2>'+esc(L().brief)+'</h2><ol lang="'+bl+'">'+b.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol></div>':'';
-}
-function tabs(){
- const t=[{id:'all',lab:L().all,c:''}].concat(SECS.map(s=>({id:s.id,lab:stab(s),c:s.c})),[{id:'saved',lab:L().saved,c:''}]);
- $('tabs').innerHTML=t.map(s=>{
-  let n='',u='';
-  if(s.id==='saved')n=st.saved.length;
-  else{const ks=s.id==='all'?allKeys():items(s.id).map((it,i)=>key(s.id,it,i));n=ks.length;if(ks.some(k=>!st.read.has(k)))u='<i class="u" style="--c:'+(s.c||'var(--up)')+'"></i>'}
-  return '<button class="tab" role="tab" data-t="'+s.id+'" aria-selected="'+(st.tab===s.id)+'">'+u+esc(s.lab)+' <span class="n">'+n+'</span></button>'}).join('');
-}
-const match=(it)=>{if(!st.q)return true;const h=[it.tag,tagName(it.tag),it.src,...Object.values(it.title||{}),...Object.values(it.sum||{})].join(' ').toLowerCase();return st.q.toLowerCase().split(/\s+/).every(w=>h.includes(w))};
-function card(s,it,i){
- const t=L(),k=key(s.id,it,i),rd=st.read.has(k),sv=isSaved(k);
- const m=st.mode[s.id]||'both',all=!s.langs.includes(m);
- const l1=all?s.langs[0]:m,rest=all?s.langs.slice(1):[],inline=rest.length>0;
- const t1=txt(it.title,l1)||txt(it.title,s.langs[0])||'',s1=txt(it.sum,l1)||txt(it.sum,s.langs[0]),u=okUrl(it.url);
- const t2=inline?txt(it.title,rest[0]):'';
- const alt=rest.map(l=>{const x=txt(it.sum,l),tt=l===rest[0]?'':txt(it.title,l);return x||tt?'<details><summary lang="'+l+'">'+SHOW[l]+'</summary>'+(tt?'<p lang="'+l+'"><b>'+esc(tt)+'</b></p>':'')+(x?'<p lang="'+l+'">'+esc(x)+'</p>':'')+'</details>':''}).join('');
- const cc=it.cc&&s.id!=='jp'?'<b>'+esc(ccName(it.cc))+'</b>':'';
- return '<article class="card'+(rd?' rd':'')+(it.imp>=3?' lead':'')+'" data-k="'+esc(k)+'">'
- +'<div class="m">'+(it.imp>=3?'<span class="hot">'+esc(t.hot)+'</span>':'')+cc+(cc&&it.tag?'·':'')+(it.tag?'<span>'+esc(tagName(it.tag))+'</span>':'')+(it.src?'<span>· '+esc(it.src)+'</span>':'')+'</div>'
- +'<h3 lang="'+l1+'">'+esc(t1)+'</h3>'+(t2&&t2!==t1?'<p class="t2" lang="'+rest[0]+'">'+esc(t2)+'</p>':'')
- +(s1?'<p class="s" lang="'+l1+'">'+esc(s1)+'</p>':'')
- +alt
- +'<div class="act">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener" data-a="open">'+esc(t.orig)+'</a>':'')
- +'<button data-a="save" class="'+(sv?'on':'')+'" aria-pressed="'+sv+'">'+esc(sv?t.savedOn:t.save)+'</button>'
- +'<button data-a="read" class="'+(rd?'on':'')+'" aria-pressed="'+rd+'">'+esc(rd?t.readOn:t.markRead)+'</button></div></article>';
-}
-function section(s){
- const t=L();
- let its=items(s.id).map((it,i)=>[it,i]).filter(([it])=>match(it));
- if(s.id==='west'&&st.cc!=='all')its=its.filter(([it])=>(it.cc==='GB'?'UK':it.cc)===st.cc);
- if(st.tab==='all'&&!its.length&&st.q)return '';
- const nm=sname(s);
- let h='<section class="sec" id="s-'+s.id+'"><div class="sh"><h2><span class="dot" style="--c:'+s.c+'"></span>'+esc(nm)+(s.sub!==nm?' <small>'+esc(s.sub)+'</small>':'')+'</h2>';
- if(s.langs.length>1){const m=st.mode[s.id]||'both';h+='<div class="seg" role="group" aria-label="'+esc(t.langs)+'">'+s.langs.map(l=>[l,LN[l]]).concat([['both',s.langs.length>2?t.every:t.both]]).map(([v,l])=>'<button data-mode="'+v+'" data-s="'+s.id+'" aria-pressed="'+(m===v)+'">'+esc(l)+'</button>').join('')+'</div>'}
- h+='</div>';
- if(s.id==='west')h+='<div class="chips">'+[['all',t.all],['US',ccName('US')],['IL',ccName('IL')],['UK',ccName('UK')]].map(([v,l])=>'<button class="chip" data-cc="'+v+'" aria-pressed="'+(st.cc===v)+'">'+esc(l)+'</button>').join('')+'</div>';
- h+=its.length?its.map(([it,i])=>card(s,it,i)).join(''):'<div class="msg">'+esc(st.q?t.noRes:t.noItems)+'</div>';
- return h+'</section>';
-}
-function savedView(){
- const t=L();
- if(!st.saved.length)return '<div class="msg"><b>'+esc(t.savedEmpty[0])+'</b>'+esc(t.savedEmpty[1])+'</div>';
- const list=st.saved.filter(x=>!st.q||(x.t+' '+x.src).toLowerCase().includes(st.q.toLowerCase()));
- return '<section class="sec"><div class="sh"><h2>'+esc(t.savedT)+' <small>'+esc(t.cnt(st.saved.length))+'</small></h2></div>'+list.map(x=>{const u=okUrl(x.url),sc=SECS.find(s=>s.id===String(x.k||'').split(':')[0]);return '<article class="card"><div class="m"><b>'+esc(fmtDate(x.date).short)+'</b><span>· '+esc(sc?stab(sc):(x.sn||''))+'</span><span>· '+esc(x.src||'')+'</span></div><h3>'+esc(x.t)+'</h3><div class="act">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(t.orig)+'</a>':'')+'<button data-a="unsave" data-k="'+esc(x.k)+'" data-d="'+esc(x.date)+'">'+esc(t.unsave)+'</button></div></article>'}).join('')+'</section>';
-}
-function list(){
- if(st.tab==='saved'){$('list').innerHTML=savedView();return}
- if(!st.ed){if(st.date)msg(L().opening);return}
- const ss=st.tab==='all'?SECS:SECS.filter(s=>s.id===st.tab);
- $('list').innerHTML=ss.map(s=>section(s)).join('')||'<div class="msg">'+esc(L().noRes)+'</div>';
-}
-function render(){chrome();head();markets();brief();tabs();list()}
-function msg(p){$('list').innerHTML='<div class="msg"><b>'+esc(p[0])+'</b>'+esc(p[1]||'')+'</div>'}
-
-function saveRead(){LS.set('rd:'+st.date,[...st.read])}
-function setRead(k,v){v?st.read.add(k):st.read.delete(k);saveRead()}
-let saving=Promise.resolve();
-function persistSaved(){LS.set('saved',st.saved);if(st.savedRef){const data={items:st.saved.slice(0,300)};saving=saving.then(()=>st.savedRef.set(data)).catch(()=>{})}}
-function toggleSave(k){
- const i=st.saved.findIndex(x=>x.k===k&&x.date===st.date);
- if(i>=0)st.saved.splice(i,1);
- else{const sid=k.split(':')[0],idx=k.slice(k.indexOf(':')+1);const s=SECS.find(x=>x.id===sid);const it=items(sid).find((x,j)=>String(x.id||j)===idx);if(!it)return;
-  const mm=st.mode[sid],l=s.langs.includes(mm)?mm:s.langs[0];
-  st.saved.unshift({k,date:st.date,sn:stab(s),t:txt(it.title,l)||txt(it.title,s.langs[0])||'',src:it.src||'',url:okUrl(it.url)})}
- persistSaved();
-}
-function setUi(l,fromChooser){
- st.ui=l;LS.set('ui',l);
- if(fromChooser){SECS.forEach(s=>{st.mode[s.id]=s.langs.includes(l)?l:'both'});LS.set('mode',st.mode)}
- $('welcome').classList.remove('open');render();
-}
-function openChooser(first){$('welcome').classList.add('open');$('wclose').style.display=first?'none':'';(document.querySelector('#lg button[aria-current=true]')||document.querySelector('#lg button')).focus()}
-
-async function openDate(d){
- st.date=d;st.read=new Set(LS.get('rd:'+d,[]));
- const latest=st.dates[0]?.date;st.follow=d===latest;$('newb').style.display='none';
- if(st.cache[d]){st.ed=st.cache[d];render();return}
- st.ed=null;render();
- try{const s=await st.db.doc('editions/'+d).get();if(st.date!==d)return;
-  if(s.exists){st.cache[d]=norm(s.data());st.ed=st.cache[d];render()}else msg(L().notFound)}
- catch(e){msg(L().loadFail)}
-}
-function edSheet(){
- const t=L();
- $('eds').innerHTML=st.dates.map(x=>{const f=fmtDate(x.date);return '<button class="ed" data-d="'+esc(x.date)+'" aria-current="'+(x.date===st.date)+'">'+esc(f.long)+'<span>'+esc(x.n?t.cnt(x.n):'')+'</span></button>'}).join('')||'<div class="msg">'+esc(t.noPast)+'</div>';
- $('sheet').classList.add('open');
-}
-
-document.addEventListener('click',e=>{
- const t=e.target.closest('button,a');if(!t)return;
- if(t.dataset.ui){setUi(t.dataset.ui,true);return}
- if(t.dataset.t){st.tab=t.dataset.t;LS.set('tab',st.tab);tabs();list();window.scrollTo({top:$('tabs').closest('nav').offsetTop,behavior:'smooth'});return}
- if(t.dataset.mode){st.mode[t.dataset.s]=t.dataset.mode;LS.set('mode',st.mode);list();return}
- if(t.dataset.cc){st.cc=t.dataset.cc;list();return}
- if(t.dataset.d&&t.classList.contains('ed')){$('sheet').classList.remove('open');openDate(t.dataset.d);return}
- const c=t.closest('.card'),k=c?.dataset.k,a=t.dataset.a;
- if(a==='open'&&k){setRead(k,true);c.classList.add('rd');head();tabs();return}
- if(a==='read'&&k){setRead(k,!st.read.has(k));head();tabs();list();return}
- if(a==='save'&&k){toggleSave(k);tabs();list();return}
- if(a==='unsave'){const i=st.saved.findIndex(x=>x.k===t.dataset.k&&x.date===t.dataset.d);if(i>=0){st.saved.splice(i,1);persistSaved();tabs();list()}return}
-});
-$('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')e.target.classList.remove('open')});
-$('lang').onclick=()=>openChooser(false);
-$('wclose').onclick=()=>$('welcome').classList.remove('open');
-$('cal').onclick=edSheet;
-$('prev').onclick=()=>{const i=st.dates.findIndex(x=>x.date===st.date);if(st.dates[i+1])openDate(st.dates[i+1].date)};
-$('next').onclick=()=>{const i=st.dates.findIndex(x=>x.date===st.date);if(i>0)openDate(st.dates[i-1].date)};
-$('newb').onclick=()=>openDate(st.dates[0].date);
-$('allrd').onclick=()=>{const ss=st.tab==='all'?SECS:SECS.filter(s=>s.id===st.tab);ss.forEach(s=>items(s.id).forEach((it,i)=>{if(match(it))st.read.add(key(s.id,it,i))}));saveRead();head();tabs();list()};
-let qt;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{st.q=e.target.value.trim();list()},150)});
-const fs=d=>{st.fs=Math.max(14,Math.min(21,st.fs+d));LS.set('fs',st.fs);document.documentElement.style.setProperty('--fs',st.fs+'px')};
-$('fsd').onclick=()=>fs(-1);$('fsu').onclick=()=>fs(1);
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('sheet').classList.remove('open');if(LS.get('ui',null))$('welcome').classList.remove('open');return}if(e.target.tagName==='INPUT'||$('welcome').classList.contains('open'))return;if(e.key==='ArrowLeft')$('prev').click();if(e.key==='ArrowRight')$('next').click()});
-render();
-if(!ui0)openChooser(true);
-
-const fdb={doc:p=>{const get=async()=>{try{const r=await fetch('data/'+p+'.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();return{exists:true,data:()=>j,metadata:{fromCache:false}}}catch(e){return{exists:false,data:()=>undefined,metadata:{fromCache:false}}}};return{get,set:async()=>{},onSnapshot(n,e){get().then(n,e);return()=>{}}}},collection:()=>({orderBy:()=>({limit:()=>({get:async()=>({docs:[]})})})})};
-async function boot(){
- const timer=setTimeout(()=>{if(!st.ed&&!st.dates.length)msg(L().slow)},10000);
- let db=fdb;
- if(!db){clearTimeout(timer);msg(L().noDb);return}
- st.db=db;
- st.uid=null;
- if(st.uid){try{st.savedRef=db.doc('data/users/'+st.uid+'/saved');const s=await st.savedRef.get();if(s.exists&&Array.isArray(s.data().items)){st.saved=s.data().items.slice();LS.set('saved',st.saved);tabs();if(st.tab==='saved')list()}}catch(e){st.savedRef=null}}
- db.doc('meta/index').onSnapshot(async s=>{
-  if(s.metadata.fromCache&&!s.exists)return;
-  clearTimeout(timer);
-  let ds=s.exists&&Array.isArray(s.data().editions)?s.data().editions.slice():[];
-  if(!ds.length){try{const q=await db.collection('editions').orderBy('date','desc').limit(30).get();ds=q.docs.map(d=>{const x=norm(d.data());st.cache[x.date]=x;return {date:x.date,n:SECS.reduce((a,sc)=>a+((x.sections?.[sc.id]?.items||[]).length),0),at:x.generated_at}})}catch(e){}}
-  ds=ds.filter(x=>x&&typeof x.date==='string').sort((a,b)=>a.date<b.date?1:-1);
-  const prevLatest=st.dates[0]?.date;st.dates=ds;
-  if(!ds.length){st.date=null;render();msg(L().noEd);return}
-  if(!st.date)openDate(ds[0].date);
-  else if(prevLatest&&ds[0].date!==prevLatest){if(st.follow)openDate(ds[0].date);else $('newb').style.display='block'}
-  else head();
- },e=>{clearTimeout(timer);msg(L().loadFail)});
-}
-boot();
+  let chrome2 = function() {
+    const t = L();
+    document.documentElement.lang = st.ui;
+    $("bsub").textContent = t.bsub;
+    $("langl").textContent = t.lang;
+    $("lang").setAttribute("aria-label", t.langs);
+    $("fsd").setAttribute("aria-label", t.smaller);
+    $("fsu").setAttribute("aria-label", t.larger);
+    $("prev").setAttribute("aria-label", t.prev);
+    $("next").setAttribute("aria-label", t.next);
+    $("cal").setAttribute("aria-label", t.pastEds);
+    $("q").placeholder = t.q;
+    $("q").setAttribute("aria-label", t.q);
+    $("allrd").title = t.allrd;
+    $("allrd").setAttribute("aria-label", t.allrd);
+    $("foot").textContent = t.foot;
+    $("pastt").textContent = t.pastEds;
+    $("newb").textContent = t.newEd;
+    document.querySelectorAll("#lg button").forEach((b) => b.setAttribute("aria-current", String(b.dataset.ui === st.ui)));
+  }, head2 = function() {
+    const d = st.date, t = L();
+    if (!d) {
+      $("dt").innerHTML = esc(t.noEd[0]) + "<small>" + esc(t.noEd[1]) + "</small>";
+      return;
+    }
+    const f = fmtDate(d), n = allKeys().length, today = (/* @__PURE__ */ new Date()).toLocaleDateString("en-CA", { timeZone: "Asia/Ho_Chi_Minh" });
+    $("dt").innerHTML = esc(f.long) + "<small>" + esc(d === today ? t.today : t.past) + (st.ed ? " · " + esc(t.pub(fmtAt(st.ed.generated_at))) + " · " + esc(t.cnt(n)) + " · " + esc(t.rd(st.read.size)) : " · " + esc(t.loading)) + "</small>";
+    const i = st.dates.findIndex((x) => x.date === d);
+    $("prev").disabled = i < 0 || i >= st.dates.length - 1;
+    $("next").disabled = i <= 0;
+    $("pg").style.width = (n ? Math.round(st.read.size / n * 100) : 0) + "%";
+  }, markets2 = function() {
+    var _a, _b;
+    const m = Array.isArray((_a = st.ed) == null ? void 0 : _a.markets) ? st.ed.markets : [], asof = pick((_b = st.ed) == null ? void 0 : _b.markets_asof, st.ui);
+    $("mk").innerHTML = m.length ? '<div class="tape">' + m.map((x) => {
+      const c = String(x.c || ""), cl = c.startsWith("+") ? "up" : c.startsWith("-") || c.startsWith("−") ? "dn" : "";
+      return '<div class="tk"><span>' + esc(mkName(x.k)) + "</span><b>" + esc(x.v) + '</b><em class="' + cl + '">' + esc(c) + "</em></div>";
+    }).join("") + "</div>" + (asof ? '<p class="asof">' + esc(asof) + "</p>" : "") : "";
+  }, brief2 = function() {
+    var _a;
+    const B = ((_a = st.ed) == null ? void 0 : _a.brief) || {}, b = B[st.ui] || B.ko || B.en, bl = B[st.ui] ? st.ui : B.ko ? "ko" : "en";
+    $("br").innerHTML = Array.isArray(b) && b.length ? '<div class="brief"><h2>' + esc(L().brief) + '</h2><ol lang="' + bl + '">' + b.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ol></div>" : "";
+  }, tabs2 = function() {
+    const t = [{ id: "all", lab: L().all, c: "" }].concat(SECS.map((s) => ({ id: s.id, lab: stab(s), c: s.c })), [{ id: "saved", lab: L().saved, c: "" }]);
+    $("tabs").innerHTML = t.map((s) => {
+      let n = "", u = "";
+      if (s.id === "saved") n = st.saved.length;
+      else {
+        const ks = s.id === "all" ? allKeys() : items(s.id).map((it, i) => key(s.id, it, i));
+        n = ks.length;
+        if (ks.some((k) => !st.read.has(k))) u = '<i class="u" style="--c:' + (s.c || "var(--up)") + '"></i>';
+      }
+      return '<button class="tab" role="tab" data-t="' + s.id + '" aria-selected="' + (st.tab === s.id) + '">' + u + esc(s.lab) + ' <span class="n">' + n + "</span></button>";
+    }).join("");
+  }, card2 = function(s, it, i) {
+    const t = L(), k = key(s.id, it, i), rd = st.read.has(k), sv = isSaved(k);
+    const m = st.mode[s.id] || "both", all = !s.langs.includes(m);
+    const l1 = all ? s.langs[0] : m, rest = all ? s.langs.slice(1) : [], inline = rest.length > 0;
+    const t1 = txt(it.title, l1) || txt(it.title, s.langs[0]) || "", s1 = txt(it.sum, l1) || txt(it.sum, s.langs[0]), u = okUrl(it.url);
+    const t2 = inline ? txt(it.title, rest[0]) : "";
+    const alt = rest.map((l) => {
+      const x = txt(it.sum, l), tt = l === rest[0] ? "" : txt(it.title, l);
+      return x || tt ? '<details><summary lang="' + l + '">' + SHOW[l] + "</summary>" + (tt ? '<p lang="' + l + '"><b>' + esc(tt) + "</b></p>" : "") + (x ? '<p lang="' + l + '">' + esc(x) + "</p>" : "") + "</details>" : "";
+    }).join("");
+    const cc = it.cc && s.id !== "jp" ? "<b>" + esc(ccName(it.cc)) + "</b>" : "";
+    return '<article class="card' + (rd ? " rd" : "") + (it.imp >= 3 ? " lead" : "") + '" data-k="' + esc(k) + '"><div class="m">' + (it.imp >= 3 ? '<span class="hot">' + esc(t.hot) + "</span>" : "") + cc + (cc && it.tag ? "·" : "") + (it.tag ? "<span>" + esc(tagName(it.tag)) + "</span>" : "") + (it.src ? "<span>· " + esc(it.src) + "</span>" : "") + '</div><h3 lang="' + l1 + '">' + esc(t1) + "</h3>" + (t2 && t2 !== t1 ? '<p class="t2" lang="' + rest[0] + '">' + esc(t2) + "</p>" : "") + (s1 ? '<p class="s" lang="' + l1 + '">' + esc(s1) + "</p>" : "") + alt + '<div class="act">' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener" data-a="open">' + esc(t.orig) + "</a>" : "") + '<button data-a="save" class="' + (sv ? "on" : "") + '" aria-pressed="' + sv + '">' + esc(sv ? t.savedOn : t.save) + '</button><button data-a="read" class="' + (rd ? "on" : "") + '" aria-pressed="' + rd + '">' + esc(rd ? t.readOn : t.markRead) + "</button></div></article>";
+  }, section2 = function(s) {
+    const t = L();
+    let its = items(s.id).map((it, i) => [it, i]).filter(([it]) => match(it));
+    if (s.id === "west" && st.cc !== "all") its = its.filter(([it]) => (it.cc === "GB" ? "UK" : it.cc) === st.cc);
+    if (st.tab === "all" && !its.length && st.q) return "";
+    const nm = sname(s);
+    let h = '<section class="sec" id="s-' + s.id + '"><div class="sh"><h2><span class="dot" style="--c:' + s.c + '"></span>' + esc(nm) + (s.sub !== nm ? " <small>" + esc(s.sub) + "</small>" : "") + "</h2>";
+    if (s.langs.length > 1) {
+      const m = st.mode[s.id] || "both";
+      h += '<div class="seg" role="group" aria-label="' + esc(t.langs) + '">' + s.langs.map((l) => [l, LN[l]]).concat([["both", s.langs.length > 2 ? t.every : t.both]]).map(([v, l]) => '<button data-mode="' + v + '" data-s="' + s.id + '" aria-pressed="' + (m === v) + '">' + esc(l) + "</button>").join("") + "</div>";
+    }
+    h += "</div>";
+    if (s.id === "west") h += '<div class="chips">' + [["all", t.all], ["US", ccName("US")], ["IL", ccName("IL")], ["UK", ccName("UK")]].map(([v, l]) => '<button class="chip" data-cc="' + v + '" aria-pressed="' + (st.cc === v) + '">' + esc(l) + "</button>").join("") + "</div>";
+    h += its.length ? its.map(([it, i]) => card2(s, it, i)).join("") : '<div class="msg">' + esc(st.q ? t.noRes : t.noItems) + "</div>";
+    return h + "</section>";
+  }, savedView2 = function() {
+    const t = L();
+    if (!st.saved.length) return '<div class="msg"><b>' + esc(t.savedEmpty[0]) + "</b>" + esc(t.savedEmpty[1]) + "</div>";
+    const list3 = st.saved.filter((x) => !st.q || (x.t + " " + x.src).toLowerCase().includes(st.q.toLowerCase()));
+    return '<section class="sec"><div class="sh"><h2>' + esc(t.savedT) + " <small>" + esc(t.cnt(st.saved.length)) + "</small></h2></div>" + list3.map((x) => {
+      const u = okUrl(x.url), sc = SECS.find((s) => s.id === String(x.k || "").split(":")[0]);
+      return '<article class="card"><div class="m"><b>' + esc(fmtDate(x.date).short) + "</b><span>· " + esc(sc ? stab(sc) : x.sn || "") + "</span><span>· " + esc(x.src || "") + "</span></div><h3>" + esc(x.t) + '</h3><div class="act">' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(t.orig) + "</a>" : "") + '<button data-a="unsave" data-k="' + esc(x.k) + '" data-d="' + esc(x.date) + '">' + esc(t.unsave) + "</button></div></article>";
+    }).join("") + "</section>";
+  }, list2 = function() {
+    if (st.tab === "saved") {
+      $("list").innerHTML = savedView2();
+      return;
+    }
+    if (!st.ed) {
+      if (st.date) msg2(L().opening);
+      return;
+    }
+    const ss = st.tab === "all" ? SECS : SECS.filter((s) => s.id === st.tab);
+    $("list").innerHTML = ss.map((s) => section2(s)).join("") || '<div class="msg">' + esc(L().noRes) + "</div>";
+  }, render2 = function() {
+    chrome2();
+    head2();
+    markets2();
+    brief2();
+    tabs2();
+    list2();
+  }, msg2 = function(p) {
+    $("list").innerHTML = '<div class="msg"><b>' + esc(p[0]) + "</b>" + esc(p[1] || "") + "</div>";
+  }, saveRead2 = function() {
+    LS.set("rd:" + st.date, [...st.read]);
+  }, setRead2 = function(k, v) {
+    v ? st.read.add(k) : st.read.delete(k);
+    saveRead2();
+  }, persistSaved2 = function() {
+    LS.set("saved", st.saved);
+    if (st.savedRef) {
+      const data = { items: st.saved.slice(0, 300) };
+      saving = saving.then(() => st.savedRef.set(data)).catch(() => {
+      });
+    }
+  }, toggleSave2 = function(k) {
+    const i = st.saved.findIndex((x) => x.k === k && x.date === st.date);
+    if (i >= 0) st.saved.splice(i, 1);
+    else {
+      const sid = k.split(":")[0], idx = k.slice(k.indexOf(":") + 1);
+      const s = SECS.find((x) => x.id === sid);
+      const it = items(sid).find((x, j) => String(x.id || j) === idx);
+      if (!it) return;
+      const mm = st.mode[sid], l = s.langs.includes(mm) ? mm : s.langs[0];
+      st.saved.unshift({ k, date: st.date, sn: stab(s), t: txt(it.title, l) || txt(it.title, s.langs[0]) || "", src: it.src || "", url: okUrl(it.url) });
+    }
+    persistSaved2();
+  }, setUi2 = function(l, fromChooser) {
+    st.ui = l;
+    LS.set("ui", l);
+    if (fromChooser) {
+      SECS.forEach((s) => {
+        st.mode[s.id] = s.langs.includes(l) ? l : "both";
+      });
+      LS.set("mode", st.mode);
+    }
+    $("welcome").classList.remove("open");
+    render2();
+  }, openChooser2 = function(first) {
+    $("welcome").classList.add("open");
+    $("wclose").style.display = first ? "none" : "";
+    (document.querySelector("#lg button[aria-current=true]") || document.querySelector("#lg button")).focus();
+  }, edSheet2 = function() {
+    const t = L();
+    $("eds").innerHTML = st.dates.map((x) => {
+      const f = fmtDate(x.date);
+      return '<button class="ed" data-d="' + esc(x.date) + '" aria-current="' + (x.date === st.date) + '">' + esc(f.long) + "<span>" + esc(x.n ? t.cnt(x.n) : "") + "</span></button>";
+    }).join("") || '<div class="msg">' + esc(t.noPast) + "</div>";
+    $("sheet").classList.add("open");
+  };
+  var chrome = chrome2, head = head2, markets = markets2, brief = brief2, tabs = tabs2, card = card2, section = section2, savedView = savedView2, list = list2, render = render2, msg = msg2, saveRead = saveRead2, setRead = setRead2, persistSaved = persistSaved2, toggleSave = toggleSave2, setUi = setUi2, openChooser = openChooser2, edSheet = edSheet2;
+  const LI = { ko: 0, en: 1, ja: 2, vi: 3 }, LOC = { ko: "ko-KR", en: "en-US", ja: "ja-JP", vi: "vi-VN" };
+  const T = {
+    ko: { bsub: "금융·경제 조간", today: "오늘 판", past: "지난 판", pub: (t) => t + " 발행", cnt: (n) => n + "건", rd: (n) => "읽음 " + n, brief: "오늘의 세 줄", all: "전체", saved: "저장", q: "키워드 검색 (예: 금리, 엔화, VinFast)", allrd: "이 화면 모두 읽음", opening: ["판을 펼치는 중", "잠시만요."], foot: "매일 오전 5:37(하노이) 자동 발행 · 기사 요약은 AI가 작성 · 원문 링크로 확인하세요", pastEds: "지난 판", newEd: "새 판이 나왔어요 · 보기", hot: "핵심", orig: "원문 ↗", save: "☆ 저장", savedOn: "★ 저장됨", markRead: "읽음 표시", readOn: "✓ 읽음", both: "둘 다", every: "모두", langs: "언어", noRes: "검색 결과가 없어요", noItems: "이 지역 기사가 아직 없어요", savedEmpty: ["저장한 기사가 없어요", "기사 아래 ☆ 저장을 누르면 여기에 모여요."], savedT: "저장한 기사", unsave: "저장 해제", notFound: ["이 판을 찾을 수 없어요", "다른 날짜를 골라 주세요."], loadFail: ["불러오지 못했어요", "잠시 후 다시 열어 주세요."], slow: ["연결이 늦어지고 있어요", "네트워크를 확인하고 잠시 후 다시 열어 주세요."], noDb: ["뉴스를 불러올 수 없어요", "claude.ai에 로그인한 상태에서 열어 주세요."], noEd: ["아직 발행된 판이 없어요", "매일 오전 5:37(하노이)에 새 판이 나와요."], noPast: "아직 지난 판이 없어요", loading: "불러오는 중", prev: "이전 판", next: "다음 판", smaller: "글자 작게", larger: "글자 크게", lang: "한국어" },
+    en: { bsub: "Finance & economy morning briefing", today: "Today's edition", past: "Past edition", pub: (t) => "Published " + t, cnt: (n) => n + " stories", rd: (n) => n + " read", brief: "Today in 3 lines", all: "All", saved: "Saved", q: "Search (e.g. rates, yen, VinFast)", allrd: "Mark all on screen as read", opening: ["Opening the edition", "One moment."], foot: "Published daily at 5:37 a.m. Hanoi time · Summaries are written by AI — check the original links", pastEds: "Past editions", newEd: "A new edition is out · View", hot: "Top", orig: "Source ↗", save: "☆ Save", savedOn: "★ Saved", markRead: "Mark read", readOn: "✓ Read", both: "Both", every: "All", langs: "Language", noRes: "No matching stories", noItems: "No stories for this region yet", savedEmpty: ["No saved stories", "Tap ☆ Save under a story to keep it here."], savedT: "Saved stories", unsave: "Remove", notFound: ["Edition not found", "Please pick another date."], loadFail: ["Couldn't load", "Please try again in a moment."], slow: ["The connection is slow", "Check your network and try again shortly."], noDb: ["Can't load the news", "Open this page while signed in to claude.ai."], noEd: ["No edition yet", "A new edition comes out daily at 5:37 a.m. Hanoi time."], noPast: "No past editions yet", loading: "Loading", prev: "Previous edition", next: "Next edition", smaller: "Smaller text", larger: "Larger text", lang: "EN" },
+    ja: { bsub: "金融・経済 朝刊", today: "今日の紙面", past: "過去の紙面", pub: (t) => t + " 発行", cnt: (n) => n + "件", rd: (n) => "既読 " + n, brief: "今日の3行", all: "すべて", saved: "保存", q: "キーワード検索（例：金利、円、VinFast）", allrd: "この画面をすべて既読にする", opening: ["紙面を準備中", "少々お待ちください。"], foot: "毎朝5:37（ハノイ時間）に自動発行 · 要約はAIが作成 · 原文リンクでご確認ください", pastEds: "過去の紙面", newEd: "新しい紙面が出ました · 見る", hot: "注目", orig: "原文 ↗", save: "☆ 保存", savedOn: "★ 保存済み", markRead: "既読にする", readOn: "✓ 既読", both: "両方", every: "すべて", langs: "言語", noRes: "該当する記事はありません", noItems: "この地域の記事はまだありません", savedEmpty: ["保存した記事はありません", "記事の下の「☆ 保存」を押すとここに集まります。"], savedT: "保存した記事", unsave: "保存を解除", notFound: ["この紙面は見つかりません", "別の日付を選んでください。"], loadFail: ["読み込めませんでした", "しばらくしてから開き直してください。"], slow: ["接続に時間がかかっています", "ネットワークを確認して、しばらくしてから開き直してください。"], noDb: ["ニュースを読み込めません", "claude.aiにログインした状態で開いてください。"], noEd: ["まだ紙面がありません", "毎朝5:37（ハノイ時間）に新しい紙面が出ます。"], noPast: "過去の紙面はまだありません", loading: "読み込み中", prev: "前の紙面", next: "次の紙面", smaller: "文字を小さく", larger: "文字を大きく", lang: "日本語" },
+    vi: { bsub: "Bản tin tài chính – kinh tế buổi sáng", today: "Số hôm nay", past: "Số trước", pub: (t) => "Phát hành " + t, cnt: (n) => n + " tin", rd: (n) => "Đã đọc " + n, brief: "Hôm nay trong 3 dòng", all: "Tất cả", saved: "Đã lưu", q: "Tìm kiếm (vd: lãi suất, yên, VinFast)", allrd: "Đánh dấu đã đọc tất cả", opening: ["Đang mở bản tin", "Chờ một chút."], foot: "Tự động phát hành lúc 5:37 sáng hằng ngày (giờ Hà Nội) · Tóm tắt do AI viết — hãy kiểm tra bài gốc", pastEds: "Các số trước", newEd: "Đã có số mới · Xem", hot: "Nổi bật", orig: "Bài gốc ↗", save: "☆ Lưu", savedOn: "★ Đã lưu", markRead: "Đánh dấu đã đọc", readOn: "✓ Đã đọc", both: "Cả hai", every: "Tất cả", langs: "Ngôn ngữ", noRes: "Không có kết quả", noItems: "Chưa có tin cho khu vực này", savedEmpty: ["Chưa lưu tin nào", "Nhấn ☆ Lưu bên dưới bài để lưu tại đây."], savedT: "Tin đã lưu", unsave: "Bỏ lưu", notFound: ["Không tìm thấy số này", "Hãy chọn ngày khác."], loadFail: ["Không tải được", "Vui lòng thử lại sau ít phút."], slow: ["Kết nối đang chậm", "Kiểm tra mạng và thử lại sau."], noDb: ["Không tải được tin", "Hãy mở trang khi đã đăng nhập claude.ai."], noEd: ["Chưa có số nào", "Số mới phát hành lúc 5:37 sáng hằng ngày (giờ Hà Nội)."], noPast: "Chưa có số trước", loading: "Đang tải", prev: "Số trước", next: "Số sau", smaller: "Chữ nhỏ hơn", larger: "Chữ lớn hơn", lang: "VI" }
+  };
+  const SECS = [
+    { id: "jp", n: ["일본", "Japan", "日本", "Nhật Bản"], t: ["일본", "Japan", "日本", "Nhật"], sub: "日本", langs: ["ja", "en", "ko", "vi"], c: "#e03131" },
+    { id: "west", n: ["미국·이스라엘·영국", "US · Israel · UK", "米国・イスラエル・英国", "Mỹ · Israel · Anh"], t: ["미·이·영", "US·IL·UK", "米・イ・英", "Mỹ·Israel·Anh"], sub: "US · Israel · UK", langs: ["en", "ko", "ja", "vi"], c: "#3b5bdb" },
+    { id: "global", n: ["글로벌 종합", "Global", "グローバル", "Toàn cầu"], t: ["글로벌", "Global", "世界", "Thế giới"], sub: "World", langs: ["ko", "en", "ja", "vi"], c: "#0c8599" },
+    { id: "vn", n: ["베트남", "Vietnam", "ベトナム", "Việt Nam"], t: ["베트남", "Vietnam", "ベトナム", "Việt Nam"], sub: "Việt Nam", langs: ["ko", "en", "vi", "ja"], c: "#e8590c" },
+    { id: "kr", n: ["한국", "Korea", "韓国", "Hàn Quốc"], t: ["한국", "Korea", "韓国", "Hàn Quốc"], sub: "대한민국", langs: ["ko", "en", "ja", "vi"], c: "#5f3dc4" }
+  ];
+  const CCN = { US: ["미국", "US", "米国", "Mỹ"], IL: ["이스라엘", "Israel", "イスラエル", "Israel"], UK: ["영국", "UK", "英国", "Anh"], GB: ["영국", "UK", "英国", "Anh"], CN: ["중국", "China", "中国", "Trung Quốc"], EU: ["유럽", "Europe", "欧州", "Châu Âu"], DE: ["독일", "Germany", "ドイツ", "Đức"], FR: ["프랑스", "France", "フランス", "Pháp"], IN: ["인도", "India", "インド", "Ấn Độ"], JP: ["일본", "Japan", "日本", "Nhật Bản"], KR: ["한국", "Korea", "韓国", "Hàn Quốc"], VN: ["베트남", "Vietnam", "ベトナム", "Việt Nam"], SA: ["사우디", "Saudi Arabia", "サウジアラビア", "Ả Rập Xê Út"], AE: ["UAE", "UAE", "UAE", "UAE"], RU: ["러시아", "Russia", "ロシア", "Nga"], UA: ["우크라이나", "Ukraine", "ウクライナ", "Ukraina"], TW: ["대만", "Taiwan", "台湾", "Đài Loan"], HK: ["홍콩", "Hong Kong", "香港", "Hồng Kông"], SG: ["싱가포르", "Singapore", "シンガポール", "Singapore"], ID: ["인도네시아", "Indonesia", "インドネシア", "Indonesia"], AU: ["호주", "Australia", "豪州", "Úc"], CA: ["캐나다", "Canada", "カナダ", "Canada"], BR: ["브라질", "Brazil", "ブラジル", "Brazil"], MX: ["멕시코", "Mexico", "メキシコ", "Mexico"], CH: ["스위스", "Switzerland", "スイス", "Thụy Sĩ"], TR: ["튀르키예", "Türkiye", "トルコ", "Thổ Nhĩ Kỳ"], IR: ["이란", "Iran", "イラン", "Iran"], GL: ["글로벌", "Global", "世界", "Toàn cầu"] };
+  const TAGS = [["금리", "Rates", "金利", "Lãi suất"], ["환율", "FX", "為替", "Tỷ giá"], ["증시", "Stocks", "株式", "Chứng khoán"], ["실적", "Earnings", "決算", "Kết quả kinh doanh"], ["정책", "Policy", "政策", "Chính sách"], ["통화정책", "Monetary policy", "金融政策", "Chính sách tiền tệ"], ["무역", "Trade", "貿易", "Thương mại"], ["부동산", "Real estate", "不動産", "Bất động sản"], ["에너지", "Energy", "エネルギー", "Năng lượng"], ["원유", "Oil", "原油", "Dầu thô"], ["크립토", "Crypto", "暗号資産", "Tiền mã hóa"], ["M&A", "M&A", "M&A", "M&A"], ["고용", "Jobs", "雇用", "Việc làm"], ["기업", "Companies", "企業", "Doanh nghiệp"], ["물가", "Inflation", "物価", "Lạm phát"], ["경기", "Economy", "景気", "Kinh tế"], ["원자재", "Commodities", "商品市況", "Hàng hóa"], ["투자", "Investment", "投資", "Đầu tư"], ["벤처", "Startups", "スタートアップ", "Khởi nghiệp"], ["채권", "Bonds", "債券", "Trái phiếu"], ["수출", "Exports", "輸出", "Xuất khẩu"], ["전망", "Outlook", "見通し", "Triển vọng"], ["인프라", "Infrastructure", "インフラ", "Hạ tầng"], ["성장", "Growth", "成長", "Tăng trưởng"], ["세제", "Tax", "税制", "Thuế"], ["은행", "Banks", "銀行", "Ngân hàng"], ["AI", "AI", "AI", "AI"]];
+  const TAGI = {};
+  TAGS.forEach((r) => r.forEach((x) => {
+    TAGI[x] = r;
+  }));
+  const MK = { "코스피": ["코스피", "KOSPI", "KOSPI", "KOSPI"], "코스닥": ["코스닥", "KOSDAQ", "KOSDAQ", "KOSDAQ"], "닛케이225": ["닛케이225", "Nikkei 225", "日経平均", "Nikkei 225"], "S&P500": ["S&P500", "S&P 500", "S&P500", "S&P 500"], "나스닥": ["나스닥", "Nasdaq", "ナスダック", "Nasdaq"], "美 10년물": ["美 10년물", "US 10Y", "米10年債", "TPCP Mỹ 10 năm"], "금": ["금", "Gold", "金", "Vàng"], "은": ["은", "Silver", "銀", "Bạc"], "비트코인": ["비트코인", "Bitcoin", "ビットコイン", "Bitcoin"], "브렌트": ["브렌트", "Brent", "ブレント", "Brent"], "달러인덱스": ["달러인덱스", "Dollar index", "ドル指数", "Chỉ số USD"] };
+  const LN = { ko: "한", en: "EN", ja: "日本語", vi: "VI" }, SHOW = { ko: "한국어 요약 보기", en: "Show English summary", ja: "日本語の要約を見る", vi: "Xem tóm tắt tiếng Việt" };
+  const norm = (ed) => {
+    const e = JSON.parse(JSON.stringify(ed || {})), tr = e.tr || {};
+    for (const k in e.sections || {}) for (const it of e.sections[k].items || []) {
+      const t = tr[it.id];
+      if (t) {
+        it.title = Object.assign({}, t.title, it.title);
+        it.sum = Object.assign({}, t.sum, it.sum);
+      }
+    }
+    return e;
+  };
+  const LS = { get(k, d) {
+    try {
+      const v = localStorage.getItem("md:" + k);
+      return v == null ? d : JSON.parse(v);
+    } catch (e) {
+      return d;
+    }
+  }, set(k, v) {
+    try {
+      localStorage.setItem("md:" + k, JSON.stringify(v));
+    } catch (e) {
+    }
+  } };
+  const esc = (s) => String(s != null ? s : "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  const okUrl = (u) => typeof u === "string" && u.startsWith("https://") ? u : "";
+  const $ = (id) => document.getElementById(id);
+  const navL = (navigator.language || "ko").slice(0, 2), ui0 = LS.get("ui", null);
+  const st = { ui: ui0 && T[ui0] ? ui0 : T[navL] ? navL : "ko", db: null, uid: null, dates: [], date: null, ed: null, cache: {}, follow: true, tab: LS.get("tab", "all"), mode: Object.assign({ jp: "both", west: "both", global: "both", vn: "both", kr: "both" }, LS.get("mode", {})), cc: "all", q: "", read: /* @__PURE__ */ new Set(), saved: LS.get("saved", []), fs: LS.get("fs", 16), savedRef: null };
+  document.documentElement.style.setProperty("--fs", st.fs + "px");
+  const L = () => T[st.ui], ix = () => LI[st.ui];
+  const sname = (s) => s.n[ix()], stab = (s) => s.t[ix()];
+  const ccName = (c) => {
+    const r = CCN[c];
+    return r ? r[ix()] : c;
+  };
+  const tagName = (t) => {
+    const r = TAGI[t];
+    return r ? r[ix()] : t;
+  };
+  const mkName = (k) => {
+    const r = MK[k];
+    return r ? r[ix()] : k;
+  };
+  const pick = (o, l) => o == null ? "" : typeof o === "string" ? o : o[l] || o.ko || o.en || "";
+  const fmtDate = (d) => {
+    const x = /* @__PURE__ */ new Date(d + "T12:00:00"), loc = LOC[st.ui];
+    let long, short;
+    try {
+      long = x.toLocaleDateString(loc, { month: "long", day: "numeric", weekday: "long" });
+      short = x.toLocaleDateString(loc, { month: "numeric", day: "numeric", weekday: "short" });
+    } catch (e) {
+      long = short = d;
+    }
+    return { long, short };
+  };
+  const fmtAt = (a) => {
+    if (!a) return "";
+    const x = new Date(a);
+    if (isNaN(x)) return "";
+    return x.toLocaleTimeString(LOC[st.ui], { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Asia/Ho_Chi_Minh" });
+  };
+  const items = (s) => {
+    var _a, _b, _c;
+    const a = (_c = (_b = (_a = st.ed) == null ? void 0 : _a.sections) == null ? void 0 : _b[s]) == null ? void 0 : _c.items;
+    return Array.isArray(a) ? a : [];
+  };
+  const key = (s, it, i) => s + ":" + (it.id || i);
+  const txt = (o, l) => o && typeof o === "object" ? o[l] || "" : typeof o === "string" && (l === "ko" || l === "ja") ? o : "";
+  const allKeys = () => SECS.flatMap((s) => items(s.id).map((it, i) => key(s.id, it, i)));
+  const isSaved = (k) => st.saved.some((x) => x.k === k && x.date === st.date);
+  const match = (it) => {
+    if (!st.q) return true;
+    const h = [it.tag, tagName(it.tag), it.src, ...Object.values(it.title || {}), ...Object.values(it.sum || {})].join(" ").toLowerCase();
+    return st.q.toLowerCase().split(/\s+/).every((w) => h.includes(w));
+  };
+  let saving = Promise.resolve();
+  async function openDate(d) {
+    var _a;
+    st.date = d;
+    st.read = new Set(LS.get("rd:" + d, []));
+    const latest = (_a = st.dates[0]) == null ? void 0 : _a.date;
+    st.follow = d === latest;
+    $("newb").style.display = "none";
+    if (st.cache[d]) {
+      st.ed = st.cache[d];
+      render2();
+      return;
+    }
+    st.ed = null;
+    render2();
+    try {
+      const s = await st.db.doc("editions/" + d).get();
+      if (st.date !== d) return;
+      if (s.exists) {
+        st.cache[d] = norm(s.data());
+        st.ed = st.cache[d];
+        render2();
+      } else msg2(L().notFound);
+    } catch (e) {
+      msg2(L().loadFail);
+    }
+  }
+  document.addEventListener("click", (e) => {
+    const t = e.target.closest("button,a");
+    if (!t) return;
+    if (t.dataset.ui) {
+      setUi2(t.dataset.ui, true);
+      return;
+    }
+    if (t.dataset.t) {
+      st.tab = t.dataset.t;
+      LS.set("tab", st.tab);
+      tabs2();
+      list2();
+      window.scrollTo({ top: $("tabs").closest("nav").offsetTop, behavior: "smooth" });
+      return;
+    }
+    if (t.dataset.mode) {
+      st.mode[t.dataset.s] = t.dataset.mode;
+      LS.set("mode", st.mode);
+      list2();
+      return;
+    }
+    if (t.dataset.cc) {
+      st.cc = t.dataset.cc;
+      list2();
+      return;
+    }
+    if (t.dataset.d && t.classList.contains("ed")) {
+      $("sheet").classList.remove("open");
+      openDate(t.dataset.d);
+      return;
+    }
+    const c = t.closest(".card"), k = c == null ? void 0 : c.dataset.k, a = t.dataset.a;
+    if (a === "open" && k) {
+      setRead2(k, true);
+      c.classList.add("rd");
+      head2();
+      tabs2();
+      return;
+    }
+    if (a === "read" && k) {
+      setRead2(k, !st.read.has(k));
+      head2();
+      tabs2();
+      list2();
+      return;
+    }
+    if (a === "save" && k) {
+      toggleSave2(k);
+      tabs2();
+      list2();
+      return;
+    }
+    if (a === "unsave") {
+      const i = st.saved.findIndex((x) => x.k === t.dataset.k && x.date === t.dataset.d);
+      if (i >= 0) {
+        st.saved.splice(i, 1);
+        persistSaved2();
+        tabs2();
+        list2();
+      }
+      return;
+    }
+  });
+  $("sheet").addEventListener("click", (e) => {
+    if (e.target.id === "sheet") e.target.classList.remove("open");
+  });
+  $("lang").onclick = () => openChooser2(false);
+  $("wclose").onclick = () => $("welcome").classList.remove("open");
+  $("cal").onclick = edSheet2;
+  $("prev").onclick = () => {
+    const i = st.dates.findIndex((x) => x.date === st.date);
+    if (st.dates[i + 1]) openDate(st.dates[i + 1].date);
+  };
+  $("next").onclick = () => {
+    const i = st.dates.findIndex((x) => x.date === st.date);
+    if (i > 0) openDate(st.dates[i - 1].date);
+  };
+  $("newb").onclick = () => openDate(st.dates[0].date);
+  $("allrd").onclick = () => {
+    const ss = st.tab === "all" ? SECS : SECS.filter((s) => s.id === st.tab);
+    ss.forEach((s) => items(s.id).forEach((it, i) => {
+      if (match(it)) st.read.add(key(s.id, it, i));
+    }));
+    saveRead2();
+    head2();
+    tabs2();
+    list2();
+  };
+  let qt;
+  $("q").addEventListener("input", (e) => {
+    clearTimeout(qt);
+    qt = setTimeout(() => {
+      st.q = e.target.value.trim();
+      list2();
+    }, 150);
+  });
+  const fs = (d) => {
+    st.fs = Math.max(14, Math.min(21, st.fs + d));
+    LS.set("fs", st.fs);
+    document.documentElement.style.setProperty("--fs", st.fs + "px");
+  };
+  $("fsd").onclick = () => fs(-1);
+  $("fsu").onclick = () => fs(1);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      $("sheet").classList.remove("open");
+      if (LS.get("ui", null)) $("welcome").classList.remove("open");
+      return;
+    }
+    if (e.target.tagName === "INPUT" || $("welcome").classList.contains("open")) return;
+    if (e.key === "ArrowLeft") $("prev").click();
+    if (e.key === "ArrowRight") $("next").click();
+  });
+  render2();
+  if (!ui0) openChooser2(true);
+  const fdb = { doc: (p) => {
+    const get = async () => {
+      try {
+        const r = await fetch("data/" + p + ".json?t=" + Date.now(), { cache: "no-store" });
+        if (!r.ok) throw 0;
+        const j = await r.json();
+        return { exists: true, data: () => j, metadata: { fromCache: false } };
+      } catch (e) {
+        return { exists: false, data: () => void 0, metadata: { fromCache: false } };
+      }
+    };
+    return { get, set: async () => {
+    }, onSnapshot(n, e) {
+      get().then(n, e);
+      return () => {
+      };
+    } };
+  }, collection: () => ({ orderBy: () => ({ limit: () => ({ get: async () => ({ docs: [] }) }) }) }) };
+  async function boot() {
+    const timer = setTimeout(() => {
+      if (!st.ed && !st.dates.length) msg2(L().slow);
+    }, 1e4);
+    let db = fdb;
+    if (!db) {
+      clearTimeout(timer);
+      msg2(L().noDb);
+      return;
+    }
+    st.db = db;
+    st.uid = null;
+    if (st.uid) {
+      try {
+        st.savedRef = db.doc("data/users/" + st.uid + "/saved");
+        const s = await st.savedRef.get();
+        if (s.exists && Array.isArray(s.data().items)) {
+          st.saved = s.data().items.slice();
+          LS.set("saved", st.saved);
+          tabs2();
+          if (st.tab === "saved") list2();
+        }
+      } catch (e) {
+        st.savedRef = null;
+      }
+    }
+    db.doc("meta/index").onSnapshot(async (s) => {
+      var _a;
+      if (s.metadata.fromCache && !s.exists) return;
+      clearTimeout(timer);
+      let ds = s.exists && Array.isArray(s.data().editions) ? s.data().editions.slice() : [];
+      if (!ds.length) {
+        try {
+          const q = await db.collection("editions").orderBy("date", "desc").limit(30).get();
+          ds = q.docs.map((d) => {
+            const x = norm(d.data());
+            st.cache[x.date] = x;
+            return { date: x.date, n: SECS.reduce((a, sc) => {
+              var _a2, _b;
+              return a + (((_b = (_a2 = x.sections) == null ? void 0 : _a2[sc.id]) == null ? void 0 : _b.items) || []).length;
+            }, 0), at: x.generated_at };
+          });
+        } catch (e) {
+        }
+      }
+      ds = ds.filter((x) => x && typeof x.date === "string").sort((a, b) => a.date < b.date ? 1 : -1);
+      const prevLatest = (_a = st.dates[0]) == null ? void 0 : _a.date;
+      st.dates = ds;
+      if (!ds.length) {
+        st.date = null;
+        render2();
+        msg2(L().noEd);
+        return;
+      }
+      if (!st.date) openDate(ds[0].date);
+      else if (prevLatest && ds[0].date !== prevLatest) {
+        if (st.follow) openDate(ds[0].date);
+        else $("newb").style.display = "block";
+      } else head2();
+    }, (e) => {
+      clearTimeout(timer);
+      msg2(L().loadFail);
+    });
+  }
+  boot();
 }
 </script>
+<noscript><p style="padding:24px;text-align:center">JavaScript를 켜 주세요 · Please enable JavaScript · JavaScriptを有効にしてください · Vui lòng bật JavaScript</p></noscript>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>
 </body></html>
