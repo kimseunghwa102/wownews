@@ -44,6 +44,19 @@ header.top{padding:18px 0 8px}
 .brief ol{margin:0;padding-left:20px}.brief li{margin:0 0 8px;font-size:calc(var(--fs) + 1px);line-height:1.5;font-weight:500}
 .tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:10px}
 .tabs .row{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:8px 0}.tabs .row::-webkit-scrollbar{display:none}
+.tw{display:flex;align-items:center;gap:6px}.tw .row{flex:1;min-width:0}
+.catb{flex:none;width:40px;height:40px;border-radius:12px;background:var(--soft);color:var(--ink);display:inline-flex;align-items:center;justify-content:center}
+.tg{flex:none;align-self:center;font-size:11px;font-weight:700;color:var(--mut);padding:0 2px 0 10px;margin-left:4px;border-left:1px solid var(--line);line-height:22px}
+.chd{display:flex;justify-content:space-between;align-items:center}.chd h2{margin:0}
+.ebtn{height:34px;padding:0 12px;border-radius:8px;background:var(--soft);font-size:13px;font-weight:700}
+.chint{font-size:12.5px;color:var(--mut);margin:8px 0 0;display:none}.chint.on{display:block}
+.cg h3{font-size:12.5px;font-weight:700;color:var(--mut);margin:16px 0 8px;letter-spacing:.02em}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ct{border:1px solid var(--line);border-radius:14px;padding:11px 10px;text-align:left;display:flex;flex-direction:column;gap:5px;min-height:72px;position:relative}
+.ct b{font-size:14.5px;line-height:1.3;padding-right:14px;display:flex;align-items:flex-start;gap:7px;word-break:keep-all;overflow-wrap:break-word;min-width:0}.ct b .dot{margin-top:5px}
+.ct small{font-size:12px;color:var(--mut);display:flex;align-items:center;justify-content:space-between;margin-top:auto}.ct small i{font-style:normal;color:var(--ink);font-weight:700}
+.ct[aria-current=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.ct.off{opacity:.4}.ct .ck{position:absolute;top:9px;right:10px;font-size:13px;font-weight:800}.ct .ub{min-width:20px;height:20px;padding:0 6px;border-radius:10px;background:var(--c,var(--up));color:#fff;font-size:11.5px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
 .tab{flex:none;height:40px;padding:0 14px;border-radius:999px;font-size:14px;font-weight:700;color:var(--mut);display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .tab[aria-selected=true]{background:var(--ink);color:var(--bg)}
 .tab .n{font-size:12px;font-weight:500;opacity:.75}.tab .u{width:7px;height:7px;border-radius:50%;background:var(--c,var(--up))}
@@ -98,7 +111,7 @@ header.top{padding:18px 0 8px}
 .lg button{height:62px;border-radius:14px;border:1.5px solid var(--line);font-size:19px;font-weight:700;display:flex;align-items:center;justify-content:space-between;padding:0 20px;text-align:start}
 .lg button span{font-size:13px;color:var(--mut);font-weight:500}
 .lg button:hover,.lg button[aria-current=true]{border-color:var(--ink)}
-@supports not (aspect-ratio:1){.tools>*+*,.tape>*+*,.tabs .row>*+*,.act>*+*,.chips>*+*{margin-left:6px}.lg>*+*{margin-top:10px}}
+@supports not (aspect-ratio:1){.tools>*+*,.tape>*+*,.tabs .row>*+*,.act>*+*,.chips>*+*,.tw>*+*{margin-left:6px}.lg>*+*{margin-top:10px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <div class="wrap">
@@ -116,12 +129,13 @@ header.top{padding:18px 0 8px}
 <section id="mk"></section>
 <section id="br"></section>
 </div>
-<nav class="tabs"><div class="wrap"><div class="row" id="tabs" role="tablist"></div></div></nav>
+<nav class="tabs"><div class="wrap tw"><div class="row" id="tabs" role="tablist"></div><button class="catb" id="catb" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></button></div></nav>
 <main class="wrap">
  <div class="bar"><input id="q" type="search"><button class="ib" id="allrd">✓</button></div>
  <div id="list"><div class="msg"><b>…</b></div></div>
  <p class="foot"><span id="foot"></span><br><a id="pp" href="https://kimseunghwa102.github.io/wownews/privacy.html" target="_blank" rel="noopener"></a></p>
 </main>
+<div class="sheet" id="csheet"><div class="in"><div class="chd"><h2 id="catt"></h2><button class="ebtn" id="cedit"></button></div><p class="chint" id="chint"></p><div id="cats"></div></div></div>
 <div class="sheet" id="sheet"><div class="in"><h2 id="pastt"></h2><div id="eds"></div></div></div>
 <button class="new" id="newb"></button>
 <div class="welcome" id="welcome" role="dialog" aria-modal="true" aria-labelledby="wt"><div class="box">
@@ -183,17 +197,37 @@ if(!Array.prototype.flatMap){Array.prototype.flatMap=function(f,t){return [].con
     const B = ((_a = st.ed) == null ? void 0 : _a.brief) || {}, b = B[st.ui] || B.ko || B.en, bl = B[st.ui] ? st.ui : B.ko ? "ko" : "en";
     $("br").innerHTML = Array.isArray(b) && b.length ? '<div class="brief"><h2>' + esc(L().brief) + '</h2><ol lang="' + bl + '">' + b.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ol></div>" : "";
   }, tabs2 = function() {
-    const t = [{ id: "all", lab: L().all, c: "" }].concat(SECS.map((s) => ({ id: s.id, lab: stab(s), c: s.c })), [{ id: "saved", lab: L().saved, c: "" }]);
-    $("tabs").innerHTML = t.map((s) => {
-      let n = "", u = "";
-      if (s.id === "saved") n = st.saved.length;
-      else {
-        const ks = s.id === "all" ? allKeys() : items(s.id).map((it, i) => key(s.id, it, i));
-        n = ks.length;
-        if (ks.some((k) => !st.read.has(k))) u = '<i class="u" style="--c:' + (s.c || "var(--up)") + '"></i>';
-      }
-      return '<button class="tab" role="tab" data-t="' + s.id + '" aria-selected="' + (st.tab === s.id) + '">' + u + esc(s.lab) + ' <span class="n">' + n + "</span></button>";
-    }).join("");
+    const t = L();
+    if (st.tab !== "all" && st.tab !== "saved" && !VIS().some((s) => s.id === st.tab)) st.tab = "all";
+    const unread = (ks) => ks.some((k) => !st.read.has(k));
+    const btn = (id, lab, c, n, u) => '<button class="tab" role="tab" data-t="' + id + '" aria-selected="' + (st.tab === id) + '">' + (u ? '<i class="u" style="--c:' + (c || "var(--up)") + '"></i>' : "") + esc(lab) + ' <span class="n">' + n + "</span></button>";
+    const sb = (s) => {
+      const ks = items(s.id).map((it, i) => key(s.id, it, i));
+      return btn(s.id, stab(s), s.c, ks.length, unread(ks));
+    };
+    const ak = allKeys(), rg = VIS().filter((s) => s.g === "r"), tp = VIS().filter((s) => s.g === "t");
+    $("tabs").innerHTML = btn("all", t.all, "", ak.length, unread(ak)) + (rg.length ? '<span class="tg">' + esc(t.regions) + "</span>" + rg.map(sb).join("") : "") + (tp.length ? '<span class="tg">' + esc(t.topics) + "</span>" + tp.map(sb).join("") : "") + '<span class="tg"></span>' + btn("saved", t.saved, "", st.saved.length, false);
+    $("catb").setAttribute("aria-label", t.cats);
+    $("catb").title = t.cats;
+    const row = $("tabs"), a = row.querySelector("[aria-selected=true]");
+    if (a) {
+      const x = a.offsetLeft - row.offsetLeft - row.clientWidth / 2 + a.offsetWidth / 2;
+      row.scrollLeft = Math.max(0, x);
+    }
+    if ($("csheet").classList.contains("open")) catSheet2();
+  }, catSheet2 = function() {
+    const t = L(), ed = st.cedit;
+    $("catt").textContent = t.cats;
+    $("cedit").textContent = ed ? t.done : t.edit;
+    $("chint").textContent = t.hideHint;
+    $("chint").classList.toggle("on", ed);
+    const tile = (s) => {
+      const ks = items(s.id).map((it, i) => key(s.id, it, i)), u = ks.filter((k) => !st.read.has(k)).length, off = st.hide.includes(s.id);
+      return '<button class="ct' + (off ? " off" : "") + '" ' + (ed ? 'data-hide="' + s.id + '" aria-pressed="' + !off + '"' : 'data-t="' + s.id + '" aria-current="' + (st.tab === s.id) + '"') + ">" + (ed ? '<span class="ck">' + (off ? "○" : "✓") + "</span>" : "") + '<b><span class="dot" style="--c:' + s.c + '"></span>' + esc(stab(s)) + "</b><small><span>" + esc(t.cnt(ks.length)) + "</span>" + (u && !ed ? '<span class="ub" style="--c:' + s.c + '" title="' + esc(t.unread(u)) + '" aria-label="' + esc(t.unread(u)) + '">' + u + "</span>" : "") + "</small></button>";
+    };
+    const grp = (lab, g) => '<div class="cg"><h3>' + esc(lab) + '</h3><div class="cgrid">' + SECS.filter((s) => s.g === g && (ed || !st.hide.includes(s.id))).map(tile).join("") + "</div></div>";
+    const top = ed ? "" : '<div class="cg"><div class="cgrid"><button class="ct" data-t="all" aria-current="' + (st.tab === "all") + '"><b>' + esc(t.all) + "</b><small>" + esc(t.cnt(allKeys().length)) + '</small></button><button class="ct" data-t="saved" aria-current="' + (st.tab === "saved") + '"><b>★ ' + esc(t.saved) + "</b><small>" + esc(t.cnt(st.saved.length)) + "</small></button></div></div>";
+    $("cats").innerHTML = top + grp(t.regions, "r") + grp(t.topics, "t");
   }, card2 = function(s, it, i) {
     const t = L(), k = key(s.id, it, i), rd = st.read.has(k), sv = isSaved(k);
     const m = st.mode[s.id] || "both", all = !s.langs.includes(m);
@@ -239,7 +273,7 @@ if(!Array.prototype.flatMap){Array.prototype.flatMap=function(f,t){return [].con
       if (st.date) msg2(L().opening);
       return;
     }
-    const ss = st.tab === "all" ? SECS : SECS.filter((s) => s.id === st.tab);
+    const ss = st.tab === "all" ? VIS() : SECS.filter((s) => s.id === st.tab);
     $("list").innerHTML = ss.map((s) => section2(s)).join("") || '<div class="msg">' + esc(L().noRes) + "</div>";
   }, render2 = function() {
     chrome2();
@@ -297,25 +331,25 @@ if(!Array.prototype.flatMap){Array.prototype.flatMap=function(f,t){return [].con
     }).join("") || '<div class="msg">' + esc(t.noPast) + "</div>";
     $("sheet").classList.add("open");
   };
-  var chrome = chrome2, head = head2, markets = markets2, brief = brief2, tabs = tabs2, card = card2, section = section2, savedView = savedView2, list = list2, render = render2, msg = msg2, saveRead = saveRead2, setRead = setRead2, persistSaved = persistSaved2, toggleSave = toggleSave2, setUi = setUi2, openChooser = openChooser2, edSheet = edSheet2;
+  var chrome = chrome2, head = head2, markets = markets2, brief = brief2, tabs = tabs2, catSheet = catSheet2, card = card2, section = section2, savedView = savedView2, list = list2, render = render2, msg = msg2, saveRead = saveRead2, setRead = setRead2, persistSaved = persistSaved2, toggleSave = toggleSave2, setUi = setUi2, openChooser = openChooser2, edSheet = edSheet2;
   const LI = { ko: 0, en: 1, ja: 2, vi: 3 }, LOC = { ko: "ko-KR", en: "en-US", ja: "ja-JP", vi: "vi-VN" };
   const T = {
-    ko: { pp: "개인정보처리방침", bsub: "금융·경제 조간", today: "오늘 판", past: "지난 판", pub: (t) => t + " 발행", cnt: (n) => n + "건", rd: (n) => "읽음 " + n, brief: "오늘의 세 줄", all: "전체", saved: "저장", q: "키워드 검색 (예: 금리, 엔화, VinFast)", allrd: "이 화면 모두 읽음", opening: ["판을 펼치는 중", "잠시만요."], foot: "매일 오전 5:37(하노이) 자동 발행 · 기사 요약은 AI가 작성 · 원문 링크로 확인하세요", pastEds: "지난 판", newEd: "새 판이 나왔어요 · 보기", hot: "핵심", orig: "원문 ↗", save: "☆ 저장", savedOn: "★ 저장됨", markRead: "읽음 표시", readOn: "✓ 읽음", both: "둘 다", every: "모두", langs: "언어", noRes: "검색 결과가 없어요", noItems: "이 지역 기사가 아직 없어요", savedEmpty: ["저장한 기사가 없어요", "기사 아래 ☆ 저장을 누르면 여기에 모여요."], savedT: "저장한 기사", unsave: "저장 해제", notFound: ["이 판을 찾을 수 없어요", "다른 날짜를 골라 주세요."], loadFail: ["불러오지 못했어요", "잠시 후 다시 열어 주세요."], slow: ["연결이 늦어지고 있어요", "네트워크를 확인하고 잠시 후 다시 열어 주세요."], noDb: ["뉴스를 불러올 수 없어요", "claude.ai에 로그인한 상태에서 열어 주세요."], noEd: ["아직 발행된 판이 없어요", "매일 오전 5:37(하노이)에 새 판이 나와요."], noPast: "아직 지난 판이 없어요", loading: "불러오는 중", prev: "이전 판", next: "다음 판", smaller: "글자 작게", larger: "글자 크게", lang: "한국어" },
-    en: { pp: "Privacy Policy", bsub: "Finance & economy morning briefing", today: "Today's edition", past: "Past edition", pub: (t) => "Published " + t, cnt: (n) => n + " stories", rd: (n) => n + " read", brief: "Today in 3 lines", all: "All", saved: "Saved", q: "Search (e.g. rates, yen, VinFast)", allrd: "Mark all on screen as read", opening: ["Opening the edition", "One moment."], foot: "Published daily at 5:37 a.m. Hanoi time · Summaries are written by AI — check the original links", pastEds: "Past editions", newEd: "A new edition is out · View", hot: "Top", orig: "Source ↗", save: "☆ Save", savedOn: "★ Saved", markRead: "Mark read", readOn: "✓ Read", both: "Both", every: "All", langs: "Language", noRes: "No matching stories", noItems: "No stories for this region yet", savedEmpty: ["No saved stories", "Tap ☆ Save under a story to keep it here."], savedT: "Saved stories", unsave: "Remove", notFound: ["Edition not found", "Please pick another date."], loadFail: ["Couldn't load", "Please try again in a moment."], slow: ["The connection is slow", "Check your network and try again shortly."], noDb: ["Can't load the news", "Open this page while signed in to claude.ai."], noEd: ["No edition yet", "A new edition comes out daily at 5:37 a.m. Hanoi time."], noPast: "No past editions yet", loading: "Loading", prev: "Previous edition", next: "Next edition", smaller: "Smaller text", larger: "Larger text", lang: "EN" },
-    ja: { pp: "プライバシーポリシー", bsub: "金融・経済 朝刊", today: "今日の紙面", past: "過去の紙面", pub: (t) => t + " 発行", cnt: (n) => n + "件", rd: (n) => "既読 " + n, brief: "今日の3行", all: "すべて", saved: "保存", q: "キーワード検索（例：金利、円、VinFast）", allrd: "この画面をすべて既読にする", opening: ["紙面を準備中", "少々お待ちください。"], foot: "毎朝5:37（ハノイ時間）に自動発行 · 要約はAIが作成 · 原文リンクでご確認ください", pastEds: "過去の紙面", newEd: "新しい紙面が出ました · 見る", hot: "注目", orig: "原文 ↗", save: "☆ 保存", savedOn: "★ 保存済み", markRead: "既読にする", readOn: "✓ 既読", both: "両方", every: "すべて", langs: "言語", noRes: "該当する記事はありません", noItems: "この地域の記事はまだありません", savedEmpty: ["保存した記事はありません", "記事の下の「☆ 保存」を押すとここに集まります。"], savedT: "保存した記事", unsave: "保存を解除", notFound: ["この紙面は見つかりません", "別の日付を選んでください。"], loadFail: ["読み込めませんでした", "しばらくしてから開き直してください。"], slow: ["接続に時間がかかっています", "ネットワークを確認して、しばらくしてから開き直してください。"], noDb: ["ニュースを読み込めません", "claude.aiにログインした状態で開いてください。"], noEd: ["まだ紙面がありません", "毎朝5:37（ハノイ時間）に新しい紙面が出ます。"], noPast: "過去の紙面はまだありません", loading: "読み込み中", prev: "前の紙面", next: "次の紙面", smaller: "文字を小さく", larger: "文字を大きく", lang: "日本語" },
-    vi: { pp: "Chính sách quyền riêng tư", bsub: "Bản tin tài chính – kinh tế buổi sáng", today: "Số hôm nay", past: "Số trước", pub: (t) => "Phát hành " + t, cnt: (n) => n + " tin", rd: (n) => "Đã đọc " + n, brief: "Hôm nay trong 3 dòng", all: "Tất cả", saved: "Đã lưu", q: "Tìm kiếm (vd: lãi suất, yên, VinFast)", allrd: "Đánh dấu đã đọc tất cả", opening: ["Đang mở bản tin", "Chờ một chút."], foot: "Tự động phát hành lúc 5:37 sáng hằng ngày (giờ Hà Nội) · Tóm tắt do AI viết — hãy kiểm tra bài gốc", pastEds: "Các số trước", newEd: "Đã có số mới · Xem", hot: "Nổi bật", orig: "Bài gốc ↗", save: "☆ Lưu", savedOn: "★ Đã lưu", markRead: "Đánh dấu đã đọc", readOn: "✓ Đã đọc", both: "Cả hai", every: "Tất cả", langs: "Ngôn ngữ", noRes: "Không có kết quả", noItems: "Chưa có tin cho khu vực này", savedEmpty: ["Chưa lưu tin nào", "Nhấn ☆ Lưu bên dưới bài để lưu tại đây."], savedT: "Tin đã lưu", unsave: "Bỏ lưu", notFound: ["Không tìm thấy số này", "Hãy chọn ngày khác."], loadFail: ["Không tải được", "Vui lòng thử lại sau ít phút."], slow: ["Kết nối đang chậm", "Kiểm tra mạng và thử lại sau."], noDb: ["Không tải được tin", "Hãy mở trang khi đã đăng nhập claude.ai."], noEd: ["Chưa có số nào", "Số mới phát hành lúc 5:37 sáng hằng ngày (giờ Hà Nội)."], noPast: "Chưa có số trước", loading: "Đang tải", prev: "Số trước", next: "Số sau", smaller: "Chữ nhỏ hơn", larger: "Chữ lớn hơn", lang: "VI" }
+    ko: { cats: "카테고리", regions: "지역", topics: "주제", edit: "편집", done: "완료", unread: (n) => "안 읽음 " + n, hideHint: "탭해서 보이기/숨기기를 바꿔요. 숨긴 카테고리는 탭과 전체 화면에서 빠져요.", pp: "개인정보처리방침", bsub: "금융·경제 조간", today: "오늘 판", past: "지난 판", pub: (t) => t + " 발행", cnt: (n) => n + "건", rd: (n) => "읽음 " + n, brief: "오늘의 세 줄", all: "전체", saved: "저장", q: "키워드 검색 (예: 금리, 엔화, VinFast)", allrd: "이 화면 모두 읽음", opening: ["판을 펼치는 중", "잠시만요."], foot: "매일 오전 5:37(하노이) 자동 발행 · 기사 요약은 AI가 작성 · 원문 링크로 확인하세요", pastEds: "지난 판", newEd: "새 판이 나왔어요 · 보기", hot: "핵심", orig: "원문 ↗", save: "☆ 저장", savedOn: "★ 저장됨", markRead: "읽음 표시", readOn: "✓ 읽음", both: "둘 다", every: "모두", langs: "언어", noRes: "검색 결과가 없어요", noItems: "이 지역 기사가 아직 없어요", savedEmpty: ["저장한 기사가 없어요", "기사 아래 ☆ 저장을 누르면 여기에 모여요."], savedT: "저장한 기사", unsave: "저장 해제", notFound: ["이 판을 찾을 수 없어요", "다른 날짜를 골라 주세요."], loadFail: ["불러오지 못했어요", "잠시 후 다시 열어 주세요."], slow: ["연결이 늦어지고 있어요", "네트워크를 확인하고 잠시 후 다시 열어 주세요."], noDb: ["뉴스를 불러올 수 없어요", "claude.ai에 로그인한 상태에서 열어 주세요."], noEd: ["아직 발행된 판이 없어요", "매일 오전 5:37(하노이)에 새 판이 나와요."], noPast: "아직 지난 판이 없어요", loading: "불러오는 중", prev: "이전 판", next: "다음 판", smaller: "글자 작게", larger: "글자 크게", lang: "한국어" },
+    en: { cats: "Categories", regions: "Regions", topics: "Topics", edit: "Edit", done: "Done", unread: (n) => n + " unread", hideHint: "Tap to show or hide. Hidden categories leave the tab bar and the All view.", pp: "Privacy Policy", bsub: "Finance & economy morning briefing", today: "Today's edition", past: "Past edition", pub: (t) => "Published " + t, cnt: (n) => n + " stories", rd: (n) => n + " read", brief: "Today in 3 lines", all: "All", saved: "Saved", q: "Search (e.g. rates, yen, VinFast)", allrd: "Mark all on screen as read", opening: ["Opening the edition", "One moment."], foot: "Published daily at 5:37 a.m. Hanoi time · Summaries are written by AI — check the original links", pastEds: "Past editions", newEd: "A new edition is out · View", hot: "Top", orig: "Source ↗", save: "☆ Save", savedOn: "★ Saved", markRead: "Mark read", readOn: "✓ Read", both: "Both", every: "All", langs: "Language", noRes: "No matching stories", noItems: "No stories for this region yet", savedEmpty: ["No saved stories", "Tap ☆ Save under a story to keep it here."], savedT: "Saved stories", unsave: "Remove", notFound: ["Edition not found", "Please pick another date."], loadFail: ["Couldn't load", "Please try again in a moment."], slow: ["The connection is slow", "Check your network and try again shortly."], noDb: ["Can't load the news", "Open this page while signed in to claude.ai."], noEd: ["No edition yet", "A new edition comes out daily at 5:37 a.m. Hanoi time."], noPast: "No past editions yet", loading: "Loading", prev: "Previous edition", next: "Next edition", smaller: "Smaller text", larger: "Larger text", lang: "EN" },
+    ja: { cats: "カテゴリー", regions: "地域", topics: "テーマ", edit: "編集", done: "完了", unread: (n) => "未読 " + n, hideHint: "タップで表示／非表示を切り替えます。非表示のカテゴリーはタブと「すべて」から外れます。", pp: "プライバシーポリシー", bsub: "金融・経済 朝刊", today: "今日の紙面", past: "過去の紙面", pub: (t) => t + " 発行", cnt: (n) => n + "件", rd: (n) => "既読 " + n, brief: "今日の3行", all: "すべて", saved: "保存", q: "キーワード検索（例：金利、円、VinFast）", allrd: "この画面をすべて既読にする", opening: ["紙面を準備中", "少々お待ちください。"], foot: "毎朝5:37（ハノイ時間）に自動発行 · 要約はAIが作成 · 原文リンクでご確認ください", pastEds: "過去の紙面", newEd: "新しい紙面が出ました · 見る", hot: "注目", orig: "原文 ↗", save: "☆ 保存", savedOn: "★ 保存済み", markRead: "既読にする", readOn: "✓ 既読", both: "両方", every: "すべて", langs: "言語", noRes: "該当する記事はありません", noItems: "この地域の記事はまだありません", savedEmpty: ["保存した記事はありません", "記事の下の「☆ 保存」を押すとここに集まります。"], savedT: "保存した記事", unsave: "保存を解除", notFound: ["この紙面は見つかりません", "別の日付を選んでください。"], loadFail: ["読み込めませんでした", "しばらくしてから開き直してください。"], slow: ["接続に時間がかかっています", "ネットワークを確認して、しばらくしてから開き直してください。"], noDb: ["ニュースを読み込めません", "claude.aiにログインした状態で開いてください。"], noEd: ["まだ紙面がありません", "毎朝5:37（ハノイ時間）に新しい紙面が出ます。"], noPast: "過去の紙面はまだありません", loading: "読み込み中", prev: "前の紙面", next: "次の紙面", smaller: "文字を小さく", larger: "文字を大きく", lang: "日本語" },
+    vi: { cats: "Chuyên mục", regions: "Khu vực", topics: "Chủ đề", edit: "Sửa", done: "Xong", unread: (n) => n + " chưa đọc", hideHint: "Chạm để hiện hoặc ẩn. Chuyên mục bị ẩn sẽ không có ở thanh tab và mục Tất cả.", pp: "Chính sách quyền riêng tư", bsub: "Bản tin tài chính – kinh tế buổi sáng", today: "Số hôm nay", past: "Số trước", pub: (t) => "Phát hành " + t, cnt: (n) => n + " tin", rd: (n) => "Đã đọc " + n, brief: "Hôm nay trong 3 dòng", all: "Tất cả", saved: "Đã lưu", q: "Tìm kiếm (vd: lãi suất, yên, VinFast)", allrd: "Đánh dấu đã đọc tất cả", opening: ["Đang mở bản tin", "Chờ một chút."], foot: "Tự động phát hành lúc 5:37 sáng hằng ngày (giờ Hà Nội) · Tóm tắt do AI viết — hãy kiểm tra bài gốc", pastEds: "Các số trước", newEd: "Đã có số mới · Xem", hot: "Nổi bật", orig: "Bài gốc ↗", save: "☆ Lưu", savedOn: "★ Đã lưu", markRead: "Đánh dấu đã đọc", readOn: "✓ Đã đọc", both: "Cả hai", every: "Tất cả", langs: "Ngôn ngữ", noRes: "Không có kết quả", noItems: "Chưa có tin cho khu vực này", savedEmpty: ["Chưa lưu tin nào", "Nhấn ☆ Lưu bên dưới bài để lưu tại đây."], savedT: "Tin đã lưu", unsave: "Bỏ lưu", notFound: ["Không tìm thấy số này", "Hãy chọn ngày khác."], loadFail: ["Không tải được", "Vui lòng thử lại sau ít phút."], slow: ["Kết nối đang chậm", "Kiểm tra mạng và thử lại sau."], noDb: ["Không tải được tin", "Hãy mở trang khi đã đăng nhập claude.ai."], noEd: ["Chưa có số nào", "Số mới phát hành lúc 5:37 sáng hằng ngày (giờ Hà Nội)."], noPast: "Chưa có số trước", loading: "Đang tải", prev: "Số trước", next: "Số sau", smaller: "Chữ nhỏ hơn", larger: "Chữ lớn hơn", lang: "VI" }
   };
   const SECS = [
-    { id: "jp", n: ["일본", "Japan", "日本", "Nhật Bản"], t: ["일본", "Japan", "日本", "Nhật"], sub: "日本", langs: ["ja", "en", "ko", "vi"], c: "#e03131" },
-    { id: "west", n: ["미국·이스라엘·영국", "US · Israel · UK", "米国・イスラエル・英国", "Mỹ · Israel · Anh"], t: ["미·이·영", "US·IL·UK", "米・イ・英", "Mỹ·Israel·Anh"], sub: "US · Israel · UK", langs: ["en", "ko", "ja", "vi"], c: "#3b5bdb" },
-    { id: "global", n: ["글로벌 종합", "Global", "グローバル", "Toàn cầu"], t: ["글로벌", "Global", "世界", "Thế giới"], sub: "World", langs: ["ko", "en", "ja", "vi"], c: "#0c8599" },
-    { id: "vn", n: ["베트남", "Vietnam", "ベトナム", "Việt Nam"], t: ["베트남", "Vietnam", "ベトナム", "Việt Nam"], sub: "Việt Nam", langs: ["ko", "en", "vi", "ja"], c: "#e8590c" },
-    { id: "kr", n: ["한국", "Korea", "韓国", "Hàn Quốc"], t: ["한국", "Korea", "韓国", "Hàn Quốc"], sub: "대한민국", langs: ["ko", "en", "ja", "vi"], c: "#5f3dc4" },
-    { id: "it", n: ["IT·테크", "Tech", "IT・テック", "Công nghệ"], t: ["IT", "Tech", "IT", "Công nghệ"], sub: "Global tech", langs: ["ko", "en", "ja", "vi"], c: "#1971c2" },
-    { id: "sci", n: ["과학", "Science", "科学", "Khoa học"], t: ["과학", "Science", "科学", "Khoa học"], sub: "Science", langs: ["ko", "en", "ja", "vi"], c: "#9c36b5" },
-    { id: "crypto", n: ["가상화폐", "Crypto", "暗号資産", "Tiền mã hóa"], t: ["코인", "Crypto", "暗号資産", "Crypto"], sub: "Crypto", langs: ["ko", "en", "ja", "vi"], c: "#f59f00" },
-    { id: "geo", n: ["지정학", "Geopolitics", "地政学", "Địa chính trị"], t: ["지정학", "Geopolitics", "地政学", "Địa chính trị"], sub: "Geopolitics", langs: ["ko", "en", "ja", "vi"], c: "#2b8a3e" },
-    { id: "consp", n: ["음모론 체크", "Conspiracy check", "陰謀論チェック", "Kiểm chứng thuyết âm mưu"], t: ["음모론", "Conspiracy", "陰謀論", "Thuyết âm mưu"], sub: "Fact check", langs: ["ko", "en", "ja", "vi"], c: "#868e96" }
+    { id: "jp", g: "r", n: ["일본", "Japan", "日本", "Nhật Bản"], t: ["일본", "Japan", "日本", "Nhật"], sub: "日本", langs: ["ja", "en", "ko", "vi"], c: "#e03131" },
+    { id: "west", g: "r", n: ["미국·이스라엘·영국", "US · Israel · UK", "米国・イスラエル・英国", "Mỹ · Israel · Anh"], t: ["미·이·영", "US·IL·UK", "米・イ・英", "Mỹ · Israel · Anh"], sub: "US · Israel · UK", langs: ["en", "ko", "ja", "vi"], c: "#3b5bdb" },
+    { id: "global", g: "r", n: ["글로벌 종합", "Global", "グローバル", "Toàn cầu"], t: ["글로벌", "Global", "世界", "Thế giới"], sub: "World", langs: ["ko", "en", "ja", "vi"], c: "#0c8599" },
+    { id: "vn", g: "r", n: ["베트남", "Vietnam", "ベトナム", "Việt Nam"], t: ["베트남", "Vietnam", "ベトナム", "Việt Nam"], sub: "Việt Nam", langs: ["ko", "en", "vi", "ja"], c: "#e8590c" },
+    { id: "kr", g: "r", n: ["한국", "Korea", "韓国", "Hàn Quốc"], t: ["한국", "Korea", "韓国", "Hàn Quốc"], sub: "대한민국", langs: ["ko", "en", "ja", "vi"], c: "#5f3dc4" },
+    { id: "it", g: "t", n: ["IT·테크", "Tech", "IT・テック", "Công nghệ"], t: ["IT", "Tech", "IT", "Công nghệ"], sub: "Global tech", langs: ["ko", "en", "ja", "vi"], c: "#1971c2" },
+    { id: "sci", g: "t", n: ["과학", "Science", "科学", "Khoa học"], t: ["과학", "Science", "科学", "Khoa học"], sub: "Science", langs: ["ko", "en", "ja", "vi"], c: "#9c36b5" },
+    { id: "crypto", g: "t", n: ["가상화폐", "Crypto", "暗号資産", "Tiền mã hóa"], t: ["코인", "Crypto", "暗号資産", "Crypto"], sub: "Crypto", langs: ["ko", "en", "ja", "vi"], c: "#f59f00" },
+    { id: "geo", g: "t", n: ["지정학", "Geopolitics", "地政学", "Địa chính trị"], t: ["지정학", "Geopolitics", "地政学", "Địa chính trị"], sub: "Geopolitics", langs: ["ko", "en", "ja", "vi"], c: "#2b8a3e" },
+    { id: "consp", g: "t", n: ["음모론 체크", "Conspiracy check", "陰謀論チェック", "Kiểm chứng thuyết âm mưu"], t: ["음모론", "Conspiracy", "陰謀論", "Thuyết âm mưu"], sub: "Fact check", langs: ["ko", "en", "ja", "vi"], c: "#868e96" }
   ];
   const VERD = { false: { c: "#e03131", n: ["사실무근", "False", "根拠なし", "Sai sự thật"] }, misleading: { c: "#e8590c", n: ["오해 소지", "Misleading", "誤解を招く", "Gây hiểu lầm"] }, partly: { c: "#f08c00", n: ["일부 사실", "Partly true", "一部事実", "Đúng một phần"] }, unverified: { c: "var(--mut)", n: ["미확인", "Unverified", "未確認", "Chưa xác minh"] }, true: { c: "#2f9e44", n: ["사실로 확인", "Confirmed", "事実と確認", "Đã xác nhận"] } };
   const SNOTE = { consp: ["시장·SNS에 도는 주장과 그 사실 여부를 공개 보도 기준으로 정리했어요. 판정 배지를 먼저 확인하세요.", "Claims circulating in markets and online, checked against public reporting. Read the verdict badge first.", "市場やSNSで広がる主張と、その真偽を公開報道に基づいて整理しました。まず判定バッジをご確認ください。", "Các tuyên bố lan truyền trên thị trường và mạng xã hội, được kiểm chứng theo báo chí công khai. Hãy xem nhãn đánh giá trước."] };
@@ -361,7 +395,7 @@ if(!Array.prototype.flatMap){Array.prototype.flatMap=function(f,t){return [].con
       if (!m[s.id]) m[s.id] = ui0 && s.langs.includes(ui0) ? ui0 : "both";
     });
     return m;
-  })(), cc: "all", q: "", read: /* @__PURE__ */ new Set(), saved: LS.get("saved", []), fs: LS.get("fs", 16), savedRef: null };
+  })(), cc: "all", q: "", read: /* @__PURE__ */ new Set(), saved: LS.get("saved", []), fs: LS.get("fs", 16), hide: LS.get("hide", []), cedit: false, savedRef: null };
   document.documentElement.style.setProperty("--fs", st.fs + "px");
   const L = () => T[st.ui], ix = () => LI[st.ui];
   const sname = (s) => s.n[ix()], stab = (s) => s.t[ix()];
@@ -402,7 +436,8 @@ if(!Array.prototype.flatMap){Array.prototype.flatMap=function(f,t){return [].con
   };
   const key = (s, it, i) => s + ":" + (it.id || i);
   const txt = (o, l) => o && typeof o === "object" ? o[l] || "" : typeof o === "string" && (l === "ko" || l === "ja") ? o : "";
-  const allKeys = () => SECS.flatMap((s) => items(s.id).map((it, i) => key(s.id, it, i)));
+  const VIS = () => SECS.filter((s) => !st.hide.includes(s.id));
+  const allKeys = () => VIS().flatMap((s) => items(s.id).map((it, i) => key(s.id, it, i)));
   const isSaved = (k) => st.saved.some((x) => x.k === k && x.date === st.date);
   const match = (it) => {
     if (!st.q) return true;
@@ -443,7 +478,19 @@ if(!Array.prototype.flatMap){Array.prototype.flatMap=function(f,t){return [].con
       setUi2(t.dataset.ui, true);
       return;
     }
+    if (t.dataset.hide) {
+      const h = t.dataset.hide, i = st.hide.indexOf(h);
+      if (i >= 0) st.hide.splice(i, 1);
+      else if (VIS().length > 1) st.hide.push(h);
+      LS.set("hide", st.hide);
+      head2();
+      tabs2();
+      list2();
+      catSheet2();
+      return;
+    }
     if (t.dataset.t) {
+      $("csheet").classList.remove("open");
       st.tab = t.dataset.t;
       LS.set("tab", st.tab);
       tabs2();
@@ -502,6 +549,21 @@ if(!Array.prototype.flatMap){Array.prototype.flatMap=function(f,t){return [].con
   $("sheet").addEventListener("click", (e) => {
     if (e.target.id === "sheet") e.target.classList.remove("open");
   });
+  $("csheet").addEventListener("click", (e) => {
+    if (e.target.id === "csheet") {
+      e.target.classList.remove("open");
+      st.cedit = false;
+    }
+  });
+  $("catb").onclick = () => {
+    st.cedit = false;
+    catSheet2();
+    $("csheet").classList.add("open");
+  };
+  $("cedit").onclick = () => {
+    st.cedit = !st.cedit;
+    catSheet2();
+  };
   $("lang").onclick = () => openChooser2(false);
   $("wclose").onclick = () => $("welcome").classList.remove("open");
   $("cal").onclick = edSheet2;
@@ -515,7 +577,7 @@ if(!Array.prototype.flatMap){Array.prototype.flatMap=function(f,t){return [].con
   };
   $("newb").onclick = () => openDate(st.dates[0].date);
   $("allrd").onclick = () => {
-    const ss = st.tab === "all" ? SECS : SECS.filter((s) => s.id === st.tab);
+    const ss = st.tab === "all" ? VIS() : SECS.filter((s) => s.id === st.tab);
     ss.forEach((s) => items(s.id).forEach((it, i) => {
       if (match(it)) st.read.add(key(s.id, it, i));
     }));
@@ -542,6 +604,8 @@ if(!Array.prototype.flatMap){Array.prototype.flatMap=function(f,t){return [].con
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       $("sheet").classList.remove("open");
+      $("csheet").classList.remove("open");
+      st.cedit = false;
       if (LS.get("ui", null)) $("welcome").classList.remove("open");
       return;
     }
