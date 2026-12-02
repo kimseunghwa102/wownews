@@ -1,5 +1,5 @@
 // WOW News service worker: network first, cached copy when offline.
-var CACHE = 'wownews-v3';
+var CACHE = 'wownews-v4';
 var SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png'];
 function keyOf(req) { var u = new URL(req.url); return u.origin + u.pathname; }
 self.addEventListener('install', function (e) {
