@@ -1,0 +1,1403 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T05:51:49+07:00",
+ "brief": {
+  "ko": [
+   "다음 주 '중앙은행 슈퍼위크': 영란은행·ECB가 17일 각각 4.25%·2.75%로 인상, 日銀은 18일 1.5%로 올릴 전망이다.",
+   "美 상원이 임시예산안을 82대 14로 통과시켜 셧다운을 피하고 정부 자금을 3월 19일까지 확보했다.",
+   "비트코인이 2.8% 반등해 4만8,084달러를 회복했고, 현물 ETF는 주간 5억7,100만 달러 순유입으로 6주 연속 유출을 끊었다."
+  ],
+  "en": [
+   "Central-bank super week ahead: the BoE and ECB are expected to hike to 4.25% and 2.75% on Dec 17, with the BOJ seen lifting to 1.5% on Dec 18.",
+   "The US Senate passed a stopgap 82-14, averting a shutdown and funding the government through March 19.",
+   "Bitcoin rebounded 2.8% to $48,084, and spot ETFs took in $571M on the week, snapping six straight weeks of outflows."
+  ],
+  "ja": [
+   "来週は「中銀スーパーウィーク」：英中銀とECBが17日にそれぞれ4.25%、2.75%へ利上げ、日銀は18日に1.5%へ引き上げる見通し。",
+   "米上院がつなぎ予算を82対14で可決し、政府閉鎖を回避。政府資金は3月19日まで確保された。",
+   "ビットコインは2.8%反発して4万8084ドルを回復、現物ETFは週間5億7100万ドルの純流入となり6週連続の流出に終止符。"
+  ],
+  "vi": [
+   "Tuần tới là 'siêu tuần ngân hàng trung ương': BoE và ECB dự kiến nâng lãi suất lên 4,25% và 2,75% ngày 17/12, BOJ được dự báo nâng lên 1,5% ngày 18/12.",
+   "Thượng viện Mỹ thông qua dự luật ngân sách tạm thời với tỷ lệ 82-14, tránh đóng cửa chính phủ và cấp vốn đến ngày 19/3.",
+   "Bitcoin hồi phục 2,8% lên 48.084 USD, các quỹ ETF giao ngay hút ròng 571 triệu USD trong tuần, chấm dứt chuỗi 6 tuần rút vốn liên tiếp."
+  ]
+ },
+ "markets": [
+  {
+   "k": "코스피",
+   "v": "5,064.32",
+   "c": "-5.36%"
+  },
+  {
+   "k": "닛케이225",
+   "v": "57,564.61",
+   "c": "-3.76%"
+  },
+  {
+   "k": "S&P500",
+   "v": "7,066.17",
+   "c": "+0.28%"
+  },
+  {
+   "k": "나스닥",
+   "v": "23,587.96",
+   "c": "+1.09%"
+  },
+  {
+   "k": "VN-Index",
+   "v": "1,660.10",
+   "c": "-0.71%"
+  },
+  {
+   "k": "USD/KRW",
+   "v": "1,327.70",
+   "c": "+0.49%"
+  },
+  {
+   "k": "USD/JPY",
+   "v": "161.38",
+   "c": "-0.14%"
+  },
+  {
+   "k": "USD/VND (SBV)",
+   "v": "25,689",
+   "c": "0.00%"
+  },
+  {
+   "k": "美 10년물",
+   "v": "4.88%",
+   "c": "-0.05%p"
+  },
+  {
+   "k": "WTI",
+   "v": "77.20",
+   "c": "-5.75%"
+  },
+  {
+   "k": "금",
+   "v": "3,743.70",
+   "c": "-0.06%"
+  },
+  {
+   "k": "비트코인",
+   "v": "48,084",
+   "c": "+2.80%"
+  }
+ ],
+ "markets_asof": {
+  "ko": "12/11(금) 종가 기준 · USD/KRW는 서울 15:30, USD/VND는 12/12 SBV 고시(전일 대비 보합), WTI는 12/11 정산가, 금은 COMEX 2월물 정산가, USD/JPY는 뉴욕 종가, BTC는 12/13 05:40(하노이) 무렵 24시간 기준",
+  "en": "Closing prices for Fri, Dec 11 · USD/KRW at Seoul 3:30pm, USD/VND is the SBV central rate for Dec 12 (unchanged), WTI is the Dec 11 settle, gold is the COMEX February futures settle, USD/JPY at NY close, BTC around 05:40 Hanoi time Dec 13 (24h change)",
+  "ja": "12月11日（金）終値ベース・USD/KRWはソウル15時30分、USD/VNDは12月12日のSBV中心レート（前日比横ばい）、WTIは12月11日清算値、金はCOMEX 2月限清算値、USD/JPYはNY終値、BTCは12月13日午前5時40分（ハノイ）頃の24時間比",
+  "vi": "Giá đóng cửa thứ Sáu 11/12 · USD/KRW lúc 15:30 Seoul, USD/VND là tỷ giá trung tâm SBV ngày 12/12 (đi ngang), WTI là giá thanh toán ngày 11/12, vàng là giá thanh toán hợp đồng tháng 2 trên COMEX, USD/JPY lúc đóng cửa New York, BTC khoảng 05:40 giờ Hà Nội ngày 13/12 (biến động 24 giờ)"
+ },
+ "sections": {
+  "jp": {
+   "items": [
+    {
+     "id": "jp1",
+     "tag": "통화정책",
+     "cc": "JP",
+     "imp": 3,
+     "title": {
+      "ko": "日銀, 12월 1.5%로 인상하되 '완화적' 판단 유지…추가 인상 여지",
+      "en": "BOJ set to lift rates to 1.5% but keep 'accommodative' label, leaving room for more",
+      "ja": "日銀、12月に1.5%へ利上げでも「緩和的」判断を維持へ　追加利上げに余地",
+      "vi": "BOJ sắp nâng lãi suất lên 1,5% nhưng vẫn coi điều kiện tài chính là 'nới lỏng'"
+     },
+     "sum": {
+      "ko": "블룸버그에 따르면 일본은행은 다음 주 회의에서 정책금리를 1.25%에서 1.5%로 올리더라도 금융환경이 여전히 '완화적'이라는 판단을 유지할 방침이다. 실현되면 1989년 이후 37년 만에 한 해 세 차례 인상이 된다. 인상 이후에도 긴축 여지를 열어두는 신호여서 엔화와 일본 국채 금리의 방향을 좌우할 핵심 변수다.",
+      "en": "Sources told Bloomberg the Bank of Japan will keep describing financial conditions as 'accommodative' even after raising its policy rate from 1.25% to 1.5% at next week's meeting. A hike would mark three increases in one year for the first time since 1989. Keeping that wording signals further tightening is still on the table, a key driver for the yen and JGB yields.",
+      "ja": "ブルームバーグによると、日銀は来週の決定会合で政策金利を1.25%から1.5%へ引き上げた後も、金融環境は「緩和的」との判断を維持する方向だ。実施されれば年3回の利上げは1989年以来37年ぶり。追加利上げの余地を残す姿勢は、円相場や国債利回りの行方を左右しそうだ。",
+      "vi": "Theo Bloomberg, Ngân hàng Trung ương Nhật Bản (BOJ) dự kiến vẫn đánh giá điều kiện tài chính là 'nới lỏng' ngay cả sau khi nâng lãi suất từ 1,25% lên 1,5% tại cuộc họp tuần tới. Nếu thực hiện, đây sẽ là lần đầu tiên kể từ năm 1989 BOJ tăng lãi suất ba lần trong một năm. Cách diễn đạt này cho thấy cửa thắt chặt thêm vẫn mở, yếu tố then chốt với đồng yên và lợi suất trái phiếu Nhật."
+     },
+     "src": "Bloomberg",
+     "url": "https://www.bloomberg.com/jp/news/articles/2026-12-11/TPTMJHKJH6VB00"
+    },
+    {
+     "id": "jp2",
+     "tag": "정책",
+     "cc": "JP",
+     "imp": 2,
+     "title": {
+      "ko": "다카이치 총리, 5년 방위비 66.3조엔 표명…법인세 증세 검토",
+      "en": "Takaichi sets ¥66.3 trillion five-year defense budget, eyes corporate tax hike",
+      "ja": "高市首相、防衛費5年で66.3兆円を表明　法人課税含む財源論議へ",
+      "vi": "Thủ tướng Takaichi chốt ngân sách quốc phòng 66,3 nghìn tỷ yên trong 5 năm"
+     },
+     "sum": {
+      "ko": "다카이치 총리가 2027회계연도부터 5년간 방위비를 약 66.3조엔으로 정했다. 현 계획(약 43조엔)보다 약 23조엔 많고, 관련 경비를 합치면 2031년도에 GDP의 3% 수준에 이른다. 재원 일부는 법인세를 포함한 세제 조치를 내년 말까지 검토하기로 해 기업 부담과 재정 건전성 논란이 커질 전망이다.",
+      "en": "PM Sanae Takaichi put defense spending for the five years from FY2027 at about ¥66.3 trillion, roughly ¥23 trillion above the current ¥43 trillion plan, with related security costs reaching about 3% of GDP by FY2031. Part of the funding will come from tax measures, including on corporations, to be studied through the end of next year. That puts corporate earnings and Japan's fiscal path in focus for investors.",
+      "ja": "高市首相は2027年度からの5年間の防衛費を約66.3兆円とする方針を示した。現行計画の約43兆円から約23兆円の上積みで、関連経費を含め31年度にGDP比3%程度に達する。財源の一部は法人課税を含む税制措置を来年末に向けて検討するとしており、企業負担や財政規律が焦点となる。",
+      "vi": "Thủ tướng Sanae Takaichi công bố chi tiêu quốc phòng khoảng 66,3 nghìn tỷ yên trong 5 năm từ tài khóa 2027, cao hơn khoảng 23 nghìn tỷ yên so với kế hoạch hiện hành 43 nghìn tỷ yên; tính cả chi phí liên quan sẽ đạt khoảng 3% GDP vào tài khóa 2031. Một phần nguồn vốn sẽ đến từ các biện pháp thuế, kể cả thuế doanh nghiệp, được xem xét đến cuối năm sau, khiến lợi nhuận doanh nghiệp và kỷ luật tài khóa trở thành tâm điểm."
+     },
+     "src": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261212de90493"
+    },
+    {
+     "id": "jp3",
+     "tag": "세제",
+     "cc": "JP",
+     "imp": 2,
+     "title": {
+      "ko": "국회 11일 연장…식품 소비세 1% 인하안, 14일 참의원 본회의 표결",
+      "en": "Diet extended 11 days; upper house to vote Dec 14 on food tax cut to 1%",
+      "ja": "国会会期を11日間延長　食料品消費減税法案、14日に参院本会議で採決へ",
+      "vi": "Quốc hội Nhật gia hạn 11 ngày; Thượng viện bỏ phiếu ngày 14/12 về giảm thuế thực phẩm"
+     },
+     "sum": {
+      "ko": "일본 국회 회기가 12월 23일까지 11일 연장됐고, 참의원 특별위원회에서 부결된 식품 소비세 인하 법안이 14일 본회의 표결에 부쳐진다. 법안은 내년 4월부터 2년간 식품 세율을 8%에서 1%로 낮추는 내용이며, 과반이 없는 여당은 야당·무소속 표로 '역전 가결'을 노린다. 통과 여부는 내수 소비와 재정 부담 전망을 바꿀 변수다.",
+      "en": "Japan's parliamentary session was extended by 11 days to Dec. 23, and the upper house will hold a plenary vote on Dec. 14 on the food consumption-tax cut that a committee rejected. The bill would lower the tax on food from 8% to 1% for two years from next April; the ruling bloc, lacking a majority, is courting opposition and independent votes. The outcome will reshape forecasts for household spending and Japan's fiscal costs.",
+      "ja": "臨時国会の会期が12月23日まで11日間延長され、参院特別委で否決された食料品の消費減税法案は14日の本会議で採決される見通しだ。来年4月から2年間、食料品の税率を8%から1%に下げる内容で、参院で過半数に届かない与党は野党・無所属の協力で「逆転可決」を狙う。成否は個人消費と財政負担の見通しを左右する。",
+      "vi": "Kỳ họp Quốc hội Nhật Bản được gia hạn 11 ngày đến 23/12, và Thượng viện sẽ bỏ phiếu toàn thể ngày 14/12 về dự luật giảm thuế tiêu dùng thực phẩm vốn đã bị ủy ban bác bỏ. Dự luật hạ thuế thực phẩm từ 8% xuống 1% trong hai năm từ tháng 4 tới; liên minh cầm quyền không có đa số nên đang tìm phiếu của phe đối lập và độc lập. Kết quả sẽ ảnh hưởng tới triển vọng tiêu dùng và gánh nặng tài khóa."
+     },
+     "src": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261212de90494"
+    },
+    {
+     "id": "jp4",
+     "tag": "환율",
+     "cc": "JP",
+     "imp": 2,
+     "title": {
+      "ko": "엔화 161.74엔, 7월 공동개입 후 최저…다음 주 159~163엔 전망",
+      "en": "Yen at weakest since July intervention at 161.74; next week seen at 159–163",
+      "ja": "ドル円、7月協調介入後の高値161.74円　来週は159〜163円の予想",
+      "vi": "Yên yếu nhất kể từ đợt can thiệp tháng 7 ở 161,74; tuần tới dự báo 159–163"
+     },
+     "sum": {
+      "ko": "달러·엔은 미 연준 금리 인상과 견조한 근원 물가에 161.74엔까지 올라 7월 하순 미일 공동개입 이후 최고치를 기록했다. 외환닷컴은 다음 주 예상 범위를 159.30~163.00엔으로 제시하며, 일본은행 12월 인상은 96% 이상 시장에 반영돼 있어 추가 인상 신호가 없으면 엔 강세 효과가 제한적이라고 분석했다. 2027년 6월까지 미일 금리차가 거의 줄지 않는다는 점도 엔 약세 요인으로 꼽혔다.",
+      "en": "The dollar climbed to ¥161.74 after the Fed's hike and sticky U.S. core inflation, its highest since the late-July joint intervention. Gaitame.com sees a ¥159.30–163.00 range next week, noting a December BOJ hike is about 96% priced in, so only hints of a faster pace would lift the yen. Market pricing shows the U.S.-Japan rate gap barely narrowing through June 2027, keeping intervention risk front and center.",
+      "ja": "ドル円は米利上げと根強い米コア物価を受け161.74円まで上昇し、7月下旬の協調介入以来の高値をつけた。外為どっとコムは来週の予想レンジを159.30〜163.00円とし、日銀の12月利上げは約96%織り込み済みで、次の利上げを示唆しなければ円高効果は限定的と分析。27年6月まで日米金利差がほぼ縮まらない見通しも円安要因だ。",
+      "vi": "Tỷ giá USD/JPY lên 161,74 sau khi Fed tăng lãi suất và lạm phát lõi Mỹ dai dẳng, mức cao nhất kể từ đợt can thiệp chung cuối tháng 7. Gaitame.com dự báo biên độ 159,30–163,00 yên tuần tới, cho rằng việc BOJ tăng lãi suất tháng 12 đã được định giá khoảng 96% nên chỉ tín hiệu tăng nhanh hơn mới giúp yên mạnh lên. Chênh lệch lãi suất Mỹ–Nhật gần như không thu hẹp đến tháng 6/2027, khiến rủi ro can thiệp vẫn hiện hữu."
+     },
+     "src": "外為どっとコム",
+     "url": "https://gaitame.com/media/entry/2026/12/12/060200"
+    },
+    {
+     "id": "jp5",
+     "tag": "경기",
+     "cc": "JP",
+     "imp": 2,
+     "title": {
+      "ko": "14일 단칸 발표…대기업 제조업 DI +26으로 2p 개선 예상",
+      "en": "Monday's Tankan seen showing big manufacturers' mood up 2 points to +26",
+      "ja": "14日公表の日銀短観、大企業製造業DIは2ポイント改善の+26予想",
+      "vi": "Tankan thứ Hai dự báo tâm lý nhà sản xuất lớn tăng 2 điểm lên +26"
+     },
+     "sum": {
+      "ko": "14일 발표되는 일본은행 12월 단칸에서 대기업 제조업 업황판단지수(DI)가 9월보다 2포인트 오른 +26을 기록할 것으로 민간 예측 중앙값이 나왔다. AI 관련 수요가 개선을 이끄는 것으로 분석된다. 18일 금리 결정 직전 나오는 지표여서 인상 판단을 뒷받침할지가 관심이다.",
+      "en": "Private economists expect the BOJ's December Tankan, due Dec. 14, to show the large manufacturers' diffusion index rising 2 points from September to +26, according to the median forecast. AI-related demand is cited as the main driver. Landing just days before the Dec. 18 rate decision, a firm reading would reinforce the case for a hike.",
+      "ja": "14日に公表される日銀12月短観について、民間予測の中央値は大企業製造業の業況判断DIが9月調査から2ポイント改善の+26となった。AI関連需要が押し上げ要因とされる。18日の金融政策決定の直前に出る指標で、利上げ判断を補強するかが注目される。",
+      "vi": "Các chuyên gia tư nhân dự báo khảo sát Tankan tháng 12 của BOJ, công bố ngày 14/12, sẽ cho thấy chỉ số tâm lý của các nhà sản xuất lớn tăng 2 điểm so với tháng 9 lên +26 (trung vị dự báo). Nhu cầu liên quan đến AI được xem là động lực chính. Công bố ngay trước quyết định lãi suất ngày 18/12, kết quả tích cực sẽ củng cố khả năng tăng lãi suất."
+     },
+     "src": "日本経済新聞 (via Beloud)",
+     "url": "https://www.beloud.com/news/151860646"
+    },
+    {
+     "id": "jp6",
+     "tag": "투자",
+     "cc": "JP",
+     "imp": 1,
+     "title": {
+      "ko": "닛산, 미국 공장 3곳에 14억달러 투자…로그 하이브리드 생산",
+      "en": "Nissan to pour $1.4 billion into three US plants for Rogue Hybrid, Xterra",
+      "ja": "日産、米3工場に14億ドル投資　ローグHVやエクステラ生産へ",
+      "vi": "Nissan đầu tư 1,4 tỷ USD vào ba nhà máy tại Mỹ"
+     },
+     "sum": {
+      "ko": "닛산이 미국 공장 3곳에 약 14억달러를 투자한다고 11일 밝혔다. 약 7억달러는 테네시주 두 시설에 신형 로그 하이브리드 생산용으로, 나머지는 미시시피 공장의 엑스테라 등 프레임 차체 모델에 쓰인다. 현지 생산을 늘려 북미 실적을 회복하려는 구조조정 전략의 일환이다.",
+      "en": "Nissan said Friday it will invest about $1.4 billion across three U.S. plants. Roughly $700 million goes to two Tennessee sites for the new Rogue Hybrid, with the rest to its Mississippi plant for body-on-frame models such as the Xterra. The move deepens local production as the struggling automaker tries to rebuild its key North American business.",
+      "ja": "日産は11日、米国の3工場に約14億ドルを投資すると発表した。約7億ドルをテネシー州の2拠点に投じて新型ローグのハイブリッド車を生産し、残りはミシシッピ工場でエクステラなどのフレーム車に充てる。現地生産を厚くし、立て直し中の北米事業の収益回復を図る。",
+      "vi": "Nissan cho biết hôm thứ Sáu sẽ đầu tư khoảng 1,4 tỷ USD vào ba nhà máy tại Mỹ. Khoảng 700 triệu USD dành cho hai cơ sở ở Tennessee để sản xuất Rogue Hybrid mới, phần còn lại cho nhà máy Mississippi sản xuất các mẫu khung rời như Xterra. Động thái tăng sản xuất tại chỗ nhằm vực dậy mảng kinh doanh Bắc Mỹ then chốt của hãng."
+     },
+     "src": "Kyodo News (via Alo Japan)",
+     "url": "https://www.alojapan.com/1575736/kyodo-news-digest-dec-12/"
+    },
+    {
+     "id": "jp7",
+     "tag": "M&A",
+     "cc": "JP",
+     "imp": 1,
+     "title": {
+      "ko": "일본 M&A 주간 25건…인프로니아, 스바루흥업 TOB·이데미쓰 동물약 인수",
+      "en": "25 Japan M&A deals in a week: Infronia bids for Subaru Kogyo, Idemitsu buys drug unit",
+      "ja": "今週のM&A25件　インフロニアがスバル興業にTOB、出光は動物薬事業取得",
+      "vi": "Nhật Bản có 25 thương vụ M&A trong tuần, nổi bật Infronia và Idemitsu"
+     },
+     "sum": {
+      "ko": "12월 7~11일 일본에서 발표된 M&A는 25건으로 집계됐다. 인프로니아 홀딩스가 스바루흥업 완전 자회사화를 위한 공개매수를 발표했고, 이데미쓰코산은 가켄제약의 동물·농업용 약품 사업을 인수하며, 도모쿠는 베트남 포장업체를 사들여 현지 생산거점을 1곳에서 4곳으로 늘린다. 자본효율 압박 속 상장 자회사 정리와 해외 확장이 계속되고 있다.",
+      "en": "Japanese companies announced 25 M&A deals between Dec. 7 and 11. Infronia Holdings launched a tender offer to take Subaru Kogyo private, Idemitsu Kosan agreed to buy Kaken Pharmaceutical's animal and agricultural drug business, and Tomoku is acquiring a Vietnamese packaging firm, lifting its Vietnam sites from one to four. Pressure for capital efficiency keeps driving listed-subsidiary buyouts and overseas expansion.",
+      "ja": "12月7〜11日に発表された国内企業のM&Aは25件に上った。インフロニア・ホールディングスがスバル興業の完全子会社化へTOBを発表、出光興産は科研製薬の動物薬・農薬事業を取得し、トーモクはベトナムの包装会社を買収して現地拠点を1から4に増やす。資本効率向上の圧力を背景に、上場子会社の再編と海外展開が続いている。",
+      "vi": "Các doanh nghiệp Nhật Bản công bố 25 thương vụ M&A trong tuần 7–11/12. Infronia Holdings chào mua công khai để sở hữu toàn bộ Subaru Kogyo, Idemitsu Kosan mua mảng thuốc thú y và nông nghiệp của Kaken Pharmaceutical, còn Tomoku mua một công ty bao bì Việt Nam, nâng số cơ sở tại Việt Nam từ 1 lên 4. Áp lực nâng hiệu quả vốn tiếp tục thúc đẩy tái cơ cấu công ty con niêm yết và mở rộng ra nước ngoài."
+     },
+     "src": "MAonline",
+     "url": "https://maonline.jp/news/summary20261212"
+    }
+   ]
+  },
+  "west": {
+   "items": [
+    {
+     "id": "w1",
+     "tag": "통화정책",
+     "cc": "US",
+     "imp": 3,
+     "title": {
+      "ko": "쿡 연준 이사 \"2~3차례 추가 인상 필요\"…긴축 장기화 신호",
+      "en": "Fed's Cook says 'two or three more hikes' are needed after move to 4.25%",
+      "ja": "クックFRB理事「あと2〜3回の利上げが必要」 引き締め長期化を示唆",
+      "vi": "Thống đốc Fed Cook: cần thêm 2–3 lần tăng lãi suất nữa"
+     },
+     "sum": {
+      "ko": "리사 쿡 연준 이사는 11일(현지시간) 뉴욕 강연에서 \"긴축이 아직 충분하지 않다\"며 2~3차례 추가 인상이 적절하다고 말했다. 연준은 9일 만장일치(12-0)로 기준금리를 4.00~4.25%로 올렸고, 점도표상 9명이 2027년 2회, 8명이 3회 추가 인상을 예상한다. 10년물 국채금리는 일주일 새 5.01%에서 4.88%로 내려왔지만 1월 26~27일 회의의 추가 인상 경계는 여전하며, 쿡 이사 해임 권고 여부를 다룰 청문회가 14일 열릴 예정인 것으로 전해졌다.",
+      "en": "Governor Lisa Cook told a New York business economists' group on Friday that the Fed 'hasn't done enough tightening' and that two or three more hikes are in order. The Fed lifted rates unanimously to 4.00–4.25% on Wednesday, with nine officials pencilling in two more hikes in 2027 and eight seeing three. The 10-year yield eased to 4.88% from 5.01% a week earlier, but hawkish talk keeps the Jan. 26–27 meeting live; a hearing on whether to recommend Cook's dismissal is reportedly set for Monday.",
+      "ja": "リサ・クックFRB理事は11日、ニューヨークでの講演で「引き締めはまだ不十分」と述べ、あと2〜3回の利上げが適切との認識を示した。FRBは9日に全会一致で政策金利を4.00〜4.25%に引き上げ、2027年に2回の追加利上げを見込む参加者が9人、3回が8人に上る。10年債利回りは前週の5.01%から4.88%に低下したが、1月26〜27日会合での追加利上げ観測は根強く、クック氏の解任勧告をめぐる聴聞会は14日に予定されていると報じられている。",
+      "vi": "Thống đốc Fed Lisa Cook phát biểu tại New York hôm thứ Sáu rằng Fed \"thắt chặt chưa đủ\" và cần thêm 2–3 lần tăng lãi suất. Fed đã nhất trí (12-0) nâng lãi suất lên 4,00–4,25% hôm thứ Tư; 9 quan chức dự báo thêm 2 lần tăng trong năm 2027, 8 người dự báo 3 lần. Lợi suất trái phiếu 10 năm giảm về 4,88% từ 5,01% một tuần trước, nhưng khả năng tăng tiếp tại cuộc họp 26–27/1 vẫn để ngỏ; phiên điều trần về việc có đề nghị bãi nhiệm bà Cook được cho là diễn ra vào thứ Hai."
+     },
+     "src": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/12/we-havent-done-enough-feds-lisa-cook-wants-more-rate-hikes/"
+    },
+    {
+     "id": "w2",
+     "tag": "정책",
+     "cc": "US",
+     "imp": 2,
+     "title": {
+      "ko": "美 상원, 임시예산안 82-14 통과…셧다운 피하고 3월 19일까지 연장",
+      "en": "Senate clears stopgap 82-14, averting shutdown and funding government to March 19",
+      "ja": "米上院、つなぎ予算を82対14で可決 3月19日まで政府閉鎖を回避",
+      "vi": "Thượng viện Mỹ thông qua ngân sách tạm thời 82-14, tránh đóng cửa chính phủ đến 19/3"
+     },
+     "sum": {
+      "ko": "미 상원은 11일 밤 마감 몇 시간 전 하원을 통과한 임시예산안(CR)을 82대 14로 가결해 연방정부 셧다운을 피했다. 대부분 부처 예산을 현 수준으로 3월 19일까지 유지하고, 보훈·군사건설·입법부 예산은 회계연도 전체분으로 담았다. 다만 국방수권법(NDAA)·농업법 등은 별도 처리가 필요해 3월 재협상이 다음 재정 불확실성의 고비가 될 전망이다.",
+      "en": "Hours before a midnight deadline on Friday, the Senate passed the House-approved continuing resolution 82-14, sending it to President Trump and averting a shutdown. It keeps most agencies funded at current levels through March 19 and includes full-year bills for Veterans Affairs, military construction and the legislative branch. The defense policy bill and farm bill still need separate votes, setting up the next fiscal fight in March.",
+      "ja": "米上院は11日夜、期限の数時間前に下院可決済みのつなぎ予算案を82対14で可決し、政府閉鎖を回避した。大半の省庁は3月19日まで現行水準で予算が維持され、退役軍人・軍事建設・立法府については通年予算が盛り込まれた。国防権限法や農業法案は別途採決が必要で、3月に次の財政攻防が控える。",
+      "vi": "Chỉ vài giờ trước hạn chót nửa đêm thứ Sáu, Thượng viện Mỹ thông qua nghị quyết ngân sách tạm thời với tỷ lệ 82-14, chuyển lên Tổng thống Trump và tránh được việc chính phủ đóng cửa. Phần lớn cơ quan được cấp ngân sách ở mức hiện tại đến 19/3, kèm ngân sách cả năm cho Bộ Cựu chiến binh, xây dựng quân sự và cơ quan lập pháp. Dự luật quốc phòng và luật nông nghiệp vẫn cần bỏ phiếu riêng, mở ra cuộc đấu ngân sách tiếp theo vào tháng 3."
+     },
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+    },
+    {
+     "id": "w3",
+     "tag": "통화정책",
+     "cc": "UK",
+     "imp": 2,
+     "title": {
+      "ko": "英 '슈퍼 위크'…실업률·CPI 확인 뒤 17일 BOE 4.25% 인상 유력",
+      "en": "UK jobs and CPI data set the stage for expected BoE hike to 4.25% on Dec. 17",
+      "ja": "英国、雇用・CPI発表後の17日にBOEが4.25%へ利上げの公算",
+      "vi": "Dữ liệu việc làm và CPI Anh mở đường cho BoE tăng lãi suất lên 4,25% ngày 17/12"
+     },
+     "sum": {
+      "ko": "영국은 15일 실업률(예상 4.6%), 16일 11월 소비자물가(예상 3.6%→3.7%)를 잇달아 발표한 뒤 17일 영란은행(BOE) 통화정책회의를 맞는다. 시장은 기준금리 4.00%→4.25% 인상과 8-0-1 표결을 예상하며, 같은 날 ECB와 일본은행도 인상이 점쳐진다. 10월 GDP가 제로 성장에 그쳤는데도 물가가 다시 오르면 추가 긴축 기대가 커져 파운드화와 길트 금리를 흔들 수 있다.",
+      "en": "Britain releases unemployment (seen at 4.6%) on Tuesday and November CPI (seen rising to 3.7% from 3.6%) on Wednesday, a day before the Bank of England decides. A market preview expects Bank Rate to rise from 4.00% to 4.25% on an 8-0-1 vote, with the ECB and Bank of Japan also tipped to hike the same day. A hot CPI print despite October's zero GDP growth would raise the odds of further tightening and move gilts and sterling.",
+      "ja": "英国では15日に失業率(予想4.6%)、16日に11月CPI(予想3.6%→3.7%)が発表され、翌17日にイングランド銀行(BOE)が政策を決定する。市場予想は政策金利4.00%→4.25%への引き上げ、投票配分8-0-1で、同日にはECBと日銀も利上げが見込まれる。10月GDPがゼロ成長だったにもかかわらず物価が再加速すれば、追加引き締め観測でギルト利回りとポンドが動きそうだ。",
+      "vi": "Anh sẽ công bố tỷ lệ thất nghiệp (dự báo 4,6%) vào thứ Ba và CPI tháng 11 (dự báo tăng từ 3,6% lên 3,7%) vào thứ Tư, một ngày trước quyết định của Ngân hàng Trung ương Anh (BoE). Thị trường dự báo lãi suất tăng từ 4,00% lên 4,25% với tỷ lệ phiếu 8-0-1, trong khi ECB và BoJ cũng được cho là tăng lãi suất cùng ngày. Nếu lạm phát tăng dù GDP tháng 10 không tăng trưởng, kỳ vọng thắt chặt thêm sẽ tác động tới lợi suất gilt và đồng bảng."
+     },
+     "src": "FX Broker Trust",
+     "url": "https://www.fxbrokertrust.com/insights/market-preview-dec-1418-us-retail-sales-and-three-central-bank-decisions"
+    },
+    {
+     "id": "w4",
+     "tag": "경기",
+     "cc": "US",
+     "imp": 2,
+     "title": {
+      "ko": "美 이번 주 PPI·소매판매 발표…연말 쇼핑철 소비 체력 시험대",
+      "en": "PPI and November retail sales headline a key US data week as holiday shopping peaks",
+      "ja": "米国は今週PPIと小売売上高 年末商戦の消費力を試す",
+      "vi": "Tuần này Mỹ công bố PPI và doanh số bán lẻ tháng 11 giữa mùa mua sắm cuối năm"
+     },
+     "sum": {
+      "ko": "미국은 15일 11월 생산자물가지수(PPI), 16일 11월 소매판매, 17일 주간 실업수당 청구, 18일 미시간대 소비자심리 확정치를 차례로 발표한다. 이코노미스트들은 소매판매가 전월 대비 거의 보합에 그칠 것으로 본다. 연준이 2027년 추가 인상을 시사한 만큼 물가·소비 지표가 금리 경로 기대와 연말 증시 심리를 좌우할 전망이다.",
+      "en": "The coming week brings November producer prices on Tuesday, November retail sales on Wednesday, weekly jobless claims on Thursday and the final University of Michigan sentiment reading on Friday. Economists expect retail activity to be roughly flat from October. With the Fed signalling more hikes in 2027, the inflation and spending figures will steer rate expectations and year-end stock sentiment.",
+      "ja": "来週は15日に11月の生産者物価指数(PPI)、16日に11月小売売上高、17日に新規失業保険申請件数、18日にミシガン大消費者信頼感の確報が発表される。エコノミストは小売売上高が前月からほぼ横ばいになると予想している。FRBが2027年の追加利上げを示唆するなか、物価と消費の指標が金利見通しと年末の株式相場を左右しそうだ。",
+      "vi": "Tuần tới Mỹ công bố chỉ số giá sản xuất (PPI) tháng 11 vào thứ Ba, doanh số bán lẻ tháng 11 vào thứ Tư, số đơn xin trợ cấp thất nghiệp vào thứ Năm và chỉ số tâm lý người tiêu dùng chính thức của Đại học Michigan vào thứ Sáu. Giới kinh tế dự báo doanh số bán lẻ gần như đi ngang so với tháng trước. Khi Fed phát tín hiệu tăng lãi suất tiếp trong năm 2027, các số liệu lạm phát và tiêu dùng sẽ định hướng kỳ vọng lãi suất và tâm lý thị trường cuối năm."
+     },
+     "src": "AP (Yahoo Finance)",
+     "url": "https://ca.finance.yahoo.com/news/inflation-retail-sales-focus-week-090159041.html"
+    },
+    {
+     "id": "w5",
+     "tag": "경기",
+     "cc": "IL",
+     "imp": 2,
+     "title": {
+      "ko": "\"정착민 폭력 못 막으면 경제 타격\"…이스라엘 전문가들, 금융 제재·두뇌 유출 경고",
+      "en": "Israeli economists warn settler violence could bring financial sanctions and a tech brain drain",
+      "ja": "「入植者暴力を抑えねば経済に打撃」 イスラエル専門家が金融制裁と頭脳流出を警告",
+      "vi": "Chuyên gia Israel cảnh báo bạo lực của người định cư có thể kéo theo trừng phạt tài chính"
+     },
+     "sum": {
+      "ko": "츠비 엑스타인 전 이스라엘은행 부총재 등 전문가들은 아이젠코트 신임 총리가 서안 정착민 폭력을 억제하지 못하면 금융 부문 제재와 스타트업 인력 유출 같은 '고통스러운' 경제 충격이 올 수 있다고 경고했다. 영국·프랑스·캐나다는 정착촌 상품 수입 금지를 발표했고, 영국은 정착촌 건설 관련 이스라엘 기업 8곳을 제재했으며 2027년 6월까지 제재 체계를 갖출 계획이다. 내년 美 의회를 장악하는 민주당도 관련 제재 법안 2건을 발의해 은행·기술주 투자 심리에 부담이 될 수 있다.",
+      "en": "Former Bank of Israel deputy governor Zvi Eckstein and IBI Mutual Funds chair Elah Alkalay warned that if new PM Gadi Eisenkot fails to curb settler violence, Israel could face sanctions on its financial system and an exodus of start-ups. Britain, France and Canada have announced bans on settlement imports, and the UK has sanctioned eight Israeli firms, with a broader regime due by June 2027. Two Democratic sanctions bills are pending as the party takes Congress in the new year, a risk for Israeli banks and tech valuations.",
+      "ja": "元イスラエル銀行副総裁のツビ・エクスタイン氏やIBI投信のエラ・アルカライ会長は、アイゼンコット新首相が入植者の暴力を抑えられなければ、金融システムへの制裁やスタートアップの国外流出を招きかねないと警告した。英仏とカナダは入植地産品の輸入禁止を表明し、英国はイスラエル企業8社に制裁を科したうえで2027年6月までに制裁制度を整える方針だ。来年米議会を握る民主党も制裁法案2本を提出しており、銀行・テック株の重荷となり得る。",
+      "vi": "Cựu phó thống đốc Ngân hàng Israel Zvi Eckstein và Chủ tịch IBI Mutual Funds Elah Alkalay cảnh báo nếu tân Thủ tướng Gadi Eisenkot không kiềm chế bạo lực của người định cư, Israel có thể đối mặt trừng phạt nhắm vào hệ thống tài chính và làn sóng startup dời ra nước ngoài. Anh, Pháp và Canada đã tuyên bố cấm nhập hàng từ khu định cư; Anh trừng phạt 8 công ty Israel và sẽ hoàn thiện cơ chế trừng phạt trước tháng 6/2027. Phe Dân chủ, sắp nắm Quốc hội Mỹ từ năm mới, cũng đã đưa ra 2 dự luật trừng phạt — rủi ro cho cổ phiếu ngân hàng và công nghệ Israel."
+     },
+     "src": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/experts-warn-of-painful-economic-fallout-if-eisenkot-doesnt-tackle-settler-violence/"
+    },
+    {
+     "id": "w6",
+     "tag": "실적",
+     "cc": "US",
+     "imp": 2,
+     "title": {
+      "ko": "오라클·마이크론·나이키 실적 주간…주간 3% 급락한 증시 반등 시험",
+      "en": "Oracle, Micron and Nike earnings test a market that just lost 3% in a week",
+      "ja": "オラクル・マイクロン・ナイキが決算 週間3%安の米株に試金石",
+      "vi": "Oracle, Micron và Nike công bố kết quả kinh doanh, phép thử cho thị trường vừa mất 3%"
+     },
+     "sum": {
+      "ko": "이번 주 미국 증시는 14일 장 마감 후 오라클, 17일 마이크론과 나이키 실적 발표가 핵심이다. 오라클은 지난 분기 잔여이행의무(RPO)가 6,640억 달러에 달했지만 잉여현금흐름은 -50억 달러였고, 마이크론은 분기 매출 615억 달러(±15억 달러)를 제시한 바 있다. 3대 지수가 지난주 약 3% 하락한 가운데 AI 투자 수익성 확인 여부가 연말 랠리의 관건이다.",
+      "en": "Oracle reports after Monday's close, followed by Micron and Nike on Thursday. Oracle's last quarter showed $664 billion in remaining performance obligations but negative free cash flow of $5 billion, while Micron has guided quarterly revenue of $61.5 billion, plus or minus $1.5 billion. After all three major indexes fell about 3% last week, the AI-heavy reports will decide whether a year-end rally is still possible.",
+      "ja": "今週は14日引け後にオラクル、17日にマイクロンとナイキが決算を発表する。オラクルは前四半期に残存履行義務(RPO)が6640億ドルに達した一方、フリーキャッシュフローは50億ドルのマイナスだった。マイクロンは四半期売上高615億ドル(±15億ドル)を見込む。主要3指数が先週約3%下落するなか、AI関連決算が年末ラリーの行方を左右する。",
+      "vi": "Oracle công bố kết quả sau giờ đóng cửa thứ Hai, tiếp theo là Micron và Nike vào thứ Năm. Quý trước, nghĩa vụ thực hiện còn lại (RPO) của Oracle đạt 664 tỷ USD nhưng dòng tiền tự do âm 5 tỷ USD, còn Micron dự báo doanh thu quý 61,5 tỷ USD (±1,5 tỷ USD). Sau khi ba chỉ số chính giảm khoảng 3% tuần trước, các báo cáo gắn với AI sẽ quyết định khả năng tăng điểm cuối năm."
+     },
+     "src": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158"
+    },
+    {
+     "id": "w7",
+     "tag": "M&A",
+     "cc": "UK",
+     "imp": 1,
+     "title": {
+      "ko": "레고 가문 키르크비, 英 머린 잔여 지분 52.5% 인수…블랙스톤 엑시트",
+      "en": "Lego family's Kirkbi to buy remaining 52.5% of Merlin from Blackstone and CPP",
+      "ja": "レゴ創業家のKIRKBI、英マーリンの残り52.5%を取得へ ブラックストーンが撤退",
+      "vi": "Gia đình sáng lập Lego mua nốt 52,5% Merlin từ Blackstone và CPP"
+     },
+     "sum": {
+      "ko": "레고 창업 가문의 투자회사 키르크비가 레고랜드·마담투소 운영사인 영국 머린 엔터테인먼트의 잔여 지분 52.5%를 블랙스톤과 캐나다연금투자(CPP)로부터 인수하기로 했다. 머린은 2025년 매출 약 20억 파운드에도 4억600만 파운드의 순손실을 냈고 순외부부채가 38억5천만 파운드에 이른다. 거래 금액은 공개되지 않았으며, 2019년 비상장화 이후 사모펀드의 대형 엑시트로 2027년 상반기 완료가 목표다.",
+      "en": "Kirkbi, the Lego founding family's investment firm, agreed to buy the 52.5% of UK-based Legoland and Madame Tussauds operator Merlin Entertainments it doesn't already own from Blackstone and CPP Investments. Merlin posted a £406m net loss in 2025 on about £2bn of revenue and carries £3.85bn of net external debt. Terms weren't disclosed; the deal, a major private-equity exit seven years after the 2019 take-private, is expected to close in the first half of 2027.",
+      "ja": "レゴ創業家の投資会社KIRKBIは、レゴランドやマダム・タッソーを運営する英マーリン・エンターテインメンツの残り52.5%をブラックストーンとカナダ年金(CPP)から買い取ることで合意した。マーリンは2025年に約20億ポンドの売上高に対し4億600万ポンドの純損失を計上し、純外部負債は38億5000万ポンドに上る。金額は非公表で、2019年の非公開化以来の大型PEエグジットとなり、2027年上半期の完了を見込む。",
+      "vi": "Kirkbi, công ty đầu tư của gia đình sáng lập Lego, đồng ý mua 52,5% cổ phần còn lại của Merlin Entertainments (Anh) — đơn vị vận hành Legoland và Madame Tussauds — từ Blackstone và CPP Investments. Năm 2025, Merlin lỗ ròng 406 triệu bảng trên doanh thu khoảng 2 tỷ bảng, nợ ròng bên ngoài 3,85 tỷ bảng. Giá trị thương vụ không được công bố; giao dịch dự kiến hoàn tất trong nửa đầu năm 2027."
+     },
+     "src": "Skift",
+     "url": "https://skift.com/2026/12/11/legos-owners-buy-merlin-taking-full-control-of-a-struggling-theme-park-empire/"
+    },
+    {
+     "id": "w8",
+     "tag": "기업",
+     "cc": "US",
+     "imp": 1,
+     "title": {
+      "ko": "제트블루, 사우스웨스트·유나이티드와 매각 협상 무산…부채 84억 달러 부담",
+      "en": "JetBlue's sale talks with Southwest and United went nowhere, WSJ reports",
+      "ja": "ジェットブルー、サウスウエスト・ユナイテッドとの売却協議が不調 WSJ報道",
+      "vi": "JetBlue đàm phán bán mình với Southwest và United không thành, theo WSJ"
+     },
+     "sum": {
+      "ko": "월스트리트저널(WSJ)은 제트블루가 지난해 사우스웨스트, 올여름 유나이티드와 매각 협상을 벌였으나 성과 없이 끝났다고 보도했다. 제트블루는 9월 말 부채·금융리스가 84억 달러, 현금·투자자산이 16억3천만 달러이며, 이란 전쟁 관련 연료비가 13억 달러 늘어 3분기 2억5,700만 달러 적자를 냈다. 회사는 파산 가능성을 부인하지만 2029년 18억4천만 달러 만기 등 재무 부담이 항공업계 재편 논의를 자극할 수 있다.",
+      "en": "JetBlue held sale talks with Southwest last year and with United this summer, but neither went anywhere, according to a Wall Street Journal report. The carrier had $8.4bn of debt and finance leases and $1.63bn in cash and investments at end-September, and Iran-war fuel costs added $1.3bn, feeding a $257m third-quarter loss. Management insists bankruptcy is off the table, but maturities such as $1.84bn in 2029 keep consolidation speculation alive.",
+      "ja": "WSJによると、ジェットブルーは昨年サウスウエスト航空、今夏ユナイテッド航空と売却協議を行ったが、いずれも進展しなかった。同社は9月末時点で負債・ファイナンスリース84億ドル、現金・投資16億3000万ドルを抱え、イラン戦争に伴う燃料費が13億ドル膨らみ第3四半期は2億5700万ドルの赤字となった。経営陣は破綻を否定するが、2029年の18億4000万ドルの償還など財務負担が業界再編観測を支える。",
+      "vi": "Theo Wall Street Journal, JetBlue từng đàm phán bán mình với Southwest năm ngoái và với United mùa hè này nhưng đều không đi đến đâu. Cuối tháng 9, hãng có 8,4 tỷ USD nợ và thuê tài chính, 1,63 tỷ USD tiền mặt và đầu tư; chi phí nhiên liệu do chiến tranh Iran tăng thêm 1,3 tỷ USD, góp phần khiến quý III lỗ 257 triệu USD. Ban lãnh đạo bác bỏ khả năng phá sản, nhưng khoản nợ đáo hạn 1,84 tỷ USD năm 2029 tiếp tục nuôi đồn đoán sáp nhập."
+     },
+     "src": "NonRev Travel News (WSJ report)",
+     "url": "https://nonrevtravelnews.com/2026/12/12/jetblues-sale-talks-with-southwest-and-united-went-nowhere-report-says/"
+    },
+    {
+     "id": "w9",
+     "tag": "정책",
+     "cc": "IL",
+     "imp": 1,
+     "title": {
+      "ko": "아이젠코트 '북부 150억 셰켈 투자' 공약, 연정 합의서서 빠져",
+      "en": "Eisenkot's NIS 15bn pledge for northern Israel missing from coalition deal",
+      "ja": "アイゼンコット氏の「北部に150億シェケル」公約、連立合意から消える",
+      "vi": "Cam kết 15 tỷ shekel cho miền bắc Israel của ông Eisenkot vắng bóng trong thỏa thuận liên minh"
+     },
+     "sum": {
+      "ko": "아이젠코트 총리가 선거 기간 약속한 북부 지역 150억 셰켈(방호 인프라 60억, 산업·농업·교육·보건·관광 90억) 추가 투자가 연정 합의서에 구체적 금액 없이 빠졌다고 와이넷이 보도했다. 반면 유아교육 개혁 4억4천만 셰켈 등 연정 파트너 관련 예산은 명시됐다. 2027년 예산안은 병역법 확정 전까지 최종 표결이 불가능해 신정부의 재정 방향을 둘러싼 불확실성이 이어지고 있다.",
+      "en": "The NIS 15 billion in extra investment Gadi Eisenkot promised northern Israel during the campaign — NIS 6bn for protective infrastructure and NIS 9bn for industry, farming, education, health and tourism — carries no figure in the coalition agreement, Ynet reported. The deal does earmark NIS 440m for a kindergarten reform and other partner-linked sums. With the 2027 budget barred from final readings until the military-service law passes, the new government's fiscal path remains unclear.",
+      "ja": "アイゼンコット首相が選挙戦で約束した北部への150億シェケルの追加投資(防護インフラ60億、産業・農業・教育・医療・観光90億)が、連立合意に金額の明記なく盛り込まれなかったとYnetが報じた。一方で幼児教育改革に4億4000万シェケルなど、連立相手に関わる予算は明記された。2027年予算案は兵役法の成立まで最終採決ができず、新政権の財政運営には不透明感が残る。",
+      "vi": "Theo Ynet, khoản đầu tư bổ sung 15 tỷ shekel mà ông Gadi Eisenkot hứa cho miền bắc Israel khi tranh cử — 6 tỷ cho hạ tầng phòng vệ và 9 tỷ cho công nghiệp, nông nghiệp, giáo dục, y tế và du lịch — không được ghi con số cụ thể trong thỏa thuận liên minh. Thỏa thuận lại dành 440 triệu shekel cho cải cách giáo dục mầm non cùng các khoản khác gắn với các đối tác. Do ngân sách 2027 chưa thể biểu quyết cuối cùng trước khi luật nghĩa vụ quân sự được thông qua, định hướng tài khóa của chính phủ mới vẫn chưa rõ."
+     },
+     "src": "Ynetnews",
+     "url": "https://www.ynetnews.com/article/hjyhsyclqe"
+    }
+   ]
+  },
+  "global": {
+   "items": [
+    {
+     "id": "g1",
+     "tag": "부동산",
+     "cc": "CN",
+     "imp": 3,
+     "title": {
+      "ko": "中 국자위, 국유기업에 '부동산 신모델' 지원·개혁 지시…109개 국책사업 투자 확대",
+      "en": "China tells state firms to prop up property and step up reform, with 109 major projects in focus",
+      "ja": "中国国資委、国有企業に不動産「新モデル」支援と改革加速を指示　109の重大事業へ投資拡大",
+      "vi": "Trung Quốc yêu cầu doanh nghiệp nhà nước hỗ trợ bất động sản, đẩy mạnh cải cách và 109 dự án trọng điểm"
+     },
+     "sum": {
+      "ko": "중국 국유자산감독관리위원회(SASAC)가 11일 회의에서 국유기업들에 '부동산 발전 신모델' 구축을 적극 지원하고 새로운 국유기업 개혁에 나서라고 지시했다. 중앙경제공작회의(9~10일) 결정의 후속 조치로, 15차 5개년 계획의 109개 중대 프로젝트 투자 확대와 내수·고용 지원도 주문했다. 부동산 경기 부양 부담이 민간 개발사에서 국유기업과 연계 은행의 대차대조표로 옮겨갈 수 있어 중국 국유기업·은행주 투자자들이 주목할 대목이다.",
+      "en": "China's State-owned Assets Supervision and Administration Commission told central SOEs at a Dec 11 meeting to actively help build a 'new model of property development' and launch a fresh round of state-enterprise reform. The orders implement the Dec 9-10 Central Economic Work Conference and also call for more investment in the 109 major projects of the 15th Five-Year Plan plus support for domestic demand and jobs. Investors should watch whether the cost of stabilising housing shifts from private developers onto state balance sheets and the banks linked to them.",
+      "ja": "中国の国有資産監督管理委員会(国資委)は11日の会議で、中央国有企業に対し「不動産発展の新モデル」構築を積極的に支えるよう求め、新たな国有企業改革の実行も指示した。9〜10日の中央経済工作会議を受けた措置で、第15次5カ年計画の重大プロジェクト109件への投資拡大や内需・雇用支援も盛り込んだ。住宅市場の安定化コストが民間デベロッパーから国有企業や関連銀行へ移る可能性があり、国有企業株・銀行株の行方が焦点となる。",
+      "vi": "Ủy ban Giám sát và Quản lý tài sản nhà nước Trung Quốc (SASAC) ngày 11/12 yêu cầu các tập đoàn nhà nước tích cực tham gia xây dựng \"mô hình phát triển bất động sản mới\" và triển khai vòng cải cách doanh nghiệp nhà nước mới. Chỉ đạo này hiện thực hóa kết luận của Hội nghị Công tác Kinh tế Trung ương (9–10/12), kèm yêu cầu tăng đầu tư vào 109 dự án trọng điểm của Kế hoạch 5 năm lần thứ 15, hỗ trợ tiêu dùng và việc làm. Nhà đầu tư cần theo dõi khả năng gánh nặng cứu thị trường nhà ở chuyển từ chủ đầu tư tư nhân sang bảng cân đối của doanh nghiệp nhà nước và các ngân hàng liên quan."
+     },
+     "src": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms"
+    },
+    {
+     "id": "g2",
+     "tag": "통화정책",
+     "cc": "EU",
+     "imp": 2,
+     "title": {
+      "ko": "ECB, 17일 예금금리 2.75%로 인상 유력…유로화 7주 연속 하락 위기",
+      "en": "ECB seen hiking to 2.75% on Dec 17 as euro heads for 7th straight weekly loss",
+      "ja": "ECB、17日に預金金利2.75%へ利上げ観測　ユーロは7週連続安の瀬戸際",
+      "vi": "ECB được dự báo nâng lãi suất lên 2,75% ngày 17/12, euro hướng tới tuần giảm thứ 7 liên tiếp"
+     },
+     "sum": {
+      "ko": "시장은 유럽중앙은행(ECB)이 다음 주 17일 회의에서 예금금리를 0.25%p 올려 2.75%로 인상할 것으로 사실상 확신하고 있으며, 내년 3월 추가 인상 가능성도 반영하고 있다. 그럼에도 유로/달러는 연준의 매파적 기조에 밀려 1.08달러 안팎에 머물며 7주 연속 주간 하락을 앞두고 있고, 전날엔 2025년 4월 이후 최저인 1.0754달러까지 떨어졌다. ECB가 '마지막 인상'을 시사할지, 추가 긴축을 열어둘지가 유로화와 유럽 채권금리의 방향을 가를 전망이다.",
+      "en": "Markets have all but locked in a 25bp ECB hike at next week's Dec 17 meeting, lifting the deposit rate to 2.75%, and are also pricing another quarter-point move in March. Even so, EUR/USD hovered near 1.079 and was on track for a seventh straight weekly loss after touching 1.0754, its lowest since April 2025, as the hawkish Fed kept the dollar bid. Whether Lagarde signals a final hike or leaves the door open will steer the euro and Bund yields into year-end.",
+      "ja": "市場は来週17日のECB理事会で0.25%の利上げ(預金金利2.75%)をほぼ織り込み、来年3月の追加利上げも意識している。それでもユーロドルはFRBのタカ派姿勢によるドル高で1.079ドル前後にとどまり、前日には2025年4月以来の安値1.0754ドルを付け、7週連続の週間下落が視野に入った。ラガルド総裁が「最後の利上げ」を示唆するか追加引き締めの余地を残すかが、年末のユーロと独国債利回りを左右しそうだ。",
+      "vi": "Thị trường gần như chắc chắn ECB sẽ tăng lãi suất 0,25 điểm phần trăm tại cuộc họp ngày 17/12, đưa lãi suất tiền gửi lên 2,75%, đồng thời đặt cược thêm một lần tăng vào tháng 3. Dù vậy, EUR/USD chỉ quanh 1,079 và có nguy cơ giảm tuần thứ 7 liên tiếp sau khi chạm 1,0754 – thấp nhất kể từ tháng 4/2025 – do Fed giữ lập trường diều hâu. Việc bà Lagarde phát tín hiệu đây là lần tăng cuối hay để ngỏ thắt chặt thêm sẽ quyết định hướng đi của đồng euro và lợi suất trái phiếu Đức cuối năm."
+     },
+     "src": "FXStreet",
+     "url": "https://www.fxstreet.com/news/euro-eyes-seventh-consecutive-weekly-loss-amid-hawkish-fed-outlook-202612111507"
+    },
+    {
+     "id": "g3",
+     "tag": "원자재",
+     "cc": "GL",
+     "imp": 2,
+     "title": {
+      "ko": "금값, 금요일 1.3% 반등에도 주간 2% 하락…온스당 3,730달러 마감",
+      "en": "Gold rebounds 1.3% Friday to $3,730 but still logs near-2% weekly drop",
+      "ja": "金、金曜に1.3%反発し3730ドル　それでも週間では約2%下落",
+      "vi": "Vàng hồi 1,3% phiên thứ Sáu lên 3.730 USD nhưng vẫn mất gần 2% trong tuần"
+     },
+     "sum": {
+      "ko": "국제 금 현물 가격은 금요일 1.3% 올라 온스당 3,730달러로 한 주를 마쳤지만, 목요일 3,800달러 지지에 실패하며 약 4% 급락한 여파로 주간 기준 2% 가까이 하락했다. 연준의 0.25%p 인상(4.00~4.25%)과 내년 두 차례 추가 인상 시사, ECB·영란은행·일본은행의 긴축 예고가 금 보유 기회비용을 높인 탓이다. 다만 3분기 중앙은행 매입(321톤)이 하단을 받치고 있어, 다음 주 '중앙은행 슈퍼위크' 결과가 3,640달러 지지선 유지 여부를 좌우할 전망이다.",
+      "en": "Spot gold rose 1.3% on Friday to end the week at $3,730 an ounce, yet still fell almost 2% for the week after Thursday's near-4% plunge when it failed to hold $3,800. The Fed's 25bp hike to 4.00-4.25% with two more hikes signalled for 2027, plus expected tightening from the ECB, BoE and BoJ, raised the opportunity cost of holding bullion. Central-bank buying of 321 tonnes in Q3 is cushioning the downside, so next week's central-bank decisions will test support near $3,640.",
+      "ja": "金現物は金曜に1.3%上昇し1オンス3730ドルで週を終えたが、木曜に3800ドルを維持できず約4%急落した影響で、週間では2%近く下げた。FRBの0.25%利上げ(4.00〜4.25%)と2027年の追加2回利上げ示唆に加え、ECB・英中銀・日銀の引き締め観測が金保有の機会費用を押し上げた。第3四半期の中銀購入(321トン)が下支えしており、来週の中銀会合ラッシュが3640ドル近辺の支持線を試す展開になりそうだ。",
+      "vi": "Giá vàng giao ngay tăng 1,3% phiên thứ Sáu, khép tuần ở 3.730 USD/ounce, nhưng vẫn giảm gần 2% cả tuần sau cú lao dốc gần 4% hôm thứ Năm khi không giữ được mốc 3.800 USD. Việc Fed tăng lãi suất 0,25 điểm phần trăm lên 4,00–4,25% và phát tín hiệu thêm hai lần tăng trong năm 2027, cùng kỳ vọng thắt chặt từ ECB, BoE và BoJ, làm tăng chi phí cơ hội nắm giữ vàng. Lực mua 321 tấn của các ngân hàng trung ương trong quý III đang đỡ giá, nên loạt quyết định lãi suất tuần tới sẽ thử thách vùng hỗ trợ 3.640 USD."
+     },
+     "src": "FX Leaders",
+     "url": "https://www.fxleaders.com/news/2026/12/12/gold-price-forecast-xau-usd-rebounds-to-3730-ahead-of-central-bank-week/"
+    },
+    {
+     "id": "g4",
+     "tag": "원유",
+     "cc": "SA",
+     "imp": 1,
+     "title": {
+      "ko": "사우디·UAE·이라크, 호르무즈 우회 송유관 확충…2028년까지 하루 700만~800만 배럴",
+      "en": "Saudi, UAE and Iraq aim to add 7-8m bpd of Hormuz-bypass export capacity by 2028",
+      "ja": "サウジ・UAE・イラク、ホルムズ迂回の輸出能力を2028年までに日量700万〜800万バレル増強へ",
+      "vi": "Saudi Arabia, UAE và Iraq mở rộng đường ống tránh Hormuz, thêm 7–8 triệu thùng/ngày đến 2028"
+     },
+     "sum": {
+      "ko": "사우디아라비아·UAE·이라크가 2028년까지 호르무즈 해협을 거치지 않는 원유 수출 능력을 하루 700만~800만 배럴 늘리는 계획을 추진 중이다. 사우디는 동서 송유관을 하루 700만 배럴에서 1,000만 배럴로 확대하고, UAE 아드녹(ADNOC)은 2027년까지 푸자이라 경유 수출 능력을 두 배로, 이라크는 150억 달러 규모(하루 200만 배럴) 송유관을 건설한다. 걸프 원유 수출은 이미 전쟁 전의 80~100% 수준으로 회복된 반면 정제유는 40%에 그쳐, 중장기적으로 유가의 지정학 프리미엄을 낮추는 요인이 될 수 있다.",
+      "en": "Saudi Arabia, the UAE and Iraq are working to add 7-8 million barrels a day of crude export capacity that avoids the Strait of Hormuz by 2028. Riyadh plans to lift its East-West pipeline from 7 million to 10 million bpd, ADNOC aims to double exports via Fujairah by 2027, and Iraq has a $15 billion, 2 million bpd line in the works. Gulf crude exports are already back to 80-100% of pre-war levels while refined products lag at about 40%, so the build-out could steadily shrink oil's geopolitical risk premium.",
+      "ja": "サウジアラビア、UAE、イラクは2028年までに、ホルムズ海峡を通らない原油輸出能力を日量700万〜800万バレル上積みする計画を進めている。サウジは東西パイプラインを日量700万バレルから1000万バレルへ拡張、UAEのADNOCは2027年までにフジャイラ経由の輸出能力を倍増、イラクは150億ドル・日量200万バレルの新パイプラインを建設する。湾岸の原油輸出は戦前の8〜10割まで回復した一方、石油製品は約4割にとどまり、中長期的に原油の地政学プレミアム縮小につながる可能性がある。",
+      "vi": "Saudi Arabia, UAE và Iraq đang đặt mục tiêu bổ sung 7–8 triệu thùng/ngày công suất xuất khẩu dầu không đi qua eo biển Hormuz vào năm 2028. Riyadh nâng đường ống Đông–Tây từ 7 lên 10 triệu thùng/ngày, ADNOC muốn tăng gấp đôi xuất khẩu qua Fujairah vào 2027, còn Iraq triển khai tuyến ống 15 tỷ USD công suất 2 triệu thùng/ngày. Xuất khẩu dầu thô vùng Vịnh đã phục hồi 80–100% mức trước chiến tranh nhưng sản phẩm tinh chế mới đạt khoảng 40%, nên các dự án này có thể dần thu hẹp phần bù rủi ro địa chính trị trong giá dầu."
+     },
+     "src": "Iraqi News",
+     "url": "https://www.iraqinews.com/iraq/iraq-saudi-arabia-uae-expand-oil-pipelines-bypass-strait-of-hormuz-2028-december-2026/"
+    },
+    {
+     "id": "g5",
+     "tag": "환율",
+     "cc": "IN",
+     "imp": 1,
+     "title": {
+      "ko": "인도 외환보유액 4주 연속 감소, 6,986억 달러…금 보유액은 47억 달러 급증",
+      "en": "India's FX reserves fall for 4th week to $698.6bn even as gold holdings jump $4.7bn",
+      "ja": "インド外貨準備、4週連続減の6986億ドル　金保有は47億ドル急増",
+      "vi": "Dự trữ ngoại hối Ấn Độ giảm tuần thứ 4 liên tiếp còn 698,59 tỷ USD, vàng tăng 4,74 tỷ USD"
+     },
+     "sum": {
+      "ko": "인도중앙은행(RBI)에 따르면 12월 4일로 끝난 주 외환보유액은 8억200만 달러 줄어든 6,985억9천만 달러로 4주 연속 감소했다. 외화자산이 54억6천만 달러 급감한 5,795억9천만 달러를 기록한 반면, 금 보유액은 47억4천만 달러 늘어 959억3천만 달러가 됐다. 외화자산 감소는 달러당 92루피대까지 밀린 루피화 방어를 위한 RBI의 시장 개입을 시사해, 7,000억 달러 선 아래에서 개입 여력이 얼마나 유지될지가 관심사다.",
+      "en": "India's foreign-exchange reserves slipped $802 million to $698.59 billion in the week to Dec 4, the fourth weekly decline in a row, RBI data showed. Foreign currency assets dropped $5.46 billion to $579.59 billion, while gold reserves climbed $4.74 billion to $95.93 billion. The fall in currency assets points to RBI intervention to defend a rupee trading around 92 per dollar, putting the central bank's firepower below the $700 billion mark in focus.",
+      "ja": "インド準備銀行(RBI)によると、12月4日までの週の外貨準備高は8億200万ドル減の6985億9000万ドルとなり、4週連続で減少した。外貨資産が54億6000万ドル減の5795億9000万ドルに落ち込む一方、金準備は47億4000万ドル増の959億3000万ドルに膨らんだ。外貨資産の減少は1ドル=92ルピー台で推移するルピーを支えるためのRBIの介入を示唆しており、7000億ドルを割り込んだ介入余力に注目が集まる。",
+      "vi": "Theo RBI, dự trữ ngoại hối của Ấn Độ trong tuần kết thúc ngày 4/12 giảm 802 triệu USD xuống 698,59 tỷ USD, tuần giảm thứ tư liên tiếp. Tài sản ngoại tệ giảm mạnh 5,46 tỷ USD còn 579,59 tỷ USD, trong khi dự trữ vàng tăng 4,74 tỷ USD lên 95,93 tỷ USD. Tài sản ngoại tệ sụt giảm cho thấy RBI đang can thiệp để đỡ đồng rupee quanh mức 92 rupee/USD, khiến dư địa can thiệp khi dự trữ xuống dưới mốc 700 tỷ USD trở thành tâm điểm."
+     },
+     "src": "Xinhua",
+     "url": "https://english.news.cn/asiapacific/20261212/75fb2ea698cf4592bfb3fa10fc6d6779/c.html"
+    }
+   ]
+  },
+  "vn": {
+   "items": [
+    {
+     "id": "v1",
+     "tag": "증시",
+     "cc": "VN",
+     "imp": 3,
+     "title": {
+      "ko": "HNX 종목 약 300개, 12월 28일 호찌민거래소로 이전…가격제한폭 ±7%로 축소",
+      "en": "Nearly 300 HNX stocks move to HoSE on Dec 28, price band tightens to 7%",
+      "ja": "ハノイ取引所の約300銘柄、12月28日にホーチミン取引所へ移管　値幅制限は±7%に縮小",
+      "vi": "Gần 300 cổ phiếu HNX sang HoSE từ 28/12, biên độ thu hẹp còn 7%"
+     },
+     "sum": {
+      "ko": "하노이증권거래소(HNX) 상장 종목 약 300개가 12월 28일부터 호찌민증권거래소(HoSE)에서 거래된다. 일일 가격제한폭은 기존 ±10%에서 ±7%로 좁아지고, 이전 종목은 첫날부터 VN-Index에 편입된다. SSI리서치는 HNX 종목이 시가총액의 5.1%, 거래대금의 5.7%에 그쳐 단기 지수 영향은 제한적이라고 보지만, 두 거래소 규칙과 데이터를 하나로 묶는 시장 구조 개편의 핵심 단계다.",
+      "en": "Around 300 stocks listed on the Hanoi Stock Exchange will start trading on HoSE from December 28, with their daily price limit cut from ±10% to ±7%. The shares join the VN-Index from day one. SSI Research expects little immediate impact on the index because HNX stocks make up only 5.1% of market cap and 5.7% of trading value. Still, the move is a key step in merging the two exchanges' rules and data.",
+      "ja": "ハノイ証券取引所（HNX）に上場する約300銘柄が12月28日からホーチミン証券取引所（HoSE）で取引される。1日の値幅制限は±10%から±7%に縮小され、移管銘柄は初日からVN指数に組み入れられる。SSIリサーチは、HNX銘柄は時価総額の5.1%、売買代金の5.7%にとどまるため指数への短期的影響は小さいとみる。ただ、両取引所のルールとデータを統一する市場構造改革の重要な一歩となる。",
+      "vi": "Gần 300 cổ phiếu đang niêm yết trên HNX sẽ chuyển sang giao dịch tại HoSE từ ngày 28/12, biên độ dao động giá thu hẹp từ ±10% xuống ±7%. Các mã này được tính vào VN-Index ngay từ phiên đầu. SSI Research cho rằng tác động tức thời lên chỉ số không lớn vì nhóm HNX chỉ chiếm 5,1% vốn hóa và 5,7% giá trị giao dịch. Dù vậy, đây là bước quan trọng để thống nhất quy chế và dữ liệu giữa hai sàn."
+     },
+     "src": "Hanoi Radio Television (hanoionline.vn)",
+     "url": "https://hanoionline.vn/gan-300-co-phieu-hnx-chuyen-sang-hose-bien-do-con-7-246261212174122475.htm"
+    },
+    {
+     "id": "v2",
+     "tag": "채권",
+     "cc": "VN",
+     "imp": 2,
+     "title": {
+      "ko": "감사원 \"2035년 국채 상환액 462조 동…평년의 3.2배로 급증\"",
+      "en": "State Audit: government bond repayments to spike to VND462 trillion in 2035, 3.2x the norm",
+      "ja": "国家会計検査院「2035年の国債償還は462兆ドン、平年の3.2倍に急増」",
+      "vi": "Kiểm toán Nhà nước: Nợ trái phiếu Chính phủ đáo hạn năm 2035 lên gần 462.000 tỷ đồng, gấp 3,2 lần bình quân"
+     },
+     "sum": {
+      "ko": "베트남 국가감사원은 2025년 결산 감사보고서에서 10년물 위주 발행 탓에 2035년 만기 국채가 약 461조 8,930억 동으로, 2025~2033년 연평균의 약 3.2배에 이른다고 지적했다. 2025년 말 공공부채는 4,280조 동(GDP 대비 33.35%)으로 9.4% 늘었고 재정적자는 GDP의 3.1%였다. 부채 지표는 국회 상한선 안에 있지만, 만기 집중은 향후 국채 발행 구조와 금리에 부담 요인이다.",
+      "en": "In its audit of the 2025 state budget, the State Audit of Vietnam warned that government bonds maturing in 2035 will total about VND461.9 trillion. That is roughly 3.2 times the annual average for 2025-2033, because issuance was concentrated in 10-year paper. Public debt rose 9.4% to VND4.28 quadrillion, or 33.35% of GDP, at end-2025, and the budget deficit reached 3.1% of GDP. All ratios remain within National Assembly ceilings, but the maturity bunching could weigh on future issuance plans and yields.",
+      "ja": "ベトナム国家会計検査院は2025年度決算の監査報告で、10年債に発行が偏った結果、2035年に満期を迎える国債が約461兆8930億ドンに達し、2025〜2033年の年平均の約3.2倍になると指摘した。2025年末の公的債務は前年比9.4%増の4280兆ドン（GDP比33.35%）、財政赤字はGDP比3.1%だった。指標は国会の上限内にあるものの、償還の集中は今後の国債発行計画と利回りの重荷になりうる。",
+      "vi": "Trong báo cáo kiểm toán quyết toán ngân sách năm 2025, Kiểm toán Nhà nước cảnh báo lượng trái phiếu Chính phủ đáo hạn năm 2035 khoảng 461.893 tỷ đồng, gấp gần 3,2 lần bình quân giai đoạn 2025-2033, do phát hành dồn vào kỳ hạn 10 năm. Nợ công cuối 2025 tăng 9,4% lên hơn 4,28 triệu tỷ đồng, tương đương 33,35% GDP, bội chi ở mức 3,1% GDP. Các chỉ tiêu vẫn trong ngưỡng Quốc hội cho phép, nhưng áp lực trả nợ dồn cục có thể tác động đến kế hoạch phát hành và lợi suất trái phiếu."
+     },
+     "src": "VnExpress",
+     "url": "https://vnexpress.net/ap-luc-tra-no-trai-phieu-chinh-phu-se-dot-bien-vao-nam-2035-5155472.html"
+    },
+    {
+     "id": "v3",
+     "tag": "증시",
+     "cc": "VN",
+     "imp": 2,
+     "title": {
+      "ko": "SGI캐피털 \"주담대 상환 위해 주식 매도…증시 디레버리징 6~12개월\"",
+      "en": "SGI Capital: investors dump stocks to repay mortgages; market deleveraging may take 6-12 months",
+      "ja": "SGIキャピタル「住宅ローン返済で株売り、株式市場のデレバレッジに6〜12カ月」",
+      "vi": "SGI Capital: Nhà đầu tư bán cổ phiếu trả nợ vay mua nhà, thị trường cần 6-12 tháng giảm đòn bẩy"
+     },
+     "sum": {
+      "ko": "운용사 SGI캐피털은 부동산 가격 하락과 유동성 경색으로 가계가 주담대 상환 압박을 받으면서 보유 주식을 팔고 있다고 분석했다. 가계부채는 GDP의 60%를 넘고 자산의 60~80%가 부동산이며, 12월 HoSE 일평균 거래대금은 7조~8조 동으로 2020년 이후 최저다. SGI는 증시 디레버리징에 6~12개월, 부동산은 2~3년이 걸릴 것으로 내다봐 연말 수급 부진이 이어질 수 있음을 시사했다.",
+      "en": "Fund manager SGI Capital says falling, illiquid property prices are squeezing households with mortgages, pushing them to sell stocks to meet repayments. Household debt exceeds 60% of GDP, property makes up 60-80% of household assets, and HoSE matched trading has shrunk to VND7-8 trillion a session in December, the lowest since 2020. SGI expects stock-market deleveraging to take 6-12 months and real estate 2-3 years, which suggests weak demand for shares may persist.",
+      "ja": "運用会社SGIキャピタルは、不動産価格の下落と流動性の低下で住宅ローンを抱える家計の返済負担が増し、保有株の売却につながっていると分析した。家計債務はGDPの60%を超え、家計資産の60〜80%を不動産が占める。12月のHoSE売買代金は1日7兆〜8兆ドンと2020年以来の低水準だ。SGIは株式市場のデレバレッジに6〜12カ月、不動産に2〜3年かかると予想しており、需給の弱さが続く可能性を示した。",
+      "vi": "Quỹ SGI Capital nhận định giá bất động sản giảm và kém thanh khoản đang gây áp lực trả nợ lên các hộ vay mua nhà, buộc họ bán cổ phiếu. Nợ hộ gia đình vượt 60% GDP, bất động sản chiếm 60-80% tài sản hộ gia đình, còn giá trị khớp lệnh trên HoSE trong tháng 12 chỉ khoảng 7.000-8.000 tỷ đồng mỗi phiên, thấp nhất từ năm 2020. SGI dự báo thị trường chứng khoán cần 6-12 tháng để giảm đòn bẩy, bất động sản cần 2-3 năm, nên dòng tiền có thể còn yếu."
+     },
+     "src": "VnExpress",
+     "url": "https://vnexpress.net/sgi-capital-nha-dau-tu-ban-co-phieu-de-tra-no-vay-mua-nha-5155387.html"
+    },
+    {
+     "id": "v4",
+     "tag": "무역",
+     "cc": "VN",
+     "imp": 2,
+     "title": {
+      "ko": "또 럼 서기장, 재무·산업장관 대동 G20 참석차 방미…12~15일 4일간",
+      "en": "To Lam heads to US G20 summit with finance and trade ministers for 4-day trip",
+      "ja": "トー・ラム書記長、財務・商工相を伴いG20出席のため訪米　12〜15日",
+      "vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự G20 tại Mỹ, đoàn có Bộ trưởng Tài chính và Công Thương"
+     },
+     "sum": {
+      "ko": "또 럼 베트남 서기장 겸 국가주석이 트럼프 대통령 초청으로 12일 하노이를 떠나 12~15일 미국에서 G20 정상회의와 양자 일정을 소화한다. 응오 반 뚜언 재무장관, 레 마인 훙 산업무역장관 등 12명이 동행하며, 에너지·인프라·반도체·AI·디지털경제 협력과 신규 무역 프로젝트가 의제다. 대미 무역 관계와 투자 유치 측면에서 구체적 합의가 나올지 주목된다.",
+      "en": "General Secretary and President To Lam left Hanoi on December 12 at President Trump's invitation for the G20 Summit and bilateral meetings in the US through December 15. His 12-member delegation includes Finance Minister Ngo Van Tuan and Industry and Trade Minister Le Manh Hung. The bilateral agenda covers energy, infrastructure, semiconductors, AI, the digital economy and new trade projects. Investors will watch for concrete deals affecting Vietnam's trade ties with the US.",
+      "ja": "ベトナムのトー・ラム書記長兼国家主席は12日、トランプ大統領の招待で米国へ出発した。15日までG20首脳会議と二国間会談に臨む。ゴー・バン・トゥアン財務相、レ・マイン・フン商工相ら12人が同行し、エネルギー、インフラ、半導体、AI、デジタル経済での協力や新たな貿易案件が議題となる。対米貿易関係や投資誘致で具体的な合意が出るかが焦点だ。",
+      "vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm rời Hà Nội ngày 12/12 theo lời mời của Tổng thống Trump để dự Hội nghị thượng đỉnh G20 và các hoạt động song phương tại Mỹ đến ngày 15/12. Đoàn gồm 12 thành viên, trong đó có Bộ trưởng Tài chính Ngô Văn Tuấn và Bộ trưởng Công Thương Lê Mạnh Hùng. Chương trình song phương tập trung vào năng lượng, hạ tầng, bán dẫn, AI, kinh tế số và các dự án thương mại mới. Giới đầu tư chờ xem chuyến đi có mang lại thỏa thuận cụ thể cho quan hệ thương mại Việt - Mỹ hay không."
+     },
+     "src": "VnEconomy",
+     "url": "https://en.vneconomy.vn/general-secretary-president-to-lam-departs-for-g20-summit-and-bilateral-engagements-in-the-us.htm"
+    },
+    {
+     "id": "v5",
+     "tag": "투자",
+     "cc": "VN",
+     "imp": 1,
+     "title": {
+      "ko": "동나이, 2조 동 규모 484ha 민흥 산업단지 착공…올해 5번째",
+      "en": "Dong Nai breaks ground on VND2 trillion, 484-ha Minh Hung industrial park, its 5th this year",
+      "ja": "ドンナイ、2兆ドン・484haのミンフン工業団地を着工　今年5カ所目",
+      "vi": "Đồng Nai khởi công KCN Minh Hưng 484 ha, vốn gần 2.000 tỷ đồng, khu thứ 5 trong năm"
+     },
+     "sum": {
+      "ko": "동나이시는 12일 팜 지아 뚝 수석부총리가 참석한 가운데 약 2조 동이 투입되는 484ha 규모 민흥 산업단지 착공식을 열었다. 올해 동나이에서 착공한 다섯 번째 산단으로, 다섯 곳을 합친 면적은 2,000ha를 넘는다. 동나이에는 이미 44개 산단이 가동 중이며 40여 개국에서 440억 달러 이상의 투자를 유치해, 남부 제조업 FDI 수요가 꾸준함을 보여준다.",
+      "en": "Dong Nai held a groundbreaking on December 12 for the 484-hectare Minh Hung industrial park, a project worth nearly VND2 trillion, attended by Permanent Deputy Prime Minister Pham Gia Tuc. It is the fifth park started in Dong Nai this year, bringing the combined area to more than 2,000 ha. The city already has 44 operating parks with over $44 billion in registered capital from more than 40 countries, a sign of steady manufacturing FDI demand in the south.",
+      "ja": "ドンナイ市は12日、ファム・ザー・トゥック筆頭副首相の出席のもと、総投資額約2兆ドン、面積484haのミンフン工業団地の起工式を開いた。同市で今年着工した5カ所目の工業団地で、5カ所の合計面積は2000haを超える。市内では既に44の工業団地が稼働し、40以上の国・地域から登録資本440億ドル超を集めており、南部の製造業向けFDI需要が底堅いことを示す。",
+      "vi": "Sáng 12/12, Đồng Nai khởi công Khu công nghiệp Minh Hưng rộng khoảng 484 ha, vốn gần 2.000 tỷ đồng, với sự tham dự của Phó Thủ tướng Thường trực Phạm Gia Túc. Đây là KCN thứ 5 được khởi công tại Đồng Nai trong năm, nâng tổng diện tích lên hơn 2.000 ha. Địa phương hiện có 44 KCN đang hoạt động, thu hút nhà đầu tư từ hơn 40 quốc gia và vùng lãnh thổ với tổng vốn đăng ký trên 44 tỷ USD, cho thấy nhu cầu FDI sản xuất ở phía Nam vẫn ổn định."
+     },
+     "src": "VnExpress",
+     "url": "https://vnexpress.net/dong-nai-co-them-khu-cong-nghiep-2-000-ty-dong-5155388.html"
+    },
+    {
+     "id": "v6",
+     "tag": "기업",
+     "cc": "VN",
+     "imp": 1,
+     "title": {
+      "ko": "태국 센트럴리테일, 베트남 9개월 매출 약 10억 달러…4% 감소",
+      "en": "Thailand's Central Retail books nearly $1bn in Vietnam sales over 9 months, down 4%",
+      "ja": "タイのセントラル・リテール、ベトナム9カ月売上高は約10億ドル　4%減",
+      "vi": "Central Retail thu gần 1 tỷ USD tại Việt Nam sau 9 tháng, giảm 4%"
+     },
+     "sum": {
+      "ko": "GO!·Tops Market을 운영하는 태국 센트럴리테일의 올해 1~9월 베트남 매출은 341억 바트(약 10억 달러)로 전년보다 4% 줄었다. 응우옌킴 매각 여파로 가전 매출이 55% 급감한 반면 식품은 0.6%, 패션은 31% 늘었다. 베트남은 전체 매출의 19.7%를 차지하는 2대 시장으로, 회사는 향후 10년간 15억 달러를 추가 투자할 계획이다.",
+      "en": "Central Retail, the Thai operator of GO! and Tops Market, generated 34.1 billion baht (nearly $1 billion) in Vietnam in the first nine months, down 4% year-on-year. Electronics sales fell 55% after it sold Nguyen Kim, while food edged up 0.6% and fashion jumped 31%. Vietnam is its second-largest market at 19.7% of group revenue, and the company plans to invest another $1.5 billion there over the next decade.",
+      "ja": "「GO!」「Tops Market」を展開するタイのセントラル・リテールは、1〜9月のベトナム売上高が341億バーツ（約10億ドル）と前年同期比4%減だった。グエンキム売却で家電売上が55%落ち込んだ一方、食品は0.6%増、ファッションは31%増えた。ベトナムはグループ売上の19.7%を占める第2の市場で、同社は今後10年で15億ドルを追加投資する計画だ。",
+      "vi": "Central Retail, tập đoàn Thái Lan sở hữu GO! và Tops Market, đạt doanh thu 34,1 tỷ baht (gần 1 tỷ USD) tại Việt Nam trong 9 tháng, giảm 4% so với cùng kỳ. Mảng điện máy giảm 55% sau khi bán Nguyễn Kim, trong khi thực phẩm tăng 0,6% và thời trang tăng hơn 31%. Việt Nam là thị trường lớn thứ hai, chiếm 19,7% doanh thu toàn tập đoàn, và công ty dự kiến đầu tư thêm 1,5 tỷ USD trong thập kỷ tới."
+     },
+     "src": "VnExpress",
+     "url": "https://vnexpress.net/dai-gia-ban-le-thai-lan-thu-1-ty-usd-o-viet-nam-5155537.html"
+    }
+   ]
+  },
+  "kr": {
+   "items": [
+    {
+     "id": "k1",
+     "tag": "증시",
+     "cc": "KR",
+     "imp": 3,
+     "title": {
+      "ko": "'검은 금요일' 뒤 코스피, 다음 주 5000~5900 전망…미·중 정상회담이 분수령",
+      "en": "After 'Black Friday', KOSPI seen at 5,000-5,900 next week as US-China summit looms",
+      "ja": "「ブラックフライデー」後のKOSPI、来週は5000～5900予想　米中首脳会談が分岐点",
+      "vi": "Sau 'Thứ Sáu đen', KOSPI được dự báo dao động 5.000-5.900 điểm tuần tới, chờ thượng đỉnh Mỹ-Trung"
+     },
+     "sum": {
+      "ko": "코스피는 지난주 3.38% 떨어진 5,064.32로 마감했고, 반도체 업종은 한 주 새 6.1% 밀렸다. 외국인은 12월 3~9일에만 2조9천억원 넘게 순매도했다. NH투자증권은 다음 주 지수 범위를 5000~5900으로 제시하며, 14일 G20 계기 미·중 정상회담과 15일 미국 PPI, 마이크론 실적, ECB(17일)·BOJ(18일) 회의를 통과하면 반등 여지가 있다고 봤다.",
+      "en": "The KOSPI lost 3.38% last week to close at 5,064.32, and chip stocks fell 6.1% over the week. Foreign investors sold a net ₩2.9 trillion between Dec 3 and 9 alone. NH Investment & Securities sees a 5,000-5,900 range next week and says a rebound is possible once markets clear the Dec 14 US-China summit at the G20, the Dec 15 US PPI print, Micron earnings and the ECB (Dec 17) and BOJ (Dec 18) decisions.",
+      "ja": "KOSPIは先週3.38%下げて5064.32で引け、半導体株は週間で6.1%安となった。外国人は12月3～9日だけで2.9兆ウォン超を売り越した。NH投資証券は来週の予想レンジを5000～5900とし、14日のG20に合わせた米中首脳会談、15日の米PPI、マイクロン決算、ECB（17日）・日銀（18日）会合を通過すれば反発余地があるとみる。",
+      "vi": "KOSPI mất 3,38% trong tuần qua, đóng cửa ở 5.064,32 điểm, riêng nhóm chip giảm 6,1%. Khối ngoại bán ròng hơn 2.900 tỷ won chỉ trong ngày 3-9/12. NH Investment & Securities dự báo vùng 5.000-5.900 điểm cho tuần tới và cho rằng thị trường có thể hồi phục nếu vượt qua thượng đỉnh Mỹ-Trung bên lề G20 ngày 14/12, số liệu PPI Mỹ ngày 15/12, kết quả kinh doanh của Micron cùng các cuộc họp của ECB (17/12) và BOJ (18/12)."
+     },
+     "src": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2659961"
+    },
+    {
+     "id": "k2",
+     "tag": "환율",
+     "cc": "KR",
+     "imp": 2,
+     "title": {
+      "ko": "연저점 찍은 원·달러 환율 1,327원으로 반등…이번 주 1,320원대 공방 예상",
+      "en": "Won slips back to 1,327.7 after 2-year high; 1,320s range expected as ECB, BOJ decide",
+      "ja": "ウォン相場、年初来高値から1ドル＝1327ウォンに反落　今週は1320ウォン台の攻防か",
+      "vi": "Tỷ giá won bật lên 1.327,7 won/USD sau đáy năm, tuần này dự báo quanh 1.320 won"
+     },
+     "sum": {
+      "ko": "원·달러 환율은 11일 1,327.7원으로 한 주간 5원 올랐다. 전주 초에는 약 2년 2개월 만의 최저인 1,314.4원까지 내려갔지만, 코스피 폭락과 외국인 주식 매도로 장중 1,335.3원까지 치솟았다. 시장은 이번 주 1,320원대 거래를 예상하며, ECB·BOJ의 0.25%p 인상 신호가 강하면 달러 약세로 1,310원대 재진입 가능성도 거론된다.",
+      "en": "The won closed at 1,327.7 per dollar on Dec 11, 5 won weaker on the week. It had touched 1,314.4 early the previous week, its strongest in about two years and two months, but the KOSPI rout and foreign stock selling pushed it as weak as 1,335.3 intraday. Dealers expect trading mostly in the 1,320s this week; if the ECB and BOJ deliver hawkish 25bp hikes and the dollar softens, the won could retest the 1,310s.",
+      "ja": "ウォン相場は11日に1ドル＝1327.7ウォンで引け、週間で5ウォンのウォン安となった。前週初めには約2年2カ月ぶりのウォン高水準となる1314.4ウォンを付けたが、KOSPI急落と外国人の株式売りで日中1335.3ウォンまで下落した。今週は1320ウォン台中心の推移が見込まれ、ECBと日銀が0.25ポイント利上げでタカ派色を強めればドル安で1310ウォン台を再び試す可能性もある。",
+      "vi": "Đồng won đóng cửa ngày 11/12 ở mức 1.327,7 won/USD, yếu đi 5 won trong tuần. Đầu tuần trước, tỷ giá từng xuống 1.314,4 won, mức thấp nhất khoảng 2 năm 2 tháng, nhưng cú lao dốc của KOSPI và làn sóng bán cổ phiếu của khối ngoại đã đẩy tỷ giá lên 1.335,3 won trong phiên. Giới giao dịch dự báo tuần này tỷ giá chủ yếu quanh 1.320 won; nếu ECB và BOJ tăng lãi suất 0,25 điểm với thông điệp cứng rắn khiến USD suy yếu, tỷ giá có thể quay lại vùng 1.310 won."
+     },
+     "src": "이데일리",
+     "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01102086645678192"
+    },
+    {
+     "id": "k3",
+     "tag": "부동산",
+     "cc": "KR",
+     "imp": 2,
+     "title": {
+      "ko": "서울 아파트값 2주째 하락, 낙폭 0.05%로 확대…송파 -0.58%",
+      "en": "Seoul apartment prices fall for 2nd week, decline widens to 0.05%; Songpa down 0.58%",
+      "ja": "ソウルのマンション価格、2週連続下落で下げ幅0.05%に拡大　松坡区は0.58%安",
+      "vi": "Giá căn hộ Seoul giảm tuần thứ hai, mức giảm nới lên 0,05%; quận Songpa mất 0,58%"
+     },
+     "sum": {
+      "ko": "94주 연속 상승하던 서울 아파트값이 2주 연속 내렸고 주간 낙폭은 0.01%에서 0.05%로 커졌다. 송파구는 0.58% 떨어져 2022년 12월 이후 최대 낙폭을 기록했고, 8월 초 이후 매물은 41.1% 늘었으며 경매 평균 응찰자 수는 4.0명으로 3년여 만에 가장 적다. 한은의 11월 26일 기준금리 인상(3.25%), 2028년 장기보유공제 개편, 주담대 위험가중치 상향이 겹친 결과로, 이재명 대통령은 공공 매입 임대 확대를 검토 중이라고 밝혔다.",
+      "en": "Seoul apartment prices, which had risen for 94 straight weeks, fell for a second week, with the weekly drop widening from 0.01% to 0.05%. Songpa fell 0.58%, its steepest since December 2022; listings are up 41.1% since early August, and auction bidders per property have dropped to 4.0, the lowest in about three years. The slide reflects the BOK's Nov 26 hike to 3.25%, a 2028 change to long-term holding tax deductions and tougher mortgage risk weights; President Lee Jae-myung said the government is studying public purchases of homes for rental housing.",
+      "ja": "94週連続で上昇していたソウルのマンション価格が2週連続で下落し、週間下落率は0.01%から0.05%に拡大した。松坡区は0.58%下げ、2022年12月以来の大幅安となった。8月初め以降の売り物件は41.1%増え、競売の平均入札者数は4.0人と約3年ぶりの低水準。韓国銀行の11月26日の利上げ（3.25%）、2028年の長期保有控除見直し、住宅ローンのリスクウエート引き上げが重なった。李在明大統領は公的買い取り賃貸の拡大を検討していると述べた。",
+      "vi": "Sau 94 tuần tăng liên tiếp, giá căn hộ Seoul đã giảm tuần thứ hai, mức giảm theo tuần nới từ 0,01% lên 0,05%. Quận Songpa giảm 0,58%, mạnh nhất kể từ tháng 12/2022; số căn rao bán tăng 41,1% kể từ đầu tháng 8, số người đấu giá bình quân mỗi tài sản chỉ còn 4,0, thấp nhất khoảng 3 năm. Nguyên nhân gồm việc BOK nâng lãi suất lên 3,25% ngày 26/11, thay đổi ưu đãi thuế nắm giữ dài hạn từ 2028 và quy định rủi ro thế chấp chặt hơn; Tổng thống Lee Jae-myung cho biết chính phủ đang xem xét mua nhà để cho thuê công."
+     },
+     "src": "세계일보",
+     "url": "https://www.segye.com/newsView/20261213500630"
+    },
+    {
+     "id": "k4",
+     "tag": "금리",
+     "cc": "KR",
+     "imp": 2,
+     "title": {
+      "ko": "가계대출 금리 3년 만에 5% 돌파…그래도 빚은 한 달 4.7조 늘어",
+      "en": "Household loan rates top 5% for first time in 3 years, yet debt grew ₩4.7tn in November",
+      "ja": "家計向け融資金利が3年ぶり5%突破　それでも11月の借入残高は4.7兆ウォン増",
+      "vi": "Lãi suất vay hộ gia đình vượt 5% lần đầu sau 3 năm, nợ vẫn tăng 4.700 tỷ won trong tháng 11"
+     },
+     "sum": {
+      "ko": "은행 가계대출 금리가 약 5.02%로 3년여 만에 5%를 넘었고, 주담대 금리는 14년 7개월 만의 최고 수준이다. 신규 가계대출의 약 40%가 연 5% 이상인데도 11월 가계대출 잔액은 4조7천억원가량 불어났다. 한은은 기준금리 0.25%p 인상 시 가계 이자 부담이 연 3조3천억원 늘어난다고 추정해, 30대와 자영업자 등 취약층의 연체 위험이 커지고 있다.",
+      "en": "Average bank household lending rates have climbed to about 5.02%, above 5% for the first time in roughly three years, and mortgage rates are at a 14-year-7-month high. About 40% of new household loans now carry rates of 5% or more, yet balances still rose by roughly ₩4.7 trillion in November. The BOK estimates each 25bp hike adds ₩3.3 trillion a year to household interest costs, raising delinquency risks for borrowers in their 30s and the self-employed.",
+      "ja": "銀行の家計向け融資金利は約5.02%と、約3年ぶりに5%を超え、住宅ローン金利は14年7カ月ぶりの高水準となった。新規家計融資の約4割が年5%以上にもかかわらず、11月の家計融資残高は約4.7兆ウォン増えた。韓国銀行は政策金利を0.25ポイント上げるごとに家計の利払いが年3.3兆ウォン増えると試算しており、30代や自営業者など脆弱層の延滞リスクが高まっている。",
+      "vi": "Lãi suất cho vay hộ gia đình bình quân của ngân hàng đã lên khoảng 5,02%, lần đầu vượt 5% sau khoảng 3 năm, còn lãi suất vay mua nhà cao nhất trong 14 năm 7 tháng. Khoảng 40% khoản vay mới có lãi suất từ 5% trở lên, nhưng dư nợ hộ gia đình vẫn tăng khoảng 4.700 tỷ won trong tháng 11. BOK ước tính mỗi lần tăng lãi suất 0,25 điểm sẽ cộng thêm 3.300 tỷ won tiền lãi mỗi năm cho các hộ, làm tăng nguy cơ nợ quá hạn ở nhóm 30 tuổi và hộ kinh doanh cá thể."
+     },
+     "src": "뉴스1",
+     "url": "https://www.news1.kr/economy/trend/6384806"
+    },
+    {
+     "id": "k5",
+     "tag": "물가",
+     "cc": "KR",
+     "imp": 1,
+     "title": {
+      "ko": "이번 주 11월 고용·그린북 발표…18일 소비자물가 2025년 기준 개편",
+      "en": "Week ahead: November jobs, Green Book, and a CPI rebasing to 2025 on Dec 18",
+      "ja": "今週は11月雇用・グリーンブック発表　18日に消費者物価を2025年基準に改編",
+      "vi": "Tuần này: số liệu việc làm tháng 11, Sách Xanh và CPI đổi năm gốc 2025 vào ngày 18/12"
+     },
+     "sum": {
+      "ko": "정부는 16일 11월 고용동향, 17일 12월 그린북(최근 경제동향)을 내놓고, 18일에는 마라탕·스마트워치 등을 새로 담은 2025년 기준 소비자물가지수 개편 결과를 발표한다. 같은 날 기획예산처는 2025년 일반정부·공공부문 부채 실적을 공개한다. 증시 급락 이후 경기 판단과 물가 통계의 변화가 한은의 추가 긴축 여부를 가늠할 단서가 될 전망이다.",
+      "en": "The government releases November employment data on Dec 16 and its December Green Book economic assessment on Dec 17. On Dec 18 it publishes the CPI rebased to 2025, adding items such as malatang and smartwatches, while the budget ministry reports 2025 general-government and public-sector debt. After the stock rout, the official growth read and the revised price gauge will offer clues on whether the BOK tightens further.",
+      "ja": "政府は16日に11月の雇用動向、17日に12月のグリーンブック（最近の経済動向）を公表する。18日にはマーラータンやスマートウオッチなどを新たに加えた2025年基準の消費者物価指数改編結果を発表し、企画予算処は2025年の一般政府・公共部門債務を公表する。株価急落後の景気判断と物価統計の変化は、韓国銀行の追加引き締めを占う材料になりそうだ。",
+      "vi": "Chính phủ Hàn Quốc sẽ công bố số liệu việc làm tháng 11 vào ngày 16/12 và báo cáo kinh tế Sách Xanh tháng 12 vào ngày 17/12. Ngày 18/12, chỉ số CPI được đổi sang năm gốc 2025, bổ sung các mặt hàng như malatang và đồng hồ thông minh, đồng thời Bộ Kế hoạch và Ngân sách công bố nợ chính phủ và khu vực công năm 2025. Sau cú sụt mạnh của thị trường chứng khoán, đánh giá kinh tế chính thức và thước đo giá mới sẽ là manh mối về việc BOK có tiếp tục thắt chặt hay không."
+     },
+     "src": "이데일리",
+     "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01105366645678192"
+    },
+    {
+     "id": "k6",
+     "tag": "기업",
+     "cc": "KR",
+     "imp": 1,
+     "title": {
+      "ko": "포스코, 16일 차기 회장 후보추천위 가동…장인화 연임 여부 3월 결론",
+      "en": "POSCO to launch 7-member chairman search on Dec 16; Chang In-hwa's fate decided by March",
+      "ja": "ポスコ、16日に次期会長候補推薦委を始動　張仁和会長の続投は3月に決着",
+      "vi": "POSCO khởi động hội đồng 7 người chọn chủ tịch mới ngày 16/12, số phận ông Chang In-hwa rõ vào tháng 3"
+     },
+     "sum": {
+      "ko": "포스코홀딩스 이사회는 16일 임시 이사회에서 사외이사 7명으로 구성된 회장후보추천위원회 가동을 의결할 예정이다. 장인화 회장의 임기는 2027년 3월까지로, 철강·이차전지 소재·LNG를 축으로 한 사업 다각화와 3분기 누적 영업이익이 이미 지난해 연간치를 넘긴 실적 덕에 연임 가능성이 유력하게 거론된다. 1월 말 최종 후보 압축, 2월 면접을 거쳐 3월 이사회에서 확정된다.",
+      "en": "POSCO Holdings' board is set to approve a chairman nomination committee of seven independent directors at an extraordinary meeting on Dec 16. Chairman Chang In-hwa's term runs to March 2027, and he is widely seen as a frontrunner for another term, helped by diversification into battery materials and LNG and nine-month operating profit that already exceeds all of last year's. A final shortlist is due in late January, with interviews in February and board approval in March.",
+      "ja": "ポスコホールディングスは16日の臨時取締役会で、社外取締役7人で構成する会長候補推薦委員会の始動を決める見通しだ。張仁和会長の任期は2027年3月までで、鉄鋼・二次電池素材・LNGを柱とする多角化と、1～9月の累計営業利益がすでに前年通期を上回った実績から続投が有力視されている。1月末に最終候補を絞り込み、2月の面接を経て3月の取締役会で確定する。",
+      "vi": "Hội đồng quản trị POSCO Holdings dự kiến thông qua việc lập hội đồng đề cử chủ tịch gồm 7 thành viên độc lập trong cuộc họp bất thường ngày 16/12. Nhiệm kỳ của Chủ tịch Chang In-hwa kéo dài đến tháng 3/2027 và ông được xem là ứng viên sáng giá cho nhiệm kỳ mới nhờ chiến lược đa dạng hóa sang vật liệu pin và LNG, cùng lợi nhuận hoạt động 9 tháng đã vượt cả năm ngoái. Danh sách rút gọn cuối cùng dự kiến có vào cuối tháng 1, phỏng vấn vào tháng 2 và hội đồng quản trị phê duyệt vào tháng 3."
+     },
+     "src": "연합뉴스",
+     "url": "https://supple.kr/news/cmxky7hb2jqv5vrxhowj3eez1"
+    }
+   ]
+  },
+  "it": {
+   "items": [
+    {
+     "id": "it1",
+     "tag": "실적",
+     "cc": "US",
+     "imp": 3,
+     "title": {
+      "ko": "OpenAI, 11월 매출 목표 대거 미달…기업용 판매 42% 부족",
+      "en": "OpenAI misses most November revenue targets; enterprise sales 42% short",
+      "ja": "OpenAI、11月の売上目標を軒並み未達 法人向けは42%不足",
+      "vi": "OpenAI trượt hầu hết mục tiêu doanh thu tháng 11, mảng doanh nghiệp hụt 42%"
+     },
+     "sum": {
+      "ko": "월스트리트저널에 따르면 OpenAI는 11월 대부분의 매출 목표를 달성하지 못했고, 기업용 제품 매출은 목표 대비 42% 부족했다. 기업 부문은 전월 대비 약 1%, 소비자 부문은 6% 성장에 그쳤으며 연환산 매출은 약 500억 달러에서 두 달째 정체된 것으로 전해졌다. 연초 가격 인하와 GPT-6.2 흥행 부진이 원인으로 꼽히며, 신모델 GPT-6.3 Astra의 반등 여부가 AI 투자 심리의 시험대가 될 전망이다.",
+      "en": "According to the Wall Street Journal, OpenAI fell short of most of its November revenue goals, with its enterprise product landing 42% below target. Corporate sales grew only about 1% month-on-month and consumer 6%, leaving annualized revenue stuck near $50 billion for roughly two months. Earlier price cuts and the weak GPT-6.2 reception are blamed, so whether the new GPT-6.3 Astra revives growth is now a key test for AI investor sentiment.",
+      "ja": "米ウォール・ストリート・ジャーナルによると、OpenAIは11月の売上目標の大半を達成できず、法人向け製品は目標を42%下回った。法人部門の前月比成長は約1%、個人向けは6%にとどまり、年換算売上高は約500億ドルで2カ月ほど横ばいとされる。年初の値下げとGPT-6.2の不評が要因とみられ、新モデルGPT-6.3 Astraで巻き返せるかがAI投資マインドの試金石となる。",
+      "vi": "Theo Wall Street Journal, OpenAI không đạt phần lớn mục tiêu doanh thu tháng 11, trong đó sản phẩm doanh nghiệp thấp hơn kế hoạch 42%. Mảng doanh nghiệp chỉ tăng khoảng 1% so với tháng trước, mảng tiêu dùng tăng 6%, khiến doanh thu quy năm đứng quanh 50 tỷ USD suốt khoảng hai tháng. Việc giảm giá đầu năm và GPT-6.2 kém hấp dẫn bị cho là nguyên nhân; khả năng GPT-6.3 Astra vực dậy tăng trưởng sẽ là phép thử cho tâm lý đầu tư AI."
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
+     "id": "it2",
+     "tag": "반도체",
+     "cc": "KR",
+     "imp": 2,
+     "title": {
+      "ko": "낸드 현물가 1주새 20% 급락…삼성·SK하이닉스·마이크론 증설 재검토",
+      "en": "NAND spot prices drop 20% in a week; Samsung, SK hynix, Micron rethink expansion",
+      "ja": "NAND現物価格が1週間で20%急落 サムスン・SKハイニックス・マイクロンが増産見直し",
+      "vi": "Giá giao ngay NAND lao dốc 20% trong một tuần, Samsung, SK hynix, Micron cân nhắc lại kế hoạch mở rộng"
+     },
+     "sum": {
+      "ko": "모건스탠리 리서치에 따르면 중국 외 낸드 3사가 설비투자 축소와 웨이퍼 증설 계획 하향을 검토 중이다. 512Gb TLC 웨이퍼 현물가는 일주일 만에 20.46% 떨어진 약 10.07달러를 기록했고, 트렌드포스는 2027년 1분기 낸드 고정거래가가 최대 5% 하락할 수 있다고 봤다. 반면 중국 YMTC는 증설을 이어가 2027년 말 SK하이닉스 생산량을 추월할 전망이어서, 메모리 슈퍼사이클 둔화 우려가 커지고 있다.",
+      "en": "Morgan Stanley research says the three non-Chinese NAND makers are weighing capex cuts and smaller wafer-capacity additions. Spot prices for 512Gb TLC wafers fell 20.46% in one week to about $10.07, and TrendForce sees Q1 2027 contract prices sliding up to 5%. China's YMTC keeps expanding and could out-produce SK hynix by late 2027, deepening worries that the memory supercycle is fading.",
+      "ja": "モルガン・スタンレーの調査によると、中国以外のNAND大手3社が設備投資の削減やウエハー増産計画の縮小を検討している。512Gb TLCウエハーの現物価格は1週間で20.46%下落し約10.07ドルとなり、トレンドフォースは2027年1〜3月期の契約価格が最大5%下がると予測する。一方で中国YMTCは増産を続け、2027年末にはSKハイニックスの生産量を上回る見通しで、メモリーのスーパーサイクル終息への懸念が強まっている。",
+      "vi": "Theo nghiên cứu của Morgan Stanley, ba nhà sản xuất NAND ngoài Trung Quốc đang cân nhắc cắt giảm đầu tư và thu hẹp kế hoạch mở rộng công suất wafer. Giá giao ngay wafer TLC 512Gb giảm 20,46% chỉ trong một tuần, còn khoảng 10,07 USD, và TrendForce dự báo giá hợp đồng quý I/2027 có thể giảm tới 5%. Trong khi đó YMTC của Trung Quốc vẫn mở rộng và có thể vượt sản lượng SK hynix vào cuối 2027, làm dấy lên lo ngại siêu chu kỳ bộ nhớ đang hạ nhiệt."
+     },
+     "src": "TweakTown",
+     "url": "https://www.tweaktown.com/news/115241/samsung-sk-hynix-and-micron-reportedly-reconsider-nand-expansion-plans-as-prices-tumble/index.html"
+    },
+    {
+     "id": "it3",
+     "tag": "보안",
+     "cc": "US",
+     "imp": 2,
+     "title": {
+      "ko": "중국어권 해커, AI 도구로 몇 시간 만에 美 정부 사이트 80여 곳 침투",
+      "en": "Chinese-speaking hackers use AI to breach 80+ US government sites within hours",
+      "ja": "中国語話者のハッカー、AIで数時間のうちに米政府サイト80超に侵入",
+      "vi": "Tin tặc nói tiếng Trung dùng AI xâm nhập hơn 80 trang web chính phủ Mỹ trong vài giờ"
+     },
+     "sum": {
+      "ko": "영국 보안업체 인프라워치는 중국어권 해커들이 AI 공격 프레임워크 'ARTEX'로 연방기관 7곳, 연방법원, 주정부 기관 10곳, 지방정부 45곳 등 80여 개 미 정부 웹사이트를 단시간에 장악했다고 밝혔다. 크라우드스트라이크도 같은 도구를 쓴 중국 연계 조직이 약 60개국 290여 개 기관을 노렸으며, 한 명의 운영자가 약 200개의 짧은 프롬프트로 공격을 지휘했다고 분석했다. AI가 사이버 공격 비용과 속도를 획기적으로 낮추고 있어 보안 투자 확대 압력이 커질 전망이다.",
+      "en": "UK firm Infrawatch says Chinese-speaking hackers used an AI toolkit called ARTEX to compromise more than 80 US government websites in hours, including seven federal agencies, federal courts, 10 state agencies and 45 municipal bodies. CrowdStrike separately reports a China-linked group used ARTEX against about 290 organizations in nearly 60 countries, with one operator steering it via roughly 200 short prompts. AI is sharply cutting the cost and time of attacks, adding pressure for higher security spending.",
+      "ja": "英セキュリティー企業インフラウォッチによると、中国語話者のハッカーがAI攻撃基盤「ARTEX」を使い、連邦機関7つ、連邦裁判所、州機関10、地方自治体45など米政府サイト80超を数時間で侵害した。クラウドストライクも、同ツールを用いる中国系グループが約60カ国・地域の約290組織を標的にし、1人の操作者が約200の短い指示で攻撃を指揮したと分析した。AIが攻撃のコストと時間を大幅に下げており、セキュリティー投資拡大の圧力が強まりそうだ。",
+      "vi": "Công ty an ninh mạng Anh Infrawatch cho biết tin tặc nói tiếng Trung đã dùng bộ công cụ AI ARTEX để chiếm quyền hơn 80 trang web chính phủ Mỹ chỉ trong vài giờ, gồm 7 cơ quan liên bang, các tòa án liên bang, 10 cơ quan bang và 45 chính quyền địa phương. CrowdStrike cũng cho biết một nhóm liên quan Trung Quốc đã dùng ARTEX nhắm vào khoảng 290 tổ chức tại gần 60 quốc gia, chỉ một người điều khiển bằng khoảng 200 câu lệnh ngắn. AI đang giảm mạnh chi phí và thời gian tấn công, gây áp lực tăng chi tiêu cho bảo mật."
+     },
+     "src": "Quartz",
+     "url": "https://qz.com/chinese-speaking-hackers-ai-breach-80-us-government-websites-121126"
+    },
+    {
+     "id": "it4",
+     "tag": "빅테크",
+     "cc": "US",
+     "imp": 1,
+     "title": {
+      "ko": "구글, 데이터 라벨링 업체 머코어와 협업 중단설…中 증류 논란 확산",
+      "en": "Google reportedly pauses work with data-labeling startup Mercor amid China distillation row",
+      "ja": "グーグル、データラベリング新興Mercorとの取引を一時停止か 中国「蒸留」疑惑広がる",
+      "vi": "Google được cho là tạm dừng hợp tác với startup gán nhãn dữ liệu Mercor giữa nghi vấn chưng cất mô hình cho Trung Quốc"
+     },
+     "sum": {
+      "ko": "포브스 보도에 따르면 머코어의 최대 고객 중 하나인 구글이 협업을 일시 중단했으며, 구글은 논평을 거부했다. 경쟁사 마이크로1이 중국 AI 기업들이 미국 데이터 업체를 통해 모델을 '증류'한다고 주장한 뒤 논란이 커졌고, 머코어 CEO는 중국 매출이 1% 미만이라며 반박하면서도 중국 사업 철수를 밝혔다. 메타가 스케일AI에 143억 달러를 투자한 이후 고객 이탈이 있었던 것처럼, AI 학습 데이터 공급망의 신뢰 문제가 업체 가치에 직결되고 있다.",
+      "en": "Google, one of Mercor's biggest customers, has paused work with the AI data-labeling startup, Forbes reported; Google declined to comment. The row escalated after rival Micro1 alleged Chinese AI firms distill US models via American data vendors; Mercor's CEO called the claims false, saying China is under 1% of revenue, while confirming it is winding down its China business. As with client defections after Meta's $14.3 billion Scale AI deal, trust in the training-data supply chain is now directly hitting vendor valuations.",
+      "ja": "米フォーブスによると、Mercorの大口顧客であるグーグルが同社との取引を一時停止した。グーグルはコメントを控えた。競合のMicro1が「中国AI企業が米データ業者経由で米モデルを蒸留している」と主張して騒動が拡大し、Mercor CEOは中国売上は1%未満だと反論しつつ、中国事業の縮小を明らかにした。メタによるスケールAIへの143億ドル出資後に顧客離れが起きたように、学習データ供給網の信頼性が企業価値を直撃している。",
+      "vi": "Theo Forbes, Google, một trong những khách hàng lớn nhất của Mercor, đã tạm dừng hợp tác với startup gán nhãn dữ liệu AI này; Google từ chối bình luận. Tranh cãi bùng lên sau khi đối thủ Micro1 cáo buộc các hãng AI Trung Quốc chưng cất mô hình Mỹ thông qua nhà cung cấp dữ liệu Mỹ; CEO Mercor bác bỏ, cho biết doanh thu từ Trung Quốc dưới 1%, đồng thời xác nhận đang rút khỏi thị trường này. Giống làn sóng khách hàng rời Scale AI sau thương vụ 14,3 tỷ USD của Meta, niềm tin vào chuỗi cung ứng dữ liệu huấn luyện đang ảnh hưởng trực tiếp đến định giá doanh nghiệp."
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor"
+    },
+    {
+     "id": "it5",
+     "tag": "규제",
+     "cc": "US",
+     "imp": 1,
+     "title": {
+      "ko": "오픈AI·앤트로픽 前 안전팀 직원들, 'AI 연구 자동화' 규제법 지지 나서",
+      "en": "Ex-OpenAI and Anthropic safety staff back California bill to curb AI self-improvement",
+      "ja": "OpenAI・Anthropicの元安全担当者、AI自己改良を抑える加州法案を後押し",
+      "vi": "Cựu nhân viên an toàn của OpenAI và Anthropic ủng hộ dự luật California hạn chế AI tự cải tiến"
+     },
+     "sum": {
+      "ko": "앤트로픽과 오픈AI 안전팀 출신 인사들이 비영리단체 엔코드에 합류해 캘리포니아 SB 27(AI 인간통제 유지법)을 공동 추진하고 있다. 법안은 재귀적 자기개선을 포함한 프런티어 AI 연구개발의 컴퓨팅 사용을 주정부가 제한하고, 모델 가중치 변경 후 일정 대기기간을 두도록 했다. 앤트로픽 R&D에서 클로드 주도 비중이 2월 약 1%에서 8월 약 26%로 늘었다는 증언도 나와, 뉴욕주와 의회까지 번진 규제 움직임이 AI 기업들의 개발 속도에 부담이 될 수 있다.",
+      "en": "Former Anthropic and OpenAI safety staffers have joined nonprofit Encode to co-sponsor California's SB 27, the Keeping Human Control of AI Act. The bill would let the state cap compute for frontier AI R&D, including recursive self-improvement, and impose a waiting period after a model's weights change. With testimony that Claude-led work at Anthropic rose from about 1% to roughly 26% of R&D between February and August, and similar bills in New York and Congress, regulation could start to weigh on frontier labs' pace.",
+      "ja": "Anthropicと OpenAIの安全部門出身者が非営利団体Encodeに加わり、カリフォルニア州法案SB 27(AIの人間による管理維持法)を共同提案している。同法案は再帰的自己改良を含むフロンティアAI開発の計算資源を州が制限し、モデルの重み変更後に一定の待機期間を義務づける内容だ。AnthropicのR&DでClaude主導の比率が2月の約1%から8月には約26%に上昇したとの証言もあり、ニューヨーク州や連邦議会にも広がる規制の動きが開発ペースの重荷となる可能性がある。",
+      "vi": "Các cựu nhân viên an toàn của Anthropic và OpenAI đã gia nhập tổ chức phi lợi nhuận Encode để đồng bảo trợ dự luật SB 27 của California (Đạo luật Giữ quyền kiểm soát của con người với AI). Dự luật cho phép bang giới hạn năng lực tính toán cho R&D AI tiên phong, kể cả tự cải tiến đệ quy, và buộc chờ một khoảng thời gian sau khi thay đổi trọng số mô hình. Với lời kể rằng tỷ trọng R&D do Claude dẫn dắt tại Anthropic tăng từ khoảng 1% hồi tháng 2 lên khoảng 26% vào tháng 8, cùng các dự luật tương tự ở New York và Quốc hội, quy định có thể bắt đầu kìm tốc độ của các phòng thí nghiệm AI."
+     },
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
+    }
+   ]
+  },
+  "sci": {
+   "items": [
+    {
+     "id": "sc1",
+     "tag": "바이오",
+     "cc": "US",
+     "imp": 3,
+     "title": {
+      "ko": "애브비·젠맙 엡코리타맙 병용, 3상서 림프종 진행 위험 60% 낮춰",
+      "en": "AbbVie-Genmab's epcoritamab combo cuts lymphoma progression risk 60% in Phase 3",
+      "ja": "アッヴィ・ジェンマブのエプコリタマブ併用、第3相でリンパ腫進行リスク60%低減",
+      "vi": "Phác đồ epcoritamab của AbbVie–Genmab giảm 60% nguy cơ tiến triển u lympho ở thử nghiệm pha 3"
+     },
+     "sum": {
+      "ko": "젠맙과 애브비가 재발·불응성 미만성 거대 B세포 림프종(DLBCL) 환자 대상 3상 EPCORE DLBCL-4에서 엡코리타맙+레날리도마이드가 표준 화학요법(R-GemOx) 대비 무진행생존 위험을 60% 줄였다고(HR 0.40) 발표했다. 완전관해율은 51.4% 대 28.3%였지만 전체생존은 아직 차이가 없고 5등급 이상반응은 6.9%로 더 높았다. 12~15일 미국혈액학회(ASH)에서 구두 발표되며, 이중항체 시장에서 두 회사의 적응증 확대 기대를 키우는 결과다.",
+      "en": "Genmab and AbbVie said epcoritamab plus lenalidomide reduced the risk of progression or death by 60% (HR 0.40) versus standard R-GemOx chemotherapy in the Phase 3 EPCORE DLBCL-4 trial in relapsed/refractory large B-cell lymphoma. Complete responses were 51.4% vs. 28.3%, though overall survival data are still immature and fatal adverse events were higher (6.9% vs. 2.5%). The data, set for an oral session at ASH (Dec. 12-15), support a label expansion push in the competitive bispecific-antibody market.",
+      "ja": "ジェンマブとアッヴィは、再発・難治性びまん性大細胞型B細胞リンパ腫を対象とした第3相試験EPCORE DLBCL-4で、エプコリタマブとレナリドミドの併用が標準化学療法R-GemOxに比べ病勢進行・死亡リスクを60%低下させた(HR0.40)と発表した。完全奏効率は51.4%対28.3%だったが、全生存期間はまだ評価途中で、死亡に至る有害事象は6.9%と高かった。米国血液学会(ASH)で口頭発表され、二重特異性抗体市場での適応拡大につながる可能性がある。",
+      "vi": "Genmab và AbbVie cho biết epcoritamab kết hợp lenalidomide giảm 60% nguy cơ bệnh tiến triển hoặc tử vong (HR 0,40) so với hóa trị chuẩn R-GemOx trong thử nghiệm pha 3 EPCORE DLBCL-4 ở bệnh nhân u lympho tế bào B lớn tái phát/kháng trị. Tỷ lệ đáp ứng hoàn toàn đạt 51,4% so với 28,3%, nhưng dữ liệu sống còn toàn bộ chưa đủ trưởng thành và biến cố tử vong cao hơn (6,9% so với 2,5%). Kết quả được trình bày tại hội nghị ASH (12–15/12), củng cố kỳ vọng mở rộng chỉ định trên thị trường kháng thể song đặc hiệu."
+     },
+     "src": "GlobeNewswire",
+     "url": "https://globenewswire.com/news-release/2026/12/12/3420298/0/en/epcoritamab-plus-lenalidomide-significantly-reduced-the-risk-of-disease-progression-or-death-compared-to-standard-chemotherapy-for-relapsed-refractory-diffuse-large-b-cell-lymphoma.html"
+    },
+    {
+     "id": "sc2",
+     "tag": "우주",
+     "cc": "US",
+     "imp": 2,
+     "title": {
+      "ko": "NASA 로먼 망원경, 별 200만 개 담은 10억 화소 카리나 성운 사진 공개",
+      "en": "NASA's Roman telescope captures 2 million stars in a billion-pixel Carina image",
+      "ja": "NASAローマン望遠鏡、200万個の星を収めた10億画素のカリーナ星雲画像",
+      "vi": "Kính Roman của NASA chụp 2 triệu ngôi sao trong ảnh tinh vân Carina 1 tỷ điểm ảnh"
+     },
+     "sum": {
+      "ko": "8월 30일 발사된 낸시 그레이스 로먼 우주망원경이 지구에서 약 7,500광년 떨어진 카리나 성운 복합체를 10억 화소 파노라마로 촬영해 200만 개 이상의 별을 담았다. 기존 망원경이 한 달 넘게 걸릴 해상도의 모자이크를 단 9시간 만에 완성했다. 아직 시운전 중인 로먼은 2027년 1월 1일까지 본격 과학 관측에 들어가 은하수 별 수백억 개를 지도화할 예정이다.",
+      "en": "The Nancy Grace Roman Space Telescope, launched Aug. 30, produced a billion-pixel panorama of the Carina Nebula Complex about 7,500 light-years away, showing more than 2 million stars. It built the mosaic in just 9 hours, a job that would have taken older telescopes over a month at similar resolution. Still in commissioning, Roman is due to begin full science operations by Jan. 1, 2027, and will map tens of billions of Milky Way stars.",
+      "ja": "8月30日に打ち上げられたナンシー・グレース・ローマン宇宙望遠鏡が、約7,500光年先のカリーナ星雲複合体を10億画素のパノラマで撮影し、200万個超の星を捉えた。従来の望遠鏡なら1カ月以上かかる解像度のモザイクをわずか9時間で完成させた。現在は試運転中で、2027年1月1日までに本格観測を始め、天の川銀河の数百億個の星を地図化する計画だ。",
+      "vi": "Kính viễn vọng không gian Nancy Grace Roman, phóng ngày 30/8, đã ghép ảnh toàn cảnh 1 tỷ điểm ảnh của quần thể tinh vân Carina cách Trái Đất khoảng 7.500 năm ánh sáng, hiển thị hơn 2 triệu ngôi sao. Bức ảnh hoàn thành chỉ trong 9 giờ, trong khi các kính cũ cần hơn một tháng để đạt độ phân giải tương tự. Roman vẫn đang chạy thử và sẽ bắt đầu vận hành khoa học đầy đủ trước ngày 1/1/2027, lập bản đồ hàng chục tỷ ngôi sao trong Ngân Hà."
+     },
+     "src": "ScienceDaily (NASA)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
+    },
+    {
+     "id": "sc3",
+     "tag": "우주",
+     "cc": "US",
+     "imp": 2,
+     "title": {
+      "ko": "美 루빈 천문대 칠레서 공식 개관…가동 반년 만에 소행성 5만 개 발견",
+      "en": "Rubin Observatory formally inaugurated in Chile after finding ~50,000 asteroids",
+      "ja": "ルービン天文台がチリで正式開所、観測半年で小惑星約5万個を発見",
+      "vi": "Đài quan sát Rubin chính thức khánh thành tại Chile, đã phát hiện gần 50.000 tiểu hành tinh"
+     },
+     "sum": {
+      "ko": "미국 국립과학재단(NSF)과 에너지부(DOE)가 11일 칠레 세로 파촌의 베라 C. 루빈 천문대 개관식을 열었다. 세계 최대 디지털 카메라(32억 화소)를 단 8.4m 망원경은 6월 시작한 10년짜리 시공간 유산탐사(LSST)에서 이미 소행성 약 5만 개를 찾아냈고 매일 밤 수백만 건의 알림을 보낸다. 지구 근접 천체 감시와 암흑에너지 연구의 핵심 인프라로 꼽힌다.",
+      "en": "The U.S. NSF and Department of Energy held a Dec. 11 inauguration for the Vera C. Rubin Observatory on Cerro Pachón, Chile. Its 8.4-meter telescope, carrying the 3.2-gigapixel LSST Camera (the world's largest digital camera), has already found almost 50,000 asteroids since its 10-year survey began in June and sends millions of alerts nightly. It is now a core facility for tracking near-Earth objects and probing dark energy.",
+      "ja": "米国立科学財団(NSF)とエネルギー省(DOE)は11日、チリ・セロパチョンのベラ・C・ルービン天文台の開所式を行った。世界最大のデジタルカメラ(32億画素)を備えた口径8.4mの望遠鏡は、6月に始まった10年間の掃天観測(LSST)で既に約5万個の小惑星を発見し、毎晩数百万件の通知を発信している。地球接近天体の監視や暗黒エネルギー研究の中核施設となる。",
+      "vi": "Quỹ Khoa học Quốc gia (NSF) và Bộ Năng lượng Mỹ (DOE) ngày 11/12 tổ chức lễ khánh thành Đài quan sát Vera C. Rubin trên núi Cerro Pachón, Chile. Kính 8,4 m gắn camera LSST 3,2 gigapixel – máy ảnh kỹ thuật số lớn nhất thế giới – đã phát hiện gần 50.000 tiểu hành tinh kể từ khi khảo sát 10 năm bắt đầu vào tháng 6, và gửi hàng triệu cảnh báo mỗi đêm. Đây là hạ tầng then chốt để theo dõi vật thể gần Trái Đất và nghiên cứu năng lượng tối."
+     },
+     "src": "Rubin Observatory",
+     "url": "https://rubinobservatory.org/news/rubin-inauguration"
+    },
+    {
+     "id": "sc4",
+     "tag": "기후",
+     "cc": "UK",
+     "imp": 2,
+     "title": {
+      "ko": "남극 최대 빙붕 2곳, 지구 4.1°C·5.5°C 온난화서 '티핑포인트' 도달",
+      "en": "Antarctica's two largest ice shelves could tip at 4.1°C and 5.5°C of warming",
+      "ja": "南極最大の2つの棚氷、4.1度と5.5度の温暖化で「転換点」に",
+      "vi": "Hai thềm băng lớn nhất Nam Cực có thể vượt điểm tới hạn khi Trái Đất ấm thêm 4,1°C và 5,5°C"
+     },
+     "sum": {
+      "ko": "영국남극조사단(BAS) 연구진이 네이처 기후변화에 발표한 모델 연구에서 로스 빙붕 아래 해저 공동은 산업화 이전 대비 약 4.1°C, 필히너-론 빙붕은 약 5.5°C 온난화에서 따뜻한 바닷물이 유입되는 상태로 전환될 수 있다고 추정했다(오차 ±1.3°C). 두 빙붕은 내륙 빙하를 막아 장기 해수면 상승을 억제하는 역할을 한다. 파리협정 목표보다는 높은 수준이지만 로스 빙붕은 3°C 부근에서도 위험할 수 있어 감축 정책의 중요성을 보여준다.",
+      "en": "A British Antarctic Survey-led modeling study in Nature Climate Change estimates the ocean cavity under the Ross Ice Shelf could flip to a warm state at about 4.1°C of warming above pre-industrial levels, and under the Filchner-Ronne shelf at about 5.5°C (each ±1.3°C). The shelves buttress inland glaciers, so tipping would add to long-term sea-level rise. The thresholds lie above Paris targets, but the Ross shelf's could be as low as ~3°C, underscoring the stakes of emission cuts.",
+      "ja": "英国南極観測局(BAS)主導の研究チームはネイチャー・クライメート・チェンジ誌で、ロス棚氷下の海洋空洞は産業革命前比で約4.1度、フィルヒナー・ロンネ棚氷は約5.5度の温暖化で暖水状態に転じうると推計した(誤差±1.3度)。棚氷は内陸の氷河をせき止めており、転換すれば長期的な海面上昇を押し上げる。パリ協定目標より高い水準だが、ロス棚氷は3度前後でも危うい可能性がある。",
+      "vi": "Nghiên cứu mô hình do Cơ quan Khảo sát Nam Cực Anh (BAS) dẫn đầu, đăng trên Nature Climate Change, ước tính khoang nước dưới thềm băng Ross có thể chuyển sang trạng thái ấm khi nhiệt độ tăng khoảng 4,1°C so với thời tiền công nghiệp, còn thềm Filchner–Ronne là khoảng 5,5°C (sai số ±1,3°C). Các thềm băng này chặn sông băng nội địa, nên nếu vượt ngưỡng sẽ làm mực nước biển dâng dài hạn. Ngưỡng cao hơn mục tiêu Paris, nhưng với thềm Ross có thể chỉ khoảng 3°C, cho thấy tầm quan trọng của cắt giảm phát thải."
+     },
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html"
+    },
+    {
+     "id": "sc5",
+     "tag": "의학",
+     "cc": "US",
+     "imp": 2,
+     "title": {
+      "ko": "고엽제 노출 베트남전 참전용사, 혈액암 MDS 위험 30% 높아",
+      "en": "Agent Orange exposure tied to 30% higher odds of blood cancer MDS in Vietnam veterans",
+      "ja": "枯葉剤に曝露したベトナム帰還兵、血液がんMDSのリスク30%高く",
+      "vi": "Phơi nhiễm chất độc da cam làm tăng 30% nguy cơ ung thư máu MDS ở cựu binh Mỹ"
+     },
+     "sum": {
+      "ko": "마이애미대 실베스터 암센터 연구진이 美 보훈부 '밀리언 베테랑 프로그램'의 베트남전 참전용사 30만6,265명을 분석한 결과, 고엽제(에이전트 오렌지) 노출자는 골수이형성증후군(MDS) 발병 확률이 약 30% 높았다. 해병대 출신은 육군보다 위험이 52% 더 높았다. 12일 미국혈액학회(ASH)에서 발표된 결과로, 수십 년 뒤에 나타나는 고엽제 후유증 보상 논의에 근거가 될 수 있다.",
+      "en": "University of Miami Sylvester researchers analyzed 306,265 Vietnam-era veterans in the VA's Million Veteran Program and found Agent Orange exposure was linked to roughly 30% higher odds of myelodysplastic syndromes (MDS). Marine Corps veterans had 52% higher odds than Army veterans. Presented at ASH on Dec. 12, the findings could inform compensation debates over health effects that emerge decades after exposure.",
+      "ja": "米マイアミ大学シルベスターがんセンターの研究チームが退役軍人省「ミリオン・ベテラン・プログラム」のベトナム戦争世代30万6,265人を分析したところ、枯葉剤(エージェント・オレンジ)への曝露は骨髄異形成症候群(MDS)の発症確率を約30%高めていた。海兵隊出身者は陸軍に比べ52%高かった。12日の米国血液学会で発表され、数十年後に現れる健康被害の補償議論に影響しうる。",
+      "vi": "Các nhà nghiên cứu Trung tâm Ung thư Sylvester (Đại học Miami) phân tích 306.265 cựu binh thời chiến tranh Việt Nam trong Chương trình Million Veteran của Bộ Cựu chiến binh Mỹ và thấy phơi nhiễm chất độc da cam gắn với nguy cơ mắc hội chứng rối loạn sinh tủy (MDS) cao hơn khoảng 30%. Cựu binh Thủy quân lục chiến có nguy cơ cao hơn 52% so với Lục quân. Kết quả công bố tại ASH ngày 12/12, có thể làm cơ sở cho tranh luận về bồi thường các di chứng xuất hiện sau nhiều thập kỷ."
+     },
+     "src": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-agent-orange-exposure-linked-higher.html"
+    },
+    {
+     "id": "sc6",
+     "tag": "바이오",
+     "cc": "US",
+     "imp": 1,
+     "title": {
+      "ko": "이중항체 단기 치료로 다발골수종 환자 92% '미세잔존질환 음성'",
+      "en": "Short bispecific course leaves 92% of myeloma patients with no detectable disease",
+      "ja": "二重特異性抗体の短期治療で多発性骨髄腫患者の92%が微小残存病変陰性に",
+      "vi": "Liệu trình kháng thể song đặc hiệu ngắn giúp 92% bệnh nhân đa u tủy không còn dấu vết bệnh"
+     },
+     "sum": {
+      "ko": "마이애미대 연구진이 ASH에서 발표한 2상 시험에서 1차 치료를 마친 다발골수종 환자 37명에게 BCMA×CD3 이중항체 린보셀타맙(리제네론)을 4주기 투여하자 86.5%가 미세잔존질환(MRD) 음성이 됐고, 최대 6주기 후엔 약 92%에 달했다. 1년 추적한 10명은 모두 음성을 유지했다. 표본은 작지만 이중항체를 짧게 써서 깊은 관해를 유도하는 전략의 가능성을 보여준다.",
+      "en": "In a Phase 2 trial presented at ASH by University of Miami researchers, 86.5% of 37 multiple myeloma patients were MRD-negative after four cycles of Regeneron's BCMAxCD3 bispecific linvoseltamab following frontline therapy, rising to about 92% after up to six cycles. All 10 patients followed for a year remained MRD-negative. The sample is small, but it supports using short, fixed bispecific courses to deepen remissions.",
+      "ja": "米マイアミ大学がASHで発表した第2相試験で、初回治療後の多発性骨髄腫患者37人にリジェネロンのBCMA×CD3二重特異性抗体リンボセルタマブを4サイクル投与したところ86.5%が微小残存病変(MRD)陰性となり、最大6サイクル後には約92%に達した。1年追跡した10人は全員陰性を維持した。症例数は少ないが、短期投与で深い寛解を狙う戦略の可能性を示す。",
+      "vi": "Trong thử nghiệm pha 2 do Đại học Miami trình bày tại ASH, 86,5% trong số 37 bệnh nhân đa u tủy đạt MRD âm tính sau 4 chu kỳ kháng thể song đặc hiệu BCMAxCD3 linvoseltamab của Regeneron sau điều trị bước một, và khoảng 92% sau tối đa 6 chu kỳ. Cả 10 bệnh nhân được theo dõi một năm đều duy trì âm tính. Cỡ mẫu nhỏ nhưng cho thấy triển vọng của liệu trình kháng thể song đặc hiệu ngắn hạn nhằm đạt lui bệnh sâu."
+     },
+     "src": "University of Miami InventUM",
+     "url": "https://news.med.miami.edu/american-society-hematology-immunoplant-landgren/"
+    }
+   ]
+  },
+  "crypto": {
+   "items": [
+    {
+     "id": "cr1",
+     "tag": "비트코인",
+     "cc": "US",
+     "imp": 3,
+     "title": {
+      "ko": "비트코인 4만7700달러로 2.3% 반등…9주 연속 하락 끊을지 일요일 종가가 관건",
+      "en": "Bitcoin bounces 2.3% to $47.7K, within reach of ending a 9-week losing streak",
+      "ja": "ビットコイン2.3%反発し4万7700ドル、9週続落ストップは日曜終値次第",
+      "vi": "Bitcoin hồi 2,3% lên 47.700 USD, có cơ hội chấm dứt chuỗi 9 tuần giảm"
+     },
+     "sum": {
+      "ko": "비트코인이 토요일 24시간 동안 2.3% 올라 약 4만7700달러를 기록했습니다. 전일 저점은 약 4만5000달러였고, 이더리움도 1.7% 오른 1470달러 선입니다. 일요일 종가가 4만6492달러를 넘으면 10월 초 이후 첫 주간 상승이 되지만, 그 아래에서 마감하면 2022년 5월 기록을 넘어 사상 최장 주간 연속 하락이 됩니다. 이번 반등은 바이낸스 무기한 선물 매수가 이끌었고 현물 시장은 오히려 순매도였습니다. 이 때문에 4만5000달러와 5만달러가 다음 방향을 가를 가격대로 꼽힙니다.",
+      "en": "Bitcoin climbed 2.3% over 24 hours on Saturday to about $47,700, up from a low near $45,000, while ether rose 1.7% to around $1,470. A Sunday close above $46,492 would give bitcoin its first green week since early October; a close below it would be its longest weekly losing streak on record, beating May 2022. Buying in Binance perpetual futures drove the bounce while spot markets saw net selling, so traders see $45,000 and $50,000 as the levels that decide the next move.",
+      "ja": "ビットコインは土曜までの24時間で2.3%上昇し約4万7700ドルとなりました。前日安値は4万5000ドル近辺で、イーサリアムも1.7%高の1470ドル前後です。日曜終値が4万6492ドルを上回れば10月初め以来の週足陽線になります。下回れば2022年5月を超える過去最長の週足続落です。反発はバイナンスの無期限先物での買いが主導し、現物はむしろ売り越しでした。このため4万5000ドルと5万ドルが次の方向を決める節目とされています。",
+      "vi": "Bitcoin tăng 2,3% trong 24 giờ tính đến thứ Bảy, lên khoảng 47.700 USD từ mức đáy gần 45.000 USD; ether tăng 1,7% lên quanh 1.470 USD. Nếu đóng cửa Chủ nhật trên 46.492 USD, bitcoin sẽ có tuần tăng đầu tiên kể từ đầu tháng 10. Ngược lại, đây sẽ là chuỗi giảm theo tuần dài nhất lịch sử, vượt kỷ lục tháng 5/2022. Đà hồi do lực mua hợp đồng vĩnh cửu trên Binance dẫn dắt trong khi thị trường giao ngay vẫn bán ròng, nên các mốc 45.000 và 50.000 USD được xem là then chốt cho xu hướng tiếp theo."
+     },
+     "src": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+    },
+    {
+     "id": "cr2",
+     "tag": "ETF",
+     "cc": "US",
+     "imp": 2,
+     "title": {
+      "ko": "비트코인 현물 ETF 주간 5.7억달러 순유입…6주 연속 유출 끝, 금요일은 1.97억달러 유출",
+      "en": "Bitcoin ETFs take in $571M on the week, ending 6 straight weeks of outflows despite a $197M Friday exit",
+      "ja": "ビットコイン現物ETF、週間5.7億ドル流入で6週連続流出に終止符、金曜は1.97億ドル流出",
+      "vi": "ETF bitcoin hút ròng 571 triệu USD trong tuần, chấm dứt 6 tuần rút vốn dù thứ Sáu mất 197 triệu USD"
+     },
+     "sum": {
+      "ko": "미국 비트코인 현물 ETF는 이번 주 5억7090만달러가 순유입돼 6주 연속 순유출을 마감했습니다. 다만 목요일(-4110만달러)에 이어 금요일에도 피델리티 FBTC(-1억2140만달러)와 블랙록 IBIT(-7580만달러)를 중심으로 1억9720만달러가 빠져나갔습니다. 이더리움 현물 ETF는 주간 2180만달러가 유출돼 11주 연속 순유출입니다. 주 초 유입 흐름이 주 후반 다시 꺾이면서 기관 수요 회복이 아직 확인되지 않았다는 평가입니다.",
+      "en": "U.S. spot bitcoin ETFs drew $570.9 million in net inflows this week, breaking a six-week outflow streak. Flows turned negative late in the week, though: after -$41.1 million on Thursday, $197.2 million left on Friday, led by Fidelity's FBTC (-$121.4 million) and BlackRock's IBIT (-$75.8 million). Spot ether ETFs lost $21.8 million, their 11th straight negative week. The midweek inflows faded quickly, a sign that institutional demand has not clearly come back.",
+      "ja": "米ビットコイン現物ETFは今週5億7090万ドルの純流入となり、6週連続の純流出が止まりました。ただ木曜(−4110万ドル)に続き、金曜もフィデリティFBTC(−1億2140万ドル)とブラックロックIBIT(−7580万ドル)を中心に1億9720万ドルが流出しました。イーサリアム現物ETFは週間2180万ドルの流出で11週連続のマイナスです。週前半の資金流入が後半に失速しており、機関投資家の需要回復はまだ確認できないとの見方です。",
+      "vi": "Các ETF bitcoin giao ngay tại Mỹ hút ròng 570,9 triệu USD trong tuần, chấm dứt chuỗi 6 tuần rút vốn. Dù vậy dòng tiền đảo chiều cuối tuần: sau mức -41,1 triệu USD hôm thứ Năm, thứ Sáu tiếp tục rút 197,2 triệu USD, chủ yếu từ FBTC của Fidelity (-121,4 triệu USD) và IBIT của BlackRock (-75,8 triệu USD). ETF ether giao ngay mất 21,8 triệu USD, tuần âm thứ 11 liên tiếp. Dòng vốn đầu tuần nhanh chóng hụt hơi cho thấy nhu cầu tổ chức chưa thực sự quay lại."
+     },
+     "src": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+    },
+    {
+     "id": "cr3",
+     "tag": "비트코인",
+     "cc": "US",
+     "imp": 2,
+     "title": {
+      "ko": "슈노르 서명 공동저자 \"서명 암호 교체가 비트코인 최우선 과제\"…세일러는 \"안전하다\"",
+      "en": "Schnorr co-author calls a new signature scheme Bitcoin's 'top priority'; Saylor insists its crypto is secure",
+      "ja": "シュノア署名の共著者「署名方式の移行が最優先」、セイラー氏は「安全」と反論",
+      "vi": "Đồng tác giả chữ ký Schnorr: chuyển sang chữ ký mới là \"ưu tiên số 1\" của Bitcoin; Saylor khẳng định vẫn an toàn"
+     },
+     "sum": {
+      "ko": "BIP-340(슈노르) 공동저자이자 비트코인 서명 라이브러리 관리자인 팀 루핑이 현행 secp256k1 곡선에서 서둘러 벗어나야 한다고 주장했습니다. 앤트로픽과 오픈AI가 공개한 타원곡선 암호 취약점 때문에 빠르면 내년부터 키 해독이 가능해질 수 있다는 이유입니다. 반면 마이클 세일러 스트래티지 회장은 비트코인의 타원곡선 암호는 안전하다고 반박했습니다. 이 같은 보안 우려는 이달 들어 비트코인과 크립토 트레저리 기업 주가를 끌어내린 핵심 악재 가운데 하나입니다.",
+      "en": "Tim Ruffing, co-author of BIP-340 (Schnorr) and a maintainer of Bitcoin's signature library, argued that the network must move off the secp256k1 curve quickly. He warned that elliptic-curve weaknesses disclosed by Anthropic and OpenAI could make key-breaking possible as soon as next year. Strategy's Michael Saylor countered that Bitcoin's cryptography 'is secure.' The security scare has been one of the main forces dragging bitcoin and crypto-treasury stocks lower this month.",
+      "ja": "BIP-340(シュノア署名)の共著者で、ビットコイン署名ライブラリの管理者でもあるティム・ラフィング氏が、現行のsecp256k1曲線から早急に移行すべきだと主張しました。AnthropicとOpenAIが明らかにした楕円曲線暗号の弱点により、早ければ来年にも鍵の解読が可能になり得るとの見方です。一方、ストラテジーのマイケル・セイラー氏はビットコインの暗号は「安全だ」と反論しました。この安全性への懸念は、今月ビットコインと暗号資産トレジャリー企業株を押し下げた主因の一つです。",
+      "vi": "Tim Ruffing, đồng tác giả BIP-340 (Schnorr) và người duy trì thư viện chữ ký của Bitcoin, cho rằng mạng lưới cần sớm rời bỏ đường cong secp256k1. Lý do là các điểm yếu mật mã đường cong elliptic do Anthropic và OpenAI công bố có thể khiến việc bẻ khóa khả thi ngay từ năm sau. Ngược lại, Michael Saylor của Strategy khẳng định mật mã của Bitcoin \"vẫn an toàn\". Nỗi lo bảo mật này là một trong những yếu tố chính kéo giá bitcoin và cổ phiếu các công ty nắm giữ tiền mã hóa đi xuống trong tháng này."
+     },
+     "src": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
+    },
+    {
+     "id": "cr4",
+     "tag": "스테이블코인",
+     "cc": "GL",
+     "imp": 1,
+     "title": {
+      "ko": "솔라나 디파이 '하일로' 12초 만에 520만달러 해킹…스테이블코인 hyUSD 0.72달러로 이탈",
+      "en": "Solana DeFi protocol Hylo drained of $5.2M in 12 seconds; hyUSD stablecoin slides to $0.72",
+      "ja": "ソラナのDeFi「Hylo」、12秒で520万ドル流出 ステーブルコインhyUSDは0.72ドルに",
+      "vi": "Giao thức DeFi Hylo trên Solana mất 5,2 triệu USD trong 12 giây; stablecoin hyUSD rơi về 0,72 USD"
+     },
+     "sum": {
+      "ko": "솔라나 기반 디파이 프로토콜 하일로가 금요일 저녁 플래시론 공격을 받아 약 519만달러를 탈취당했습니다. 공격자는 스테이킹 토큰 hyloSOL의 실시간 환율과 저장 환율 사이에 생긴 약 13% 격차를 악용했고, 손실은 Earn 풀 예치자에게 전가됐습니다. 이 여파로 스테이블코인 hyUSD는 약 0.72달러로 페그를 이탈했습니다. 해당 취약점은 7월 감사에서 이미 지적됐던 것으로 드러나 디파이 스테이블코인의 위험 관리가 다시 도마에 올랐습니다.",
+      "en": "Solana DeFi protocol Hylo lost about $5.19 million on Friday evening to a flash-loan attack that took just 12 seconds. The attacker exploited a roughly 13% gap between a live and a stored exchange rate for its hyloSOL staking token, and the losses fell on Earn Pool depositors. Its hyUSD stablecoin lost its peg and fell to about $0.72. A July audit had already flagged the stale-rate flaw, which puts risk controls at DeFi stablecoins back under scrutiny.",
+      "ja": "ソラナ上のDeFiプロトコルHyloが金曜夜にフラッシュローン攻撃を受け、わずか12秒で約519万ドルを奪われました。攻撃者はステーキングトークンhyloSOLのリアルタイム価格と保存済み価格の約13%の差を突き、損失はEarnプールの預け入れ者が負担しました。ステーブルコインhyUSDはペッグを外れて約0.72ドルに下落しました。この脆弱性は7月の監査で既に指摘されていたことも判明し、DeFi系ステーブルコインのリスク管理が改めて問われています。",
+      "vi": "Giao thức DeFi Hylo trên Solana bị tấn công flash loan tối thứ Sáu, mất khoảng 5,19 triệu USD chỉ trong 12 giây. Kẻ tấn công lợi dụng chênh lệch khoảng 13% giữa tỷ giá trực tiếp và tỷ giá lưu trữ của token staking hyloSOL, còn thiệt hại do người gửi tiền vào Earn Pool gánh chịu. Stablecoin hyUSD mất neo và rơi về khoảng 0,72 USD. Lỗ hổng này đã được một đợt kiểm toán hồi tháng 7 chỉ ra, khiến việc quản trị rủi ro của stablecoin DeFi một lần nữa bị đặt dấu hỏi."
+     },
+     "src": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+    },
+    {
+     "id": "cr5",
+     "tag": "크립토",
+     "cc": "FR",
+     "imp": 1,
+     "title": {
+      "ko": "레저, 구버전 비트코인 앱 결함 인정…탭루트 BTC 1211개 노출 가능성",
+      "en": "Ledger confirms flaw in old Bitcoin app versions, putting up to 1,211 Taproot BTC at risk",
+      "ja": "レジャー、旧版ビットコインアプリの欠陥を認める タップルートの最大1211BTCにリスク",
+      "vi": "Ledger xác nhận lỗi ở phiên bản ứng dụng Bitcoin cũ, tới 1.211 BTC Taproot có thể gặp rủi ro"
+     },
+     "sum": {
+      "ko": "하드웨어 지갑 업체 레저가 2.6.0 이전 버전 비트코인 앱으로 탭루트(bc1p) 주소에서 송금한 계정은 개인키가 노출될 수 있다고 인정했습니다. 해당 이용자에게는 즉시 앱을 업데이트하고 자금을 옮기라고 권고했습니다. 갤럭시 리서치는 노출 가능 물량을 약 1211BTC로 추정했고, 12월 1~10일 이미 22개 주소에서 약 1.1BTC가 빠져나간 것으로 파악했습니다. 시드 문구와 비탭루트 주소는 안전하다고 하지만, 양자·암호 논란 속에 셀프 커스터디 보안 우려를 키우는 사안입니다.",
+      "en": "Ledger said Taproot (bc1p) accounts that sent bitcoin with its Bitcoin app older than version 2.6.0 could have their private keys exposed, and urged affected users to update and move their funds right away. Galaxy Research estimates about 1,211 BTC is potentially exposed and found 22 addresses already emptied of roughly 1.1 BTC between Dec. 1 and 10. Seed phrases and non-Taproot addresses are not affected, but coming in the middle of the cryptography scare, the flaw raises fresh worries about self-custody security.",
+      "ja": "ハードウェアウォレット大手のレジャーは、バージョン2.6.0より前のビットコインアプリでタップルート(bc1p)アドレスから送金したアカウントは秘密鍵が露出し得ると認めました。該当ユーザーには直ちにアプリを更新し資金を移すよう呼びかけています。Galaxy Researchは露出の可能性がある量を約1211BTCと推計し、12月1〜10日に22アドレスから約1.1BTCが既に抜かれたことも確認しました。シードフレーズや非タップルートのアドレスは影響を受けませんが、暗号安全性への不安が広がる中、セルフカストディの安全性に対する懸念を強める内容です。",
+      "vi": "Ledger thừa nhận các tài khoản Taproot (bc1p) từng gửi bitcoin bằng ứng dụng Bitcoin bản cũ hơn 2.6.0 có thể bị lộ khóa riêng, và khuyến cáo người dùng bị ảnh hưởng cập nhật rồi chuyển tiền ngay. Galaxy Research ước tính khoảng 1.211 BTC có nguy cơ bị lộ và phát hiện 22 địa chỉ đã bị rút khoảng 1,1 BTC trong ngày 1–10/12. Cụm từ khôi phục và địa chỉ không phải Taproot không bị ảnh hưởng, nhưng sự cố xảy ra giữa lúc lo ngại về mật mã đang lan rộng nên càng làm tăng nỗi lo về an toàn tự lưu ký."
+     },
+     "src": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711"
+    },
+    {
+     "id": "cr6",
+     "tag": "규제",
+     "cc": "US",
+     "imp": 1,
+     "title": {
+      "ko": "월러 연준 이사 \"디파이도 신뢰 문제 못 피해\"…CBDC엔 다시 선 그어",
+      "en": "Fed's Waller: DeFi can't escape the need for trust, and a U.S. CBDC remains unnecessary",
+      "ja": "FRBのウォラー理事「DeFiも信頼の問題から逃れられない」 CBDCには改めて否定的",
+      "vi": "Thống đốc Fed Waller: DeFi không thể thoát khỏi nhu cầu về niềm tin, CBDC Mỹ vẫn là không cần thiết"
+     },
+     "sum": {
+      "ko": "크리스토퍼 월러 연준 이사가 애틀랜틱카운슬 대담에서 자산 토큰화와 크립토의 금융권 편입은 결국 신뢰에 달려 있다고 밝혔습니다. 중앙화 금융에 들어오는 순간 신뢰 문제가 다시 생긴다는 설명입니다. 그는 디파이가 기존 금융을 보완할 수는 있어도 대체하지는 못한다고 했고, 미국 CBDC에 대해서는 \"문제를 찾아다니는 해법\"이라며 반대 입장을 재확인했습니다. 연준 핵심 인사의 이런 시각은 토큰화 규제가 법적 장치와 해킹 방지 등 신뢰 확보를 중심으로 짜일 가능성을 보여줍니다.",
+      "en": "Fed Governor Christopher Waller said at an Atlantic Council forum that tokenization and crypto's move into mainstream finance still depend on trust, which 're-emerges' once activity enters centralized finance. He said DeFi can complement traditional finance but not replace it, and repeated that a U.S. CBDC is 'a solution searching for a problem.' Coming from a senior Fed official, the remarks suggest tokenization rules will be built around trust: sound legal frameworks and protection against hacks.",
+      "ja": "FRBのクリストファー・ウォラー理事はアトランティック・カウンシルの対談で、資産のトークン化や暗号資産の金融主流への統合は結局「信頼」に依存すると述べました。中央集権型金融に入った時点で信頼の問題が再び生じるとの考えです。DeFiは既存金融を補完し得ても置き換えはしないとし、米国のCBDCについては「問題を探している解決策」だと改めて否定しました。FRB要人のこの見方は、トークン化の規制が法的枠組みやハッキング対策といった信頼の確保を軸に設計される可能性を示しています。",
+      "vi": "Thống đốc Fed Christopher Waller cho biết tại diễn đàn của Atlantic Council rằng token hóa và việc tiền mã hóa hội nhập vào tài chính chính thống vẫn phụ thuộc vào niềm tin, và vấn đề niềm tin \"tái xuất hiện\" ngay khi hoạt động đi vào tài chính tập trung. Ông nói DeFi có thể bổ trợ chứ không thay thế tài chính truyền thống, đồng thời nhắc lại rằng CBDC của Mỹ là \"giải pháp đi tìm vấn đề\". Quan điểm của một quan chức cấp cao Fed cho thấy khung quản lý token hóa nhiều khả năng sẽ xoay quanh việc bảo đảm niềm tin: nền tảng pháp lý vững chắc và khả năng chống tấn công mạng."
+     },
+     "src": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916"
+    }
+   ]
+  },
+  "geo": {
+   "items": [
+    {
+     "id": "geo1",
+     "tag": "제재",
+     "cc": "US",
+     "imp": 3,
+     "title": {
+      "ko": "베선트 \"해상봉쇄로 이란의 대중국 원유 수출 끊겨\"…최대 고객 상실",
+      "en": "Bessent: US blockade has cut Iran's oil sales to China, its No. 1 buyer",
+      "ja": "ベッセント長官「封鎖でイランの対中原油輸出が途絶」　最大の買い手失う",
+      "vi": "Bessent: Lệnh phong tỏa đã cắt đứt xuất khẩu dầu của Iran sang Trung Quốc"
+     },
+     "sum": {
+      "ko": "스콧 베선트 미 재무장관이 12일(토) X를 통해 미국의 해상봉쇄로 이란의 최대 고객인 중국으로 가는 원유 수출이 사실상 차단됐다며 '이란 정권은 자국 원유가 얼마나 쉽게 대체되는지 깨닫고 있다'고 밝혔다. 그는 중국의 11월 원유 수입이 오히려 20% 늘어 연중 최고치를 기록했다고 덧붙였다. 이란의 핵심 재원이 막히면서 전쟁 장기화 압박은 커지지만, 중국이 대체 물량을 사들이는 만큼 국제 유가와 중동산 원유 수급 흐름에 미칠 영향을 지켜봐야 한다.",
+      "en": "Treasury Secretary Scott Bessent said on X on Saturday that the US naval blockade has effectively cut off Iranian crude exports to China, previously Tehran's biggest customer, adding the regime is 'finding out just how replaceable its oil really is.' He noted China's crude imports still rose 20% in November to a year high, implying Beijing has found other suppliers. Choking Iran's main revenue source raises pressure on Tehran, while the shift in Chinese buying is reshaping crude trade flows and price spreads.",
+      "ja": "ベッセント米財務長官は12日（土）、X上で米国の海上封鎖によりイランの最大の顧客だった中国向け原油輸出が事実上止まったと投稿し、「イラン政権は自国の原油がいかに代替可能か思い知っている」と述べた。一方で中国の11月の原油輸入は20%増え年内最高を記録したとし、代替調達が進んでいることを示唆した。イランの主要財源を断つことで圧力は強まるが、中国の調達先シフトは原油の貿易フローや価格差に影響を与えそうだ。",
+      "vi": "Bộ trưởng Tài chính Mỹ Scott Bessent ngày thứ Bảy (12/12) viết trên X rằng lệnh phong tỏa hải quân của Mỹ đã gần như cắt đứt xuất khẩu dầu thô của Iran sang Trung Quốc – khách hàng lớn nhất của Tehran. Ông cho biết nhập khẩu dầu thô của Trung Quốc trong tháng 11 vẫn tăng 20%, lên mức cao nhất năm, cho thấy Bắc Kinh đã tìm được nguồn thay thế. Việc nguồn thu chính của Iran bị bóp nghẹt làm tăng sức ép lên Tehran, đồng thời làm thay đổi dòng chảy thương mại dầu toàn cầu."
+     },
+     "src": "Kurdistan24",
+     "url": "https://www.kurdistan24.net/en/story/959623/us-treasury-secretary-says-blockade-has-cut-off-irans-oil-exports-to-china"
+    },
+    {
+     "id": "geo2",
+     "tag": "분쟁",
+     "cc": "SA",
+     "imp": 2,
+     "title": {
+      "ko": "사우디, 예멘 후티 교도소 공습…최소 55명 사망, 보복전 격화",
+      "en": "Saudi strike on Houthi-run Yemen prison kills at least 55 as war escalates",
+      "ja": "サウジ、イエメンのフーシ派刑務所を空爆　少なくとも55人死亡",
+      "vi": "Ả Rập Xê Út không kích nhà tù của Houthi ở Yemen, ít nhất 55 người chết"
+     },
+     "sum": {
+      "ko": "후티 반군 측 사바통신은 11일 사우디 주도 연합군의 공습이 예멘 북부 사다의 구금시설을 강타해 최소 55명이 숨지고 27명이 다쳤다고 밝혔으며, 로이터는 위성사진으로 파손을 확인했다. 12일에도 사우디는 리야드로 향한 드론 2기와 탄도미사일 2발을 요격했고, 후티는 아덴의 해안경비대 본부를 공격해 4명이 숨졌다. 후티가 제다항·리야드 금융지구에 대피 경고를 낸 직후 양측 공방이 최고조로 치달으며 사우디 인프라와 에너지 시설에 대한 위험이 커지고 있다.",
+      "en": "The Houthi-run Saba agency said a Saudi-led coalition airstrike on a detention facility in Saada on Dec. 11 killed at least 55 people and wounded 27; Reuters confirmed the damage via satellite imagery. On Saturday Saudi defenses intercepted two drones and two ballistic missiles aimed at Riyadh, while a Houthi attack on Aden's coast guard headquarters killed four. Coming days after Houthi evacuation warnings for Jeddah port and Riyadh's financial district, the tit-for-tat raises the risk to Saudi energy and infrastructure assets.",
+      "ja": "フーシ派系のサバ通信によると、サウジ主導連合軍は11日、北部サアダの拘置施設を空爆し、少なくとも55人が死亡、27人が負傷した。ロイターは衛星画像で被害を確認した。12日にはサウジがリヤドに向かうドローン2機と弾道ミサイル2発を迎撃し、フーシ派はアデンの沿岸警備隊本部を攻撃して4人が死亡した。フーシ派がジッダ港やリヤドの金融地区に避難警告を出した直後で、サウジのエネルギー・インフラへのリスクが高まっている。",
+      "vi": "Hãng tin Saba do Houthi kiểm soát cho biết cuộc không kích của liên quân do Ả Rập Xê Út dẫn đầu vào một cơ sở giam giữ ở Saada ngày 11/12 đã làm ít nhất 55 người chết và 27 người bị thương; Reuters xác nhận thiệt hại qua ảnh vệ tinh. Ngày 12/12, Ả Rập Xê Út đánh chặn 2 UAV và 2 tên lửa đạn đạo nhắm vào Riyadh, còn Houthi tấn công trụ sở cảnh sát biển ở Aden khiến 4 người thiệt mạng. Leo thang này làm tăng rủi ro đối với hạ tầng năng lượng của Ả Rập Xê Út."
+     },
+     "src": "Reuters (via Al-Monitor)",
+     "url": "https://www.al-monitor.com/originals/2026/12/dozens-killed-saudi-strike-detention-facility-yemen-houthi-run-agency-says"
+    },
+    {
+     "id": "geo3",
+     "tag": "안보",
+     "cc": "IR",
+     "imp": 2,
+     "title": {
+      "ko": "호르무즈서 인도 선원 19명 탄 유조선 또 피격…항행 위험 지속",
+      "en": "Tanker with 19 Indian crew hit by projectile in Hormuz, its 2nd attack in weeks",
+      "ja": "ホルムズでインド人19人乗りタンカーに飛翔体　数週間で2度目",
+      "vi": "Tàu chở dầu có 19 thuyền viên Ấn Độ trúng vật thể bay ở eo Hormuz"
+     },
+     "sum": {
+      "ko": "인도 해운장관은 12일(토) 마셜제도 선적 유조선 '캡틴 레온'호가 호르무즈 해협 통과 중 정체불명의 발사체 공격을 받았으며 인도인 선원 19명은 모두 무사하다고 밝혔다. 이 선박이 몇 주 새 두 번째 공격을 받은 것으로, 같은 날 영국해사무역기구(UKMTO)도 해협 내 유조선 피격을 보고했다. 해협 통행량이 전쟁 전보다 약 80% 줄어든 상황에서 공격이 이어지며 해상 보험료와 운임, 원유 공급 불안이 계속되고 있다.",
+      "en": "India's shipping minister said the Marshall Islands-flagged tanker Captain Leon was struck by an unknown projectile while transiting the Strait of Hormuz on Saturday, with all 19 Indian crew safe. It was the vessel's second attack in a few weeks, and UKMTO also reported a tanker attack in the strait the same day. With Hormuz traffic already about 80% below pre-war levels, repeated strikes keep war-risk insurance, freight rates and crude supply worries elevated.",
+      "ja": "インドの海運相は12日（土）、マーシャル諸島船籍のタンカー「キャプテン・レオン」がホルムズ海峡通過中に正体不明の飛翔体による攻撃を受けたが、インド人乗組員19人は全員無事だと明らかにした。同船は数週間で2度目の被害で、英海事貿易機関（UKMTO）も同日、海峡でのタンカー攻撃を報告した。通航量が戦前比約8割減のなか攻撃が続き、戦争保険料や運賃、原油供給への懸念が高止まりしている。",
+      "vi": "Bộ trưởng Hàng hải Ấn Độ cho biết ngày thứ Bảy (12/12) tàu chở dầu Captain Leon treo cờ Quần đảo Marshall đã bị một vật thể không xác định tấn công khi đi qua eo biển Hormuz; toàn bộ 19 thuyền viên Ấn Độ an toàn. Đây là lần thứ hai con tàu bị tấn công trong vài tuần, và UKMTO cũng báo cáo một vụ tấn công tàu chở dầu khác trong ngày. Khi lưu lượng qua Hormuz đã giảm khoảng 80% so với trước chiến tranh, phí bảo hiểm, cước vận tải và lo ngại nguồn cung dầu vẫn ở mức cao."
+     },
+     "src": "The Week",
+     "url": "https://www.theweek.in/news/middle-east/2026/12/12/captain-leon-tanker-attack-strait-of-hormuz.html"
+    },
+    {
+     "id": "geo4",
+     "tag": "분쟁",
+     "cc": "UA",
+     "imp": 2,
+     "title": {
+      "ko": "휴전 합의 직전 자포리자 버스 공습 25명 사망…푸틴 \"도네츠크 점령 계속\"",
+      "en": "Russian bus strikes kill 25 as Putin vows to keep pushing despite holiday truces",
+      "ja": "休戦合意の陰でバス攻撃25人死亡　プーチン氏「東部制圧続ける」",
+      "vi": "Nga tấn công xe buýt làm 25 người chết, Putin tuyên bố tiếp tục chiếm miền Đông"
+     },
+     "sum": {
+      "ko": "연말·성탄 휴전 합의가 발표된 11일 러시아 드론이 자포리자에서 버스 2대를 공격해 최소 25명이 숨졌고, 키이우에서는 차량 폭탄으로 세르히 시르첸코 준장 등 4명이 사망했다. 푸틴 대통령은 연말 기자회견에서 자포리자주 전체와 도네츠크 잔여 지역 점령을 계속 추진하겠다며 종전 시점을 제시하지 않았다. 15~16일 예정된 3,404명 포로 교환에도 불구하고 휴전이 일시적 '숨 고르기'에 그칠 수 있다는 점에서 평화 프리미엄을 반영한 시장은 신중할 필요가 있다.",
+      "en": "On the day the holiday truces were announced, Russian drones hit two buses in Zaporizhzhia, killing at least 25, and a Kyiv car bomb killed four including Brigadier General Sergiy Sirchenko. At his year-end press conference, Putin said Russia would eventually take all of Zaporizhzhia region and the rest of Donetsk, giving no end date for the war. Even with a 3,404-prisoner swap set for Dec. 15-16, the truces look like a pause rather than a path to peace, a caution for markets pricing in a settlement.",
+      "ja": "休戦合意が発表された11日、ロシアのドローンがザポリージャでバス2台を攻撃し少なくとも25人が死亡、キーウでは自動車爆弾でシルチェンコ准将ら4人が死亡した。プーチン大統領は年末会見で、ザポリージャ州全域とドネツク州の残りの制圧を続けると表明し、終戦時期は示さなかった。15～16日に3,404人の捕虜交換が予定されるものの、休戦は一時的な小休止にとどまる可能性があり、和平期待を織り込む市場には注意が必要だ。",
+      "vi": "Đúng ngày các thỏa thuận ngừng bắn dịp lễ được công bố (11/12), UAV Nga tấn công 2 xe buýt ở Zaporizhzhia làm ít nhất 25 người chết, còn một vụ đánh bom xe ở Kyiv khiến 4 người thiệt mạng, trong đó có Chuẩn tướng Sergiy Sirchenko. Tại họp báo cuối năm, ông Putin tuyên bố Nga sẽ chiếm toàn bộ tỉnh Zaporizhzhia và phần còn lại của Donetsk, không đưa ra thời điểm kết thúc chiến tranh. Dù cuộc trao đổi 3.404 tù binh dự kiến diễn ra ngày 15–16/12, lệnh ngừng bắn có thể chỉ là tạm lắng, nhà đầu tư nên thận trọng với kỳ vọng hòa bình."
+     },
+     "src": "AFP (via Malay Mail)",
+     "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+    },
+    {
+     "id": "geo5",
+     "tag": "지정학",
+     "cc": "US",
+     "imp": 2,
+     "title": {
+      "ko": "NYT \"미국, 쿠바 지도부 6명에 튀르키예 망명 제안…거부 시 침공 위험\"",
+      "en": "US offered 6 Cuban leaders exile in Turkey or risk invasion, NYT reports",
+      "ja": "米、キューバ指導部6人にトルコ亡命を提案　拒否なら侵攻も＝NYT",
+      "vi": "NYT: Mỹ đề nghị 6 lãnh đạo Cuba lưu vong sang Thổ Nhĩ Kỳ, nếu không sẽ bị tấn công"
+     },
+     "sum": {
+      "ko": "뉴욕타임스는 트럼프 행정부가 디아스카넬 대통령과 라울 카스트로(95) 전 의장 등 쿠바 고위 인사 6명에게 권력 이양 대가로 튀르키예 망명을 제안했으며, 거부할 경우 침공 위험이 있다고 경고했다고 보도했다. 이는 1월 마두로 축출 작전 직전 베네수엘라에 했던 제안과 유사하며, 쿠바 외교차관은 보도를 '순진하다'고 일축했고 미국은 확인을 거부했다. 베네수엘라에 이어 카리브해에서 미국의 군사 개입 가능성이 다시 부각되며 중남미 지정학 리스크가 커지고 있다.",
+      "en": "The New York Times reported the Trump administration offered six top Cuban officials, including President Miguel Díaz-Canel and 95-year-old Raúl Castro, exile in Turkey in exchange for ceding power, with a warning that refusal risks an invasion. The approach mirrors the offer made to Nicolás Maduro before the January raid that removed him; Havana's deputy foreign minister dismissed the report as 'naive,' and Washington neither confirmed nor denied it. It revives the prospect of another US military intervention in the Caribbean, adding to Latin American political risk.",
+      "ja": "米紙ニューヨーク・タイムズは、トランプ政権がディアスカネル大統領やラウル・カストロ氏（95）らキューバ高官6人に対し、権力移譲と引き換えにトルコへの亡命を提案し、拒否すれば侵攻もあり得ると警告したと報じた。1月のマドゥロ氏拘束作戦前の提案と似た構図で、キューバ外務次官は報道を「ナイーブ」と一蹴し、米政府は肯定も否定もしていない。ベネズエラに続きカリブ海での米軍事介入の可能性が浮上し、中南米の地政学リスクが高まっている。",
+      "vi": "Theo New York Times, chính quyền Trump đã đề nghị 6 quan chức hàng đầu Cuba, gồm Chủ tịch Miguel Díaz-Canel và cựu lãnh đạo Raúl Castro (95 tuổi), sang Thổ Nhĩ Kỳ lưu vong để đổi lấy việc từ bỏ quyền lực, kèm cảnh báo nguy cơ bị tấn công nếu từ chối. Kịch bản này giống đề nghị dành cho Nicolás Maduro trước chiến dịch tháng 1 lật đổ ông; Thứ trưởng Ngoại giao Cuba bác bỏ là ‘ngây thơ’, còn Washington không xác nhận cũng không phủ nhận. Khả năng Mỹ can thiệp quân sự ở Caribe làm gia tăng rủi ro địa chính trị khu vực Mỹ Latinh."
+     },
+     "src": "MercoPress",
+     "url": "https://en.mercopress.com/2026/12/12/us-offers-cuba-s-leaders-exile-in-turkey-or-risk-of-invasion-nyt-reports"
+    },
+    {
+     "id": "geo6",
+     "tag": "안보",
+     "cc": "JP",
+     "imp": 1,
+     "title": {
+      "ko": "日, 쿠릴 250km 거리 홋카이도에 활공탄 배치…러 '대응조치' 경고",
+      "en": "Japan deploys glide missiles in Hokkaido 250 km from Kurils; Russia warns",
+      "ja": "日本、北海道に高速滑空弾を配備　ロシア「対抗措置」を警告",
+      "vi": "Nhật triển khai tên lửa lướt ở Hokkaido cách quần đảo Kuril 250 km, Nga cảnh báo"
+     },
+     "sum": {
+      "ko": "일본 방위성은 홋카이도 가미후라노 주둔지에서 '25식 고속활공탄' 시스템이 운용을 시작했다고 밝혔으며, 이는 일본 내 세 번째 지상 발사형 반격 미사일 배치다. 이 기지는 러시아가 실효 지배하는 쿠릴열도 쿠나시르섬에서 약 250km 떨어져 있어, 러시아는 '직접적 위협'이라며 항의하고 대응조치를 경고했고 중국도 '큰 우려'를 표명했다. 일본의 반격 능력 확충이 속도를 내면서 러·중과의 안보 긴장이 높아지고 방산 관련 수요 기대도 커지고 있다.",
+      "en": "Japan's Defense Ministry said its Type-25 Hyper Velocity Gliding Projectile system has begun operating at Camp Kamifurano in Hokkaido, the country's third deployment of ground-based counterstrike missiles. The site lies about 250 km from Russian-held Kunashir in the disputed Kurils; Moscow lodged a protest calling it a 'direct threat' and warned of countermeasures, while China voiced 'great concern.' Tokyo's accelerating counterstrike build-up is raising tensions with Russia and China and supports the outlook for defense spending.",
+      "ja": "防衛省は、北海道の上富良野駐屯地で「25式高速滑空弾」システムの運用を開始したと発表した。地上配備型の反撃能力ミサイルとしては国内3例目となる。同駐屯地は北方領土の国後島から約250キロで、ロシアは「直接的な脅威」だと抗議し対抗措置を警告、中国も「強い懸念」を示した。反撃能力の整備加速でロシア・中国との緊張が高まる一方、防衛関連需要への期待も強まっている。",
+      "vi": "Bộ Quốc phòng Nhật Bản cho biết hệ thống đạn lướt siêu tốc Type-25 đã đi vào hoạt động tại căn cứ Kamifurano ở Hokkaido, là đợt triển khai tên lửa phản công trên mặt đất thứ ba của nước này. Căn cứ cách đảo Kunashir thuộc quần đảo Kuril tranh chấp, do Nga kiểm soát, khoảng 250 km; Moscow phản đối, gọi đây là ‘mối đe dọa trực tiếp’ và cảnh báo biện pháp đáp trả, còn Trung Quốc bày tỏ ‘quan ngại sâu sắc’. Việc Tokyo đẩy nhanh năng lực phản công làm gia tăng căng thẳng với Nga, Trung Quốc và hỗ trợ triển vọng chi tiêu quốc phòng."
+     },
+     "src": "AFP (via Taipei Times)",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869325"
+    }
+   ]
+  },
+  "consp": {
+   "items": [
+    {
+     "id": "cs1",
+     "tag": "팩트체크",
+     "cc": "IR",
+     "imp": 3,
+     "v": "false",
+     "title": {
+      "ko": "\"이란 미사일이 하르그섬 인근 미 군함을 타격했다\" 주장",
+      "en": "Claim: 'Video shows Iranian missiles hitting a US warship near Kharg Island'",
+      "ja": "「イランのミサイルがカーグ島沖で米軍艦に命中した」との主張",
+      "vi": "Tuyên bố: 'Video cho thấy tên lửa Iran đánh trúng tàu chiến Mỹ gần đảo Kharg'"
+     },
+     "sum": {
+      "ko": "영국 팩트체크 기관 Full Fact는 이 영상이 이란의 공격 장면이 아니라 2016년 퇴역함 USS 대치(Thach)를 표적으로 한 미 해군 격침 훈련 장면이라며 '거짓'으로 판정했다. 같은 영상이 과거에도 반복적으로 왜곡 유포된 바 있다. 호르무즈 해협 긴장으로 유가가 민감한 시기에 이런 가짜 전황 영상은 원유·방산주 변동성을 키울 수 있어 출처 확인이 필요하다.",
+      "en": "Full Fact rated it false: the footage is not an Iranian strike but a 2016 US Navy sinking exercise that used the decommissioned USS Thach as a target. The same clip has been miscaptioned before and is now recirculating. With Strait of Hormuz tensions keeping oil prices jumpy, fake battlefield clips like this can stir needless swings in crude and defense stocks.",
+      "ja": "英ファクトチェック団体Full Factは、映像はイランの攻撃ではなく、退役艦「サッチ」を標的にした2016年の米海軍撃沈訓練だとして「誤り」と判定した。同じ映像は過去にも誤った説明付きで拡散されている。ホルムズ海峡の緊張で原油相場が神経質な中、偽の戦況映像は原油や防衛関連株の思惑的な値動きを招きかねない。",
+      "vi": "Full Fact kết luận tuyên bố này sai: đoạn phim không phải đòn tấn công của Iran mà là cuộc tập trận đánh chìm năm 2016 của Hải quân Mỹ, dùng tàu USS Thach đã loại biên làm mục tiêu. Video này từng bị gán chú thích sai trước đây và nay lại lan truyền. Khi căng thẳng ở eo biển Hormuz khiến giá dầu nhạy cảm, các video chiến sự giả có thể gây biến động không cần thiết cho dầu thô và cổ phiếu quốc phòng."
+     },
+     "src": "Full Fact",
+     "url": "https://fullfact.org/conflict/military-exercise-iranian-missiles-hitting-us-ships-false-repeat/"
+    },
+    {
+     "id": "cs2",
+     "tag": "루머",
+     "cc": "EU",
+     "imp": 2,
+     "v": "false",
+     "title": {
+      "ko": "\"푸지데몬이 브뤼셀에서 아조우 전 사령관을 만났다\" 주장",
+      "en": "Claim: 'Puigdemont met ex-Azov commander Biletsky in Brussels'",
+      "ja": "「プッチダモン氏がブリュッセルでアゾフ元司令官と会談した」との主張",
+      "vi": "Tuyên bố: 'Puigdemont gặp cựu chỉ huy Azov Biletsky tại Brussels'"
+     },
+     "sum": {
+      "ko": "Lead Stories는 이 이야기가 스페인 매체 오크디아리오(okdiario.com)를 사칭한 철자 한 글자 다른 복제 사이트(okdiaro.es)에서 나왔다며 '거짓'으로 판정했다(12월 11일). 해당 도메인은 기사 게재(12월 10일) 며칠 전에 등록됐고, 첨부 영상도 2025년 1월 RTVE·엘파이스 자료를 재활용한 것이었다. 실제 언론사를 흉내 낸 복제 사이트로 유럽 정치와 우크라이나를 엮는 수법이어서 주의가 요구된다.",
+      "en": "Lead Stories rated it false on Dec 11: the story came from a clone site, okdiaro.es, impersonating Spain's Okdiario (okdiario.com) with one letter dropped. The domain was registered days before the Dec 10 article, and the accompanying video recycled January 2025 RTVE and El País material. It fits a pattern of look-alike news sites tying European politics to Ukraine, so check the domain before sharing.",
+      "ja": "Lead Storiesは12月11日、この話はスペイン紙Okdiario(okdiario.com)を1文字違いで装った偽サイト「okdiaro.es」発だとして「誤り」と判定した。ドメインは記事掲載(12月10日)の数日前に登録され、添付動画も2025年1月のRTVEやエル・パイスの素材の使い回しだった。実在メディアを模した偽サイトで欧州政治とウクライナを結び付ける手口で、ドメインの確認が欠かせない。",
+      "vi": "Ngày 11/12, Lead Stories kết luận thông tin này sai: câu chuyện xuất phát từ trang nhái okdiaro.es, giả mạo báo Okdiario (okdiario.com) của Tây Ban Nha bằng cách bớt một chữ cái. Tên miền được đăng ký chỉ vài ngày trước khi bài viết xuất hiện (10/12), còn video đi kèm tái sử dụng tư liệu của RTVE và El País từ tháng 1/2025. Đây là kiểu trang tin nhái gắn chính trường châu Âu với Ukraine, nên cần kiểm tra tên miền trước khi chia sẻ."
+     },
+     "src": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-okdiario-did-not-publish-article-video-about-puidgemont-meeting-biletsky.html"
+    },
+    {
+     "id": "cs3",
+     "tag": "팩트체크",
+     "cc": "PK",
+     "imp": 2,
+     "v": "false",
+     "title": {
+      "ko": "\"푸틴이 파키스탄 육군총장을 회의실에서 내보냈다\" 주장",
+      "en": "Claim: 'Putin ordered Pakistan army chief Munir out of the room'",
+      "ja": "「プーチン氏がパキスタン陸軍トップを部屋から退出させた」との主張",
+      "vi": "Tuyên bố: 'Putin yêu cầu Tổng tham mưu trưởng Pakistan Munir rời phòng'"
+     },
+     "sum": {
+      "ko": "AFP 팩트체크는 이 영상이 2025년 9월 베이징 댜오위타이에서 열린 샤리프 총리-푸틴 회담 영상에 아심 무니르 육군총장을 AI로 합성한 것이라며 '거짓'으로 판정했다. AI 탐지 도구 하이브도 영상·음성이 AI 생성일 가능성이 높다고 봤고, 영상 후반부는 스푸트니크 우르두판(11월 30일) 원본에서 따온 것이었다. 샤리프 총리의 11월 말 모스크바 방문 시점에 맞춰 퍼지며 그럴듯해 보였다는 점에서 외교 이벤트를 노린 딥페이크의 전형이다.",
+      "en": "AFP Fact Check rated it false: the clip uses AI to insert army chief Asim Munir into footage of PM Shehbaz Sharif's September 2025 meeting with Putin at Beijing's Diaoyutai guesthouse. Hive Moderation flagged the visuals and audio as likely AI, and the second half was lifted from a Nov 30 Sputnik Urdu report. It spread during Sharif's late-November Moscow trip, a textbook case of deepfakes timed to diplomatic events.",
+      "ja": "AFPファクトチェックは、2025年9月に北京・釣魚台で行われたシャリフ首相とプーチン氏の会談映像に、ムニール陸軍参謀長をAIで合成したものだとして「誤り」と判定した。AI検出ツールHiveも映像と音声がAI生成の可能性が高いと判断し、後半は11月30日のスプートニク・ウルドゥー語版の映像から流用されていた。シャリフ首相の11月末のモスクワ訪問に合わせて拡散した、外交日程を狙ったディープフェイクの典型例だ。",
+      "vi": "AFP Fact Check kết luận tuyên bố này sai: đoạn clip dùng AI ghép Tổng tham mưu trưởng Asim Munir vào cảnh Thủ tướng Shehbaz Sharif gặp Putin tại nhà khách Điếu Ngư Đài (Bắc Kinh) hồi tháng 9/2025. Công cụ Hive Moderation đánh giá hình ảnh và âm thanh nhiều khả năng do AI tạo ra, còn nửa sau video được cắt từ bản tin của Sputnik tiếng Urdu ngày 30/11. Clip lan truyền đúng dịp ông Sharif thăm Moscow cuối tháng 11, một ví dụ điển hình về deepfake canh theo sự kiện ngoại giao."
+     },
+     "src": "Wisevoter (AFP Fact Check)",
+     "url": "https://wisevoter.com/world/2026/12/10/afp-fact-check-ai-video-putin-asim-munir"
+    },
+    {
+     "id": "cs4",
+     "tag": "팩트체크",
+     "cc": "IN",
+     "imp": 2,
+     "v": "false",
+     "title": {
+      "ko": "\"자이샨카르 외교장관이 중국군 250km 진입을 인정했다\" 주장",
+      "en": "Claim: 'Jaishankar admitted Chinese troops advanced 250 km into India'",
+      "ja": "「ジャイシャンカル外相が中国軍の250キロ侵入を認めた」との主張",
+      "vi": "Tuyên bố: 'Ngoại trưởng Jaishankar thừa nhận quân Trung Quốc tiến sâu 250 km vào Ấn Độ'"
+     },
+     "sum": {
+      "ko": "인도 팩트체크 기관 BOOM은 S. 자이샨카르 인도 외교장관이 중국군의 250km 이상 영토 진입을 시인하는 듯한 영상이 딥페이크라며 '거짓'으로 판정했다. 인도-중국 국경 문제는 양국 관계와 투자 심리에 민감한 사안이라 고위 인사를 사칭한 조작 영상이 반복적으로 등장하고 있다. 정부 공식 채널에서 확인되지 않은 '발언 영상'은 공유 전에 의심해 볼 필요가 있다.",
+      "en": "Indian fact-checker BOOM rated it false, finding that the video of External Affairs Minister S. Jaishankar appearing to admit a 250-plus km Chinese incursion is a deepfake. The India-China border is a sensitive issue for bilateral ties and investor sentiment, and doctored clips of senior officials keep surfacing around it. Any 'confession' video not carried by official government channels deserves skepticism before sharing.",
+      "ja": "インドのファクトチェック団体BOOMは、S・ジャイシャンカル外相が中国軍による250キロ超の領土侵入を認めたかのような動画はディープフェイクだとして「誤り」と判定した。印中国境問題は両国関係や投資家心理に響く敏感なテーマで、要人をかたる改ざん動画が繰り返し出回っている。政府の公式チャンネルで確認できない「発言動画」は、共有前に疑ってかかる必要がある。",
+      "vi": "Tổ chức kiểm chứng BOOM của Ấn Độ kết luận tuyên bố này sai: video Ngoại trưởng S. Jaishankar như đang thừa nhận quân Trung Quốc tiến sâu hơn 250 km là sản phẩm deepfake. Biên giới Ấn - Trung là vấn đề nhạy cảm với quan hệ song phương và tâm lý nhà đầu tư, nên các clip cắt ghép mạo danh quan chức cấp cao liên tục xuất hiện. Những video 'phát ngôn' không có trên kênh chính thức của chính phủ cần được nghi ngờ trước khi chia sẻ."
+     },
+     "src": "BOOM Live",
+     "url": "https://www.boomlive.in/fact-check/video-of-eam-jaishankar-admitting-chinese-incursion-is-a-deepfake-32629"
+    },
+    {
+     "id": "cs5",
+     "tag": "팩트체크",
+     "cc": "US",
+     "imp": 1,
+     "v": "false",
+     "title": {
+      "ko": "\"뉴욕 경찰이 ICE 요원들을 체포했다\" 주장",
+      "en": "Claim: 'NYPD officers arrested ICE agents in New York'",
+      "ja": "「ニューヨーク市警がICE職員を逮捕した」との主張",
+      "vi": "Tuyên bố: 'Cảnh sát New York bắt giữ đặc vụ ICE'"
+     },
+     "sum": {
+      "ko": "Lead Stories는 12월 8일 X에서 퍼진 'NYPD가 이민세관단속국(ICE) 요원을 체포하는' 영상 2건이 AI 생성물이라며 '거짓'으로 판정했다. 하이브 등 탐지 도구에서 AI 확률이 최대 99.9%로 나왔고, 경찰 패치 글자가 알아볼 수 없게 뭉개져 있었으며 NYPD·뉴욕 택시 로고도 실제와 달랐다. 이민 단속을 둘러싼 연방-지방 갈등이 커진 가운데 이를 자극하는 AI 영상이 늘고 있다.",
+      "en": "Lead Stories rated it false: two clips spread on X on Dec 8 showing NYPD officers arresting immigration (ICE) agents were AI-generated. Detection tools including Hive put the AI probability as high as 99.9%, the officer's patch showed gibberish lettering, and the NYPD and taxi logos did not match the real ones. AI clips exploiting the federal-local clash over immigration enforcement are multiplying.",
+      "ja": "Lead Storiesは、12月8日にXで拡散した「ニューヨーク市警(NYPD)が移民・関税執行局(ICE)職員を逮捕する」動画2本はAI生成だとして「誤り」と判定した。Hiveなどの検出ツールでAI確率は最大99.9%に達し、警官のワッペンの文字は判読不能、NYPDやタクシーのロゴも本物と異なっていた。移民取り締まりを巡る連邦と地方の対立につけ込むAI動画が増えている。",
+      "vi": "Lead Stories kết luận tuyên bố này sai: hai đoạn clip lan truyền trên X ngày 8/12, cho thấy cảnh sát New York (NYPD) bắt đặc vụ di trú (ICE), đều do AI tạo ra. Các công cụ phát hiện như Hive cho xác suất AI lên tới 99,9%, chữ trên phù hiệu cảnh sát bị méo vô nghĩa, logo NYPD và taxi cũng không khớp bản thật. Video AI khai thác mâu thuẫn liên bang - địa phương về thực thi di trú đang ngày càng nhiều."
+     },
+     "src": "Lead Stories (Yahoo News)",
+     "url": "https://www.yahoo.com/news/articles/fact-check-clips-nypd-arresting-034106593.html"
+    },
+    {
+     "id": "cs6",
+     "tag": "팩트체크",
+     "cc": "US",
+     "imp": 1,
+     "v": "false",
+     "title": {
+      "ko": "\"소송 때문에 CDC가 백신 홍보도 못 한다\" 주장",
+      "en": "Claim: 'A lawsuit stops the CDC from promoting vaccines'",
+      "ja": "「訴訟のせいでCDCはワクチンの推奨もできない」との主張",
+      "vi": "Tuyên bố: 'Một vụ kiện khiến CDC không thể quảng bá vắc-xin'"
+     },
+     "sum": {
+      "ko": "FactCheck.org는 에리카 슈워츠 CDC 국장이 소송 때문에 백신 홍보, 백신 정보 사이트(Vaccines.gov) 갱신, 자문위원회 재구성이 막혔다고 말한 것은 사실과 다르다며 '거짓'으로 판정했다. 법원 결정은 일부 자문위원 임명과 권고, 접종 일정 변경만 일시적으로 막았을 뿐이다. 보건 정책 공백의 책임을 두고 정치권 공방이 이어지는 만큼 법원 명령의 실제 범위를 확인할 필요가 있다.",
+      "en": "FactCheck.org rated it false: CDC Director Erica Schwartz wrongly suggested a lawsuit bars the agency from promoting vaccines, updating Vaccines.gov and reconstituting its advisory committee. The court ruling only temporarily blocked certain committee appointments, recommendations and schedule changes. As the fight over who is to blame for gaps in health policy heats up, the actual scope of the court order matters.",
+      "ja": "FactCheck.orgは、エリカ・シュワルツCDC長官が「訴訟のせいでワクチンの推奨やVaccines.govの更新、諮問委員会の再編ができない」と示唆したのは誤りだと判定した。裁判所の判断は、一部の委員任命や勧告、接種スケジュールの変更を一時的に差し止めたにすぎない。保健政策の停滞を巡る責任論争が続く中、裁判所命令の実際の範囲を押さえておく必要がある。",
+      "vi": "FactCheck.org kết luận tuyên bố này sai: Giám đốc CDC Erica Schwartz đã ngụ ý sai rằng một vụ kiện ngăn cơ quan này quảng bá vắc-xin, cập nhật trang Vaccines.gov và tái lập ủy ban cố vấn. Phán quyết của tòa chỉ tạm thời chặn một số việc bổ nhiệm thành viên ủy ban, khuyến nghị và thay đổi lịch tiêm. Khi tranh cãi về trách nhiệm cho khoảng trống chính sách y tế leo thang, phạm vi thực tế của lệnh tòa là điều cần nắm rõ."
+     },
+     "src": "FactCheck.org",
+     "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/"
+    },
+    {
+     "id": "cs7",
+     "tag": "팩트체크",
+     "cc": "US",
+     "imp": 1,
+     "v": "true",
+     "title": {
+      "ko": "\"랭크포드 상원의원 사무실에 크리스마스트리로 꾸민 미사일이 있다\" 주장",
+      "en": "Claim: 'Sen. Lankford has a missile decorated like a Christmas tree in his office'",
+      "ja": "「ランクフォード上院議員の事務所にツリー風に飾ったミサイルがある」との主張",
+      "vi": "Tuyên bố: 'Thượng nghị sĩ Lankford trưng tên lửa trang trí như cây thông Noel trong văn phòng'"
+     },
+     "sum": {
+      "ko": "Snopes는 제임스 랭크포드 상원의원(공화·오클라호마) 사무실에 크리스마스 장식을 한 미사일 모형이 있다는 주장을 '사실'로 판정했다(12월 12일). 다만 랭크포드 의원은 직접 올린 영상에서 이것이 맥알레스터 육군 탄약공장에서 조립한 고철 모형으로 실제 무기가 아니며, 탄약창 근로자들을 기리기 위해 상시 전시한다고 설명했다. 사진은 진짜지만 온라인에서 퍼진 '크리스마스 폭탄' 식 해석은 맥락이 빠진 것이다.",
+      "en": "Snopes rated it true on Dec 12: Sen. James Lankford (R-Okla.) does have a missile decorated as a Christmas tree in his Senate office. In his own video, Lankford said it is scrap metal assembled at the McAlester Army Ammunition Plant, not a live weapon, and is displayed year-round to honor depot workers. The photos are real, but the 'Christmas bomb' framing online leaves out that context.",
+      "ja": "Snopesは12月12日、ジェームズ・ランクフォード上院議員(共和、オクラホマ州)の事務所にクリスマスツリー風に飾られたミサイルがあるとの主張を「事実」と判定した。ただ同議員は自ら投稿した動画で、マカレスター陸軍弾薬工場で組み立てたスクラップ製の模型で実弾ではなく、弾薬庫で働く人々をたたえて常設展示していると説明している。写真は本物だが、ネット上の「クリスマス爆弾」という見方は文脈を欠く。",
+      "vi": "Ngày 12/12, Snopes xác nhận tuyên bố này đúng: văn phòng Thượng nghị sĩ James Lankford (Cộng hòa, Oklahoma) có một quả tên lửa được trang trí như cây thông Noel. Trong video tự đăng, ông Lankford cho biết đó là mô hình làm từ sắt vụn lắp ráp tại Nhà máy Đạn dược Lục quân McAlester, không phải vũ khí thật, và được trưng bày quanh năm để tôn vinh công nhân kho đạn. Ảnh là thật, nhưng cách gọi 'quả bom Giáng sinh' trên mạng đã bỏ qua bối cảnh này."
+     },
+     "src": "Snopes (Yahoo News)",
+     "url": "https://yahoo.com/news/politics/articles/fact-check-james-lankford-missile-004300865.html"
+    }
+   ]
+  }
+ }
+}
