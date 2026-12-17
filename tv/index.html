@@ -530,10 +530,12 @@ function fail(x){
 }
 v.addEventListener('playing',()=>{$('spin').hidden=true;$('msg').hidden=true;clearTimeout(S.to)});
 v.addEventListener('waiting',()=>{if($('msg').hidden)$('spin').hidden=false});
+const DBG=/[?&]ytdbg/.test(location.search)?[]:null;
 window.addEventListener('message',ev=>{
   if(!yt||ev.source!==yt.contentWindow||!/^https:\/\/(www\.)?youtube(-nocookie)?\.com$/.test(ev.origin))return;
   let d;try{d=typeof ev.data==='string'?JSON.parse(ev.data):ev.data}catch(e){return}
   if(!d||!d.event)return;yt._live=1;
+  if(DBG){DBG.push(d.event+':'+JSON.stringify(d.info).slice(0,60));document.title=DBG.slice(-4).join(' | ')}
   const x=yt._x,si=yt._si;
   if(d.event==='onError'&&S.cur===x&&S.si===si)play(x,si+1);
   const st=d.event==='onStateChange'?d.info:(d.info&&d.info.playerState);
