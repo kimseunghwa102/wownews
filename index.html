@@ -630,7 +630,13 @@ if(!Array.prototype.flatMap){Array.prototype.flatMap=function(f,t){return [].con
   const fdb = { doc: (p) => {
     const get = async () => {
       try {
-        const r = await fetch("data/" + p + ".json?t=" + Date.now(), { cache: "no-store" });
+        const q = p + ".json?t=" + Date.now();
+        let r = null;
+        if (!/github\.io$/.test(location.hostname)) {
+          try { r = await fetch("https://kimseunghwa102.github.io/wownews/data/" + q, { cache: "no-store" }); } catch (e2) { r = null; }
+          if (r && !r.ok) r = null;
+        }
+        if (!r) r = await fetch("data/" + q, { cache: "no-store" });
         if (!r.ok) throw 0;
         const j = await r.json();
         return { exists: true, data: () => j, metadata: { fromCache: false } };
