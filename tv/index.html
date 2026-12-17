@@ -537,9 +537,13 @@ window.addEventListener('message',ev=>{
   if(!d||!d.event)return;yt._live=1;
   if(DBG){const ps=d.info&&d.info.playerState!=null?d.info.playerState:(d.event==='onStateChange'||d.event==='onError'?d.info:'');const k=d.event.replace('infoDelivery','i').replace('initialDelivery','I')+ps;if(DBG[DBG.length-1]!==k)DBG.push(k);document.title=DBG.slice(-12).join(',').slice(0,150)}
   const x=yt._x,si=yt._si;
-  if(d.event==='onError'&&S.cur===x&&S.si===si)play(x,si+1);
+  const f=yt;if(f._bad||S.cur!==x||S.si!==si)return;
+  const bad=()=>{if(f._bad||f._ok||yt!==f||S.cur!==x||S.si!==si)return;f._bad=1;play(x,si+1)};
+  if(d.event==='onError'){bad();return}
   const st=d.event==='onStateChange'?d.info:(d.info&&d.info.playerState);
-  if(st===1){$('spin').hidden=true;$('msg').hidden=true}
+  if(st===1){f._ok=1;clearTimeout(f._t);$('spin').hidden=true;$('msg').hidden=true}
+  else if(st===3)f._buf=1;
+  else if(st===-1&&f._buf&&!f._ok){clearTimeout(f._t);f._t=setTimeout(bad,4000)}
 });
 v.addEventListener('error',()=>{const x=S.cur;if(!x||S.hls||!v.getAttribute('src'))return;play(x,S.si+1)});
 function markCur(){document.querySelectorAll('.ch.cur').forEach(e=>e.classList.remove('cur'));const i=view.findIndex(x=>S.cur&&keyOf(x)===keyOf(S.cur));if(i>-1){const el=document.querySelector(`.ch[data-i="${i}"]`);if(el)el.classList.add('cur')}}
