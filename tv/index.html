@@ -278,7 +278,7 @@ const T={
   noneIn:(c,k)=>`${c}에는 지금 볼 수 있는 ${{tv:'채널이',radio:'방송이',cam:'웹캠이'}[k]} 없어요.`,instead:o=>`대신 ${o}가 있어요.`,
   listFail:'목록을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.',metaFail:'채널 정보를 불러오지 못했어요. 새로고침해 주세요.',more:n=>`더 보기 (${n}개 남음)`,play:n=>`${n} 재생`,
   geo:'지역제한',next:'다음 채널',retry:'다시 시도',deadT:'재생이 안 되는 채널이에요',deadGeo:'방송사가 다른 나라 접속을 막아 둔 채널이에요. 목록에서 사흘 동안 숨길게요.',deadOff:'지금 꺼져 있거나 막혀 있어요. 이 기기 목록에서 사흘 동안 숨길게요.',
-  unmute:'소리를 켜려면 볼륨 버튼을 눌러 주세요',favOn:'즐겨찾기에 추가했어요',favOff:'즐겨찾기에서 뺐어요',copied:'링크를 복사했어요',copyFail:'주소창의 링크를 복사해 주세요',pipFail:'이 브라우저는 화면 속 화면을 지원하지 않아요',castFail:'이 채널은 TV로 보낼 수 없어요',
+  ytSound:'화면을 한 번 누르면 소리가 나와요',unmute:'소리를 켜려면 볼륨 버튼을 눌러 주세요',favOn:'즐겨찾기에 추가했어요',favOff:'즐겨찾기에서 뺐어요',copied:'링크를 복사했어요',copyFail:'주소창의 링크를 복사해 주세요',pipFail:'이 브라우저는 화면 속 화면을 지원하지 않아요',castFail:'이 채널은 TV로 보낼 수 없어요',
   gFail:'지구본을 불러오지 못했어요. ☰ 목록에서 나라를 골라 주세요.',gAria:'나라를 고르는 지구본',countries:'나라',cq:'나라 이름 검색',close:'닫기',upd:d=>`채널 목록 업데이트: ${d}`,
   about:'라이브 TV는 인터넷에 공개된 무료 방송을 모아 보여주는 안내 서비스예요. 영상을 직접 저장하거나 재송출하지 않아요. 채널 목록은 매일 자동으로 점검해서 끊긴 채널을 빼고, 이 기기에서 재생에 실패한 채널도 사흘 동안 숨겨요.',
   fData:'채널 데이터',fLic:'라이선스 전문',fSrc:'원 출처',fMap:'지도',fPlay:'재생',fFav:'즐겨찾기는 이 기기에만 저장돼요'},
@@ -292,7 +292,7 @@ const T={
   noneIn:(c,k)=>`Nothing to watch in ${c} right now.`,instead:o=>`Try ${o} instead.`,
   listFail:"Couldn't load the list. Please try again shortly.",metaFail:"Couldn't load the channels. Please refresh.",more:n=>`Show more (${n} left)`,play:n=>`Play ${n}`,
   geo:'Region-locked',next:'Next channel',retry:'Try again',deadT:"This channel isn't playing",deadGeo:'The broadcaster blocks viewers from other countries. Hidden from your list for 3 days.',deadOff:"It's off air or blocked right now. Hidden from the list on this device for 3 days.",
-  unmute:'Tap the volume button to turn on sound',favOn:'Added to favorites',favOff:'Removed from favorites',copied:'Link copied',copyFail:'Copy the link from the address bar',pipFail:"This browser doesn't support picture in picture",castFail:"This channel can't be sent to a TV",
+  ytSound:'Tap the video once for sound',unmute:'Tap the volume button to turn on sound',favOn:'Added to favorites',favOff:'Removed from favorites',copied:'Link copied',copyFail:'Copy the link from the address bar',pipFail:"This browser doesn't support picture in picture",castFail:"This channel can't be sent to a TV",
   gFail:"Couldn't load the globe. Pick a country from the ☰ list.",gAria:'Globe for choosing a country',countries:'Countries',cq:'Search countries',close:'Close',upd:d=>`Channel list updated ${d}`,
   about:'Live TV gathers free broadcasts that are already public on the internet. It does not store or rebroadcast any video. The list is checked automatically every day and dead channels are removed; channels that fail on this device are hidden for 3 days.',
   fData:'Channel data',fLic:'license',fSrc:'Upstream',fMap:'Map',fPlay:'Player',fFav:'Favorites are saved on this device only'},
@@ -306,7 +306,7 @@ const T={
   noneIn:(c,k)=>`${c}には今見られる${{tv:'チャンネル',radio:'ラジオ局',cam:'カメラ'}[k]}がありません。`,instead:o=>`代わりに${o}があります。`,
   listFail:'一覧を読み込めませんでした。しばらくしてからもう一度お試しください。',metaFail:'チャンネル情報を読み込めませんでした。再読み込みしてください。',more:n=>`もっと見る（残り${n}件）`,play:n=>`${n}を再生`,
   geo:'地域制限',next:'次のチャンネル',retry:'再試行',deadT:'このチャンネルは再生できません',deadGeo:'放送局が国外からの視聴を制限しています。3日間一覧から隠します。',deadOff:'現在停止中かブロックされています。この端末の一覧から3日間隠します。',
-  unmute:'音声はボリュームボタンでオンにできます',favOn:'お気に入りに追加しました',favOff:'お気に入りから外しました',copied:'リンクをコピーしました',copyFail:'アドレスバーのリンクをコピーしてください',pipFail:'このブラウザはピクチャ・イン・ピクチャに対応していません',castFail:'このチャンネルはテレビに送れません',
+  ytSound:'映像を一度タップすると音が出ます',unmute:'音声はボリュームボタンでオンにできます',favOn:'お気に入りに追加しました',favOff:'お気に入りから外しました',copied:'リンクをコピーしました',copyFail:'アドレスバーのリンクをコピーしてください',pipFail:'このブラウザはピクチャ・イン・ピクチャに対応していません',castFail:'このチャンネルはテレビに送れません',
   gFail:'地球儀を読み込めませんでした。☰ の一覧から国を選んでください。',gAria:'国を選ぶ地球儀',countries:'国',cq:'国名で検索',close:'閉じる',upd:d=>`チャンネル一覧の更新：${d}`,
   about:'ライブTVは、インターネットで公開されている無料放送をまとめて紹介するサービスです。映像を保存・再配信することはありません。チャンネル一覧は毎日自動で点検して途切れたチャンネルを除き、この端末で再生に失敗したチャンネルも3日間非表示にします。',
   fData:'チャンネルデータ',fLic:'ライセンス全文',fSrc:'元データ',fMap:'地図',fPlay:'再生',fFav:'お気に入りはこの端末にのみ保存されます'},
@@ -320,7 +320,7 @@ const T={
   noneIn:(c,k)=>`Hiện không có ${{tv:'kênh',radio:'đài',cam:'webcam'}[k]} nào xem được ở ${c}.`,instead:o=>`Thay vào đó có ${o}.`,
   listFail:'Không tải được danh sách. Vui lòng thử lại sau.',metaFail:'Không tải được thông tin kênh. Hãy tải lại trang.',more:n=>`Xem thêm (còn ${n})`,play:n=>`Phát ${n}`,
   geo:'Giới hạn vùng',next:'Kênh tiếp theo',retry:'Thử lại',deadT:'Kênh này không phát được',deadGeo:'Đài chặn người xem ở nước khác. Kênh sẽ được ẩn khỏi danh sách 3 ngày.',deadOff:'Kênh đang tắt hoặc bị chặn. Kênh sẽ được ẩn trên thiết bị này 3 ngày.',
-  unmute:'Chạm nút âm lượng để bật tiếng',favOn:'Đã thêm vào yêu thích',favOff:'Đã bỏ khỏi yêu thích',copied:'Đã sao chép liên kết',copyFail:'Hãy sao chép liên kết trên thanh địa chỉ',pipFail:'Trình duyệt này không hỗ trợ hình trong hình',castFail:'Kênh này không phát lên TV được',
+  ytSound:'Chạm vào video một lần để bật tiếng',unmute:'Chạm nút âm lượng để bật tiếng',favOn:'Đã thêm vào yêu thích',favOff:'Đã bỏ khỏi yêu thích',copied:'Đã sao chép liên kết',copyFail:'Hãy sao chép liên kết trên thanh địa chỉ',pipFail:'Trình duyệt này không hỗ trợ hình trong hình',castFail:'Kênh này không phát lên TV được',
   gFail:'Không tải được quả địa cầu. Hãy chọn nước trong danh sách ☰.',gAria:'Quả địa cầu để chọn nước',countries:'Quốc gia',cq:'Tìm quốc gia',close:'Đóng',upd:d=>`Cập nhật danh sách kênh: ${d}`,
   about:'TV trực tiếp tổng hợp các kênh miễn phí đã được công khai trên internet, không lưu hay phát lại video. Danh sách được kiểm tra tự động hằng ngày để loại kênh hỏng; kênh không phát được trên thiết bị này sẽ được ẩn 3 ngày.',
   fData:'Dữ liệu kênh',fLic:'giấy phép',fSrc:'Nguồn gốc',fMap:'Bản đồ',fPlay:'Trình phát',fFav:'Mục yêu thích chỉ lưu trên thiết bị này'}
@@ -335,6 +335,7 @@ setRegion();
 
 const KIND={tv:{def:'news'},radio:{def:'pop'},cam:{def:'city'}};
 const NATIVE=!!document.createElement('video').canPlayType('application/vnd.apple.mpegurl');
+const IOSLIKE=/iP(hone|ad|od)|Android|Mobi/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)||(/Safari\//.test(navigator.userAgent)&&!/Chrome|Chromium|CriOS|Edg|Firefox|FxiOS/.test(navigator.userAgent));
 const HLSJS=!!(window.Hls&&Hls.isSupported());
 
 const S={kind:'tv',browse:'country',country:null,genre:'news',cat:'all',q:'',items:[],shown:PAGE,cur:null,fav:false,hls:null,hidden:0};
@@ -444,7 +445,7 @@ function subOf(x){
 let view=[];
 function itemHTML(x,i){
   const t=L();
-  const tags=(x.g?`<span class="tag geo">${esc(t.geo)}</span>`:'')+(x.y&&!x.s?'<span class="tag ytb">YouTube</span>':'');
+  const tags=(x.g?`<span class="tag geo">${esc(t.geo)}</span>`:'');
   const cur=S.cur&&keyOf(S.cur)===keyOf(x);
   return `<div class="ch${cur?' cur':''}" data-i="${i}"><button class="lgb" data-play="${i}" aria-label="${esc(t.play(x.n))}">${badge(x)}</button><button class="nm" data-play="${i}"><b>${esc(x.n)}</b><small>${tags}${esc(subOf(x))}</small></button><button class="star${isFav(x)?' on':''}" data-fav="${i}" aria-label="${esc(t.fav)}"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.6l-5.8 3.1 1.1-6.5L2.6 9.6l6.5-.9z"/></svg></button></div>`;
 }
@@ -495,9 +496,14 @@ function play(x,si){
     yt=document.createElement('iframe');yt.className='yt';
     yt.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';yt.allowFullscreen=true;
     yt.referrerPolicy='strict-origin-when-cross-origin';
-    yt.src=src.u+(src.u.indexOf('?')>-1?'&':'?')+'autoplay=1&playsinline=1&rel=0&modestbranding=1&hl='+UI;
-    yt.onload=()=>{$('spin').hidden=true};
+    const mute=IOSLIKE?1:0;
+    yt.src=src.u+(src.u.indexOf('?')>-1?'&':'?')+'autoplay=1&mute='+mute+'&playsinline=1&rel=0&iv_load_policy=3&enablejsapi=1&origin='+encodeURIComponent(location.origin)+'&hl='+UI;
+    const f=yt;let tries=0;
+    const hello=()=>{if(yt!==f||f._live||tries++>20)return;try{f.contentWindow.postMessage(JSON.stringify({event:'listening',id:1,channel:'widget'}),'*')}catch(e){}setTimeout(hello,300)};
+    yt.onload=()=>{$('spin').hidden=true;hello()};
+    yt._x=x;yt._si=si;
     $('screen').insertBefore(yt,$('spin'));
+    if(mute)toast(L().ytSound);
   }else{
     if(x.kind==='radio'){const a=document.createElement('div');a.className='radio-art';a.innerHTML=`<div><b>${esc(x.n)}</b><span>${esc(flagOf(x.cc)+' '+nameOf(x.cc))}</span><div class="eq"><i></i><i style="animation-delay:.2s"></i><i style="animation-delay:.4s"></i><i style="animation-delay:.1s"></i><i style="animation-delay:.3s"></i></div></div>`;$('screen').insertBefore(a,$('spin'))}
     const isHls=/\.m3u8?(\?|$)/i.test(src.u)||(x.kind==='tv'&&!/\.(mp4|webm|mp3|aac|ogg)(\?|$)/i.test(src.u));
@@ -524,6 +530,15 @@ function fail(x){
 }
 v.addEventListener('playing',()=>{$('spin').hidden=true;$('msg').hidden=true;clearTimeout(S.to)});
 v.addEventListener('waiting',()=>{if($('msg').hidden)$('spin').hidden=false});
+window.addEventListener('message',ev=>{
+  if(!yt||ev.source!==yt.contentWindow||!/^https:\/\/(www\.)?youtube(-nocookie)?\.com$/.test(ev.origin))return;
+  let d;try{d=typeof ev.data==='string'?JSON.parse(ev.data):ev.data}catch(e){return}
+  if(!d||!d.event)return;yt._live=1;
+  const x=yt._x,si=yt._si;
+  if(d.event==='onError'&&S.cur===x&&S.si===si)play(x,si+1);
+  const st=d.event==='onStateChange'?d.info:(d.info&&d.info.playerState);
+  if(st===1){$('spin').hidden=true;$('msg').hidden=true}
+});
 v.addEventListener('error',()=>{const x=S.cur;if(!x||S.hls||!v.getAttribute('src'))return;play(x,S.si+1)});
 function markCur(){document.querySelectorAll('.ch.cur').forEach(e=>e.classList.remove('cur'));const i=view.findIndex(x=>S.cur&&keyOf(x)===keyOf(S.cur));if(i>-1){const el=document.querySelector(`.ch[data-i="${i}"]`);if(el)el.classList.add('cur')}}
 function step(d){
