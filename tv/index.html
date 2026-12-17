@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>라이브 TV · WOW News</title>
+<meta name="description" content="WOW News Live TV — free live TV, radio and webcams from every country, picked on a globe · 와우뉴스 라이브 TV">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="WOW News"><meta name="theme-color" content="#101418">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffd84a'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial' font-weight='900' text-anchor='middle' fill='%23101418'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="manifest" href="../manifest.webmanifest"><link rel="apple-touch-icon" href="../icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=IBM+Plex+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* WOW News · Live TV — same desk as the morning paper: white/ink, warm yellow only where it matters,
+   one 760px column, ruled lists. The globe and the player are the "front page picture". */
+:root{color-scheme:light dark;--bg:#fff;--ink:#101418;--mut:#5b6672;--line:#e3e7eb;--soft:#f3f5f7;--soft2:#e9edf1;--y:#ffd84a;--up:#d32f2f;--sab:env(safe-area-inset-bottom);--nav:58px}
+@media (prefers-color-scheme:dark){:root{--bg:#101418;--ink:#eef1f4;--mut:#9aa5b1;--line:#252c34;--soft:#171d24;--soft2:#1f262f;--up:#ff7070}}
+:root[data-theme=light]{color-scheme:light;--bg:#fff;--ink:#101418;--mut:#5b6672;--line:#e3e7eb;--soft:#f3f5f7;--soft2:#e9edf1;--up:#d32f2f}
+:root[data-theme=dark]{color-scheme:dark;--bg:#101418;--ink:#eef1f4;--mut:#9aa5b1;--line:#252c34;--soft:#171d24;--soft2:#1f262f;--up:#ff7070}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,"IBM Plex Sans KR",system-ui,sans-serif;overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%;padding-bottom:calc(var(--nav) + var(--sab))}
+[lang=ja]{font-family:"Noto Sans JP","IBM Plex Sans KR",sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:6px}
+a{color:inherit}
+header.top{padding:18px 0 6px}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--mut)}
+.brand a{text-decoration:none;color:var(--mut)}
+.brand b{color:var(--ink);font-weight:800;letter-spacing:-.01em;font-size:15px}
+.tools{display:flex;gap:4px;align-items:center}
+.ib{min-width:40px;height:40px;border-radius:10px;display:inline-grid;place-items:center;font-weight:700;font-size:14px;color:var(--ink)}
+.ib:hover{background:var(--soft)}
+.ib.on{color:#101418;background:var(--y)}
+.lbtn{display:inline-flex;gap:6px;align-items:center;height:36px;padding:0 10px;border:1px solid var(--line);border-radius:999px;font-weight:700;font-size:13px;white-space:nowrap}.lbtn svg{width:16px;height:16px;flex:none}
+.lbtn:hover{background:var(--soft)}
+@media(max-width:520px){.bs{display:none}}
+.dl h1{font:800 clamp(26px,7vw,44px)/1.1 Manrope,"IBM Plex Sans KR",sans-serif;letter-spacing:-.03em;margin:10px 0 0;word-break:keep-all}
+.dl h1 small{display:block;font-size:15px;font-weight:500;color:var(--mut);letter-spacing:0;margin-top:6px}
+.ctl{display:flex;gap:8px;align-items:center;padding:14px 0 12px;flex-wrap:wrap}
+.seg{display:inline-flex;background:var(--soft);border-radius:10px;padding:3px;flex:none}
+.seg button{height:36px;padding:0 13px;border-radius:8px;font-size:14px;font-weight:700;color:var(--mut);white-space:nowrap}
+.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.ctl input{flex:1 1 200px;height:44px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink);padding:0 14px;font:16px "IBM Plex Sans KR",sans-serif;outline:none}
+.ctl input:focus{border-color:var(--ink)}
+
+/* stage: the player, and the globe on top of it until a channel plays */
+.stage{position:relative;z-index:6;background:var(--bg)}
+body.playing .stage{position:-webkit-sticky;position:sticky;top:0;padding-top:6px}
+.screen{position:relative;aspect-ratio:16/9;background:#000;border-radius:16px;overflow:hidden}
+body:not(.playing) .screen{aspect-ratio:auto;height:min(108vw,560px)}
+@media(max-width:520px){.stage{margin:0 -16px}.screen{border-radius:0}body.playing .stage{padding-top:0}}
+video{width:100%;height:100%;display:block;background:#000}
+@supports not (aspect-ratio:1/1){.screen{height:0;padding-top:56.25%}.screen>video{position:absolute;top:0;left:0}body:not(.playing) .screen{padding-top:0;height:108vw;max-height:560px}}
+iframe.yt{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;border:0;z-index:2;background:#000}
+.msg{position:absolute;top:0;right:0;bottom:0;left:0;display:-webkit-box;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;background:rgba(0,0,0,.86);color:#eef1f4;z-index:6}
+.msg h3{margin:0 0 6px;font-size:18px}
+.msg p{margin:0 0 14px;color:#b6c0ca;font-size:14px;max-width:420px}
+.msg .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.cta{height:44px;padding:0 18px;border-radius:999px;font-weight:700;font-size:14px;background:var(--ink);color:var(--bg);display:inline-flex;align-items:center;white-space:nowrap}
+.msg .cta{background:#fff;color:#101418}.msg .cta.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
+.spin{position:absolute;top:0;right:0;bottom:0;left:0;display:flex;align-items:center;justify-content:center;pointer-events:none;z-index:3}
+.spin i{width:42px;height:42px;border-radius:50%;border:4px solid rgba(255,255,255,.2);border-top-color:var(--y);animation:r .8s linear infinite}
+@keyframes r{to{transform:rotate(360deg)}}
+.radio-art{position:absolute;top:0;right:0;bottom:0;left:0;display:flex;align-items:center;justify-content:center;text-align:center;color:#eef1f4;background:radial-gradient(100% 100% at 50% 0,#3a3210 0,#101418 70%);z-index:1;pointer-events:none}
+.radio-art b{display:block;font-size:20px;margin-bottom:6px;padding:0 20px}
+.radio-art span{color:#9aa5b1;font-size:13px}
+.radio-art .eq{display:flex;gap:5px;align-items:flex-end;height:40px;margin-top:10px;justify-content:center}
+.radio-art .eq i{width:6px;background:var(--y);border-radius:3px;animation:eq 1s ease-in-out infinite}
+@keyframes eq{0%,100%{height:8px}50%{height:40px}}
+
+/* globe */
+.globe{position:absolute;top:0;right:0;bottom:0;left:0;z-index:5;background:var(--gbg);overflow:hidden;user-select:none;-webkit-user-select:none;--gbg:radial-gradient(90% 80% at 50% 45%,#ffffff 0,#f3f5f7 60%,#e9edf1 100%)}
+@media (prefers-color-scheme:dark){.globe{--gbg:radial-gradient(90% 80% at 50% 45%,#1a222c 0,#121820 60%,#0d1116 100%)}}
+:root[data-theme=light] .globe{--gbg:radial-gradient(90% 80% at 50% 45%,#ffffff 0,#f3f5f7 60%,#e9edf1 100%)}
+:root[data-theme=dark] .globe{--gbg:radial-gradient(90% 80% at 50% 45%,#1a222c 0,#121820 60%,#0d1116 100%)}
+.globe canvas{position:absolute;top:0;left:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab;-webkit-tap-highlight-color:transparent}
+.globe .hint{position:absolute;left:16px;top:14px;right:64px;pointer-events:none;font-size:13px;color:var(--mut);font-weight:500}
+.globe .tools{position:absolute;right:12px;top:12px;display:flex;flex-direction:column;gap:6px}
+.globe .tools .ib{background:var(--bg);box-shadow:0 1px 3px rgba(0,0,0,.14);border-radius:12px}
+.globe .pill{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;background:var(--bg);border-radius:999px;padding:6px 6px 6px 14px;max-width:calc(100% - 24px);box-shadow:0 4px 16px rgba(0,0,0,.16)}
+.globe .pill .fl{font-size:22px;flex:none}
+.globe .pill .nm{font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.globe .pill .n{color:var(--mut);font-size:13px;white-space:nowrap}
+.globe .pill .cta{height:38px;padding:0 14px}
+.globe .tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;font-weight:700;padding:4px 10px;border-radius:8px;transform:translate(-50%,-130%);white-space:nowrap}
+.globe .legend{position:absolute;left:16px;bottom:72px;font-size:11px;color:var(--mut);display:flex;align-items:center;gap:6px;pointer-events:none}
+.globe .legend i{display:block;width:80px;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--l0),var(--l1),var(--l2),var(--l3));--l0:#fff1bd;--l1:#ffd84a;--l2:#f5a400;--l3:#c96a00}
+@media (prefers-color-scheme:dark){.globe .legend i{--l0:#4a3d12;--l1:#9a7a12;--l2:#e0b520;--l3:#fff0a8}}
+:root[data-theme=light] .globe .legend i{--l0:#fff1bd;--l1:#ffd84a;--l2:#f5a400;--l3:#c96a00}
+:root[data-theme=dark] .globe .legend i{--l0:#4a3d12;--l1:#9a7a12;--l2:#e0b520;--l3:#fff0a8}
+.globe .load{position:absolute;top:0;right:0;bottom:0;left:0;display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:14px;padding:20px;text-align:center}
+@media(max-width:520px){.globe .legend{display:none}}
+
+.now{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:2px solid var(--ink);background:var(--bg)}
+@media(max-width:520px){.now{padding:10px 16px}}
+.now .lg{width:46px;height:46px;border-radius:12px;flex:none;overflow:hidden}
+.now h2{margin:0;font-size:19px;line-height:1.25;font-weight:800;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.now .sub{color:var(--mut);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.now .acts{margin-left:auto;display:flex;gap:2px;flex:none}
+.now .acts .ib.on{background:none;color:#e0a800}
+@media(max-width:520px){.now .acts .ib.opt{display:none}}
+
+.side{padding-top:14px}
+.pick{display:flex;gap:8px;align-items:center}
+.country{flex:1;display:flex;align-items:center;gap:10px;height:52px;border:1px solid var(--line);border-radius:14px;padding:0 14px;font-size:16px;font-weight:800;text-align:left}
+.country:hover{background:var(--soft)}
+.country .fl{font-size:24px;flex:none}
+.country .cnm{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.country .cnt{margin-left:auto;color:var(--mut);font-weight:500;font-size:13px;white-space:nowrap}
+.globeb{height:52px;width:52px;border-radius:14px;background:var(--soft);font-size:22px;flex:none}
+.mode{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 0 0;flex-wrap:wrap}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:34px;padding:0 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:700;color:var(--mut);white-space:nowrap}
+.chip[aria-pressed=true]{border-color:var(--ink);color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;padding:16px 0 8px;border-bottom:2px solid var(--ink)}
+.sh h2{margin:0;font-size:22px;font-weight:800;letter-spacing:-.02em}
+.sh span{font-size:13px;color:var(--mut);text-align:right}
+.ch{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);position:relative}
+.ch.cur::before{content:"";position:absolute;left:-16px;top:8px;bottom:8px;width:4px;border-radius:0 4px 4px 0;background:var(--y)}
+.ch.cur .nm b{font-weight:800}
+.ch .lgb{padding:0;flex:none}
+.lg{width:44px;height:44px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:14px;letter-spacing:-.02em}
+.ch .nm{flex:1;overflow:hidden;text-align:left;padding:2px 0}
+.ch .nm b{display:block;font-weight:700;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ch .nm small{display:block;color:var(--mut);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:0 6px;border-radius:4px;border:1.5px solid currentColor;margin-right:6px;line-height:16px}
+.tag.geo{color:#0c8599}.tag.ytb{color:var(--up)}
+.star{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;color:var(--line)}
+.star:hover{color:var(--mut)}.star.on{color:#e0a800}
+.empty{padding:40px 8px;text-align:center;color:var(--mut)}
+.more{width:100%;height:46px;margin-top:12px;border-radius:12px;background:var(--soft);font-weight:700;font-size:14px}
+.foot{padding:28px 0 32px;font-size:12.5px;color:var(--mut);line-height:1.7}
+.foot p{margin:0 0 8px}.foot a{color:var(--mut)}
+
+.sheet{position:fixed;top:0;right:0;bottom:0;left:0;z-index:50;background:rgba(0,0,0,.4);display:none;align-items:flex-end;justify-content:center}
+.sheet.open{display:flex}
+.sheet .box{background:var(--bg);width:100%;max-width:560px;max-height:80vh;border-radius:18px 18px 0 0;display:flex;flex-direction:column;padding-bottom:var(--sab)}
+.sheet .top{display:flex;gap:8px;align-items:center;padding:16px 16px 10px}
+.sheet .top h3{margin:0;font-size:17px;flex:none}
+.sheet .top input{flex:1;height:42px;border-radius:10px;border:1px solid var(--line);background:var(--soft);color:var(--ink);padding:0 12px;font-size:16px;outline:none}
+.grid{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:0 16px 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
+.cty{display:flex;align-items:center;gap:8px;padding:10px;border-radius:12px;border:1px solid var(--line);text-align:left;min-height:48px}
+.cty[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.cty.zero{opacity:.4}
+.cty .fl{font-size:22px;flex:none}
+.cty span{font-size:14px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cty em{margin-left:auto;font-style:normal;font-size:12px;color:var(--mut);flex:none}
+.lgs{display:grid;gap:8px;padding:0 16px 18px}
+.lgs button{height:56px;border-radius:14px;border:1.5px solid var(--line);font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:space-between;padding:0 18px}
+.lgs button span{font-size:13px;color:var(--mut);font-weight:500}
+.lgs button[aria-current=true]{border-color:var(--ink)}
+
+.toast{position:fixed;left:50%;bottom:calc(var(--nav) + var(--sab) + 16px);transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:700;font-size:14px;opacity:0;transition:.25s;z-index:60;pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* app tab bar, shared with the news page */
+.appnav{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--bg);border-top:1px solid var(--line);padding-bottom:var(--sab)}
+.appnav .in{max-width:760px;margin:0 auto;display:flex}
+.appnav a{flex:1;height:var(--nav);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;color:var(--mut);font-size:11.5px;font-weight:700}
+.appnav a svg{width:24px;height:24px}
+.appnav a[aria-current=page]{color:var(--ink)}
+.appnav a[aria-current=page] svg{color:var(--ink)}
+@supports not (aspect-ratio:1){.tools>*+*,.chips>*+*,.pick>*+*,.ctl>*+*{margin-left:6px}}
+@media(prefers-reduced-motion:reduce){.spin i,.radio-art .eq i{animation:none}*{transition:none!important}}
+</style></head><body>
+<div class="wrap">
+<header class="top">
+ <div class="brand"><span><a href="../"><b>WOW News</b></a><span class="bs"> · <span id="bsub"></span></span></span>
+  <span class="tools"><button class="lbtn" id="lang" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span id="langl"></span></button><button class="ib" id="bFav"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.6l-5.8 3.1 1.1-6.5L2.6 9.6l6.5-.9z"/></svg></button></span></div>
+ <div class="dl"><h1 id="h1">…<small id="h1s">&nbsp;</small></h1></div>
+</header>
+<div class="ctl">
+ <div class="seg" role="group" id="kinds"><button data-k="tv" aria-pressed="true">TV</button><button data-k="radio" aria-pressed="false"></button><button data-k="cam" aria-pressed="false"></button></div>
+ <input id="q" type="search" autocomplete="off">
+</div>
+<section class="stage" id="stage">
+ <div class="screen" id="screen">
+  <video id="v" playsinline webkit-playsinline controls x-webkit-airplay="allow" preload="none"></video>
+  <div class="spin" id="spin" hidden><i></i></div>
+  <div class="msg" id="msg" hidden><div><h3 id="msgT"></h3><p id="msgP"></p><div class="row"><button class="cta" id="mNext"></button><button class="cta ghost" id="mRetry"></button></div></div></div>
+  <div class="globe" id="globe">
+   <div class="load" id="gLoad"></div>
+   <div class="hint" id="gHint"></div>
+   <div class="tools"><button class="ib" id="gIn">＋</button><button class="ib" id="gOut">－</button><button class="ib" id="gList">☰</button></div>
+   <div class="legend"><span id="lgFew"></span><i></i><span id="lgMany"></span></div>
+   <div class="pill" id="gPill" hidden><span class="fl" id="gFl"></span><span class="nm" id="gNm"></span><span class="n" id="gN"></span><button class="cta" id="gGo"></button></div>
+   <div class="tip" id="gTip" hidden></div>
+  </div>
+ </div>
+ <div class="now" id="now" hidden>
+  <div class="lg" id="nLogo"></div>
+  <div style="flex:1;overflow:hidden"><h2 id="nName"></h2><div class="sub" id="nSub"></div></div>
+  <div class="acts">
+   <button class="ib" id="nFav"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.6l-5.8 3.1 1.1-6.5L2.6 9.6l6.5-.9z"/></svg></button>
+   <button class="ib" id="nShare"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></button>
+   <button class="ib opt" id="nCast" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M2 16a5 5 0 0 1 5 5M2 12a9 9 0 0 1 9 9M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/></svg></button>
+   <button class="ib opt" id="nPip" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><rect x="12" y="11" width="7" height="6" rx="1" fill="currentColor"/></svg></button>
+  </div>
+ </div>
+</section>
+<section class="side" id="side">
+ <div class="pick"><button class="country" id="bCountry"><span class="fl" id="cFlag">🌐</span><span class="cnm" id="cName"></span><span class="cnt" id="cCnt"></span></button><button class="globeb" id="bGlobe">🌍</button></div>
+ <div class="mode"><div class="seg" role="group" id="modes"><button id="mCountry" aria-pressed="true"></button><button id="mGenre" aria-pressed="false"></button></div></div>
+ <div class="chips" id="cats" role="group"></div>
+ <div class="sh"><h2 id="lTitle"></h2><span id="lCount"></span></div>
+ <div id="list"><div class="empty">…</div></div>
+</section>
+<footer class="foot">
+ <p id="about"></p>
+ <p><span id="fData"></span>: <a href="https://github.com/famelack/famelack-data" target="_blank" rel="noopener">famelack-data</a> (MIT, © Famelack, <a href="/wowtv/data/LICENSE-famelack-data.txt" target="_blank" id="fLic"></a>) · <span id="fSrc"></span>: <a href="https://github.com/iptv-org/iptv" target="_blank" rel="noopener">iptv-org</a> · <span id="fMap"></span>: Natural Earth / world-atlas · <span id="fPlay"></span>: hls.js</p>
+ <p id="upd"></p>
+ <p>© <span id="yr"></span> WOW News · <span id="fFav"></span></p>
+</footer>
+</div>
+
+<nav class="appnav" id="appnav"><div class="in">
+ <a href="../" id="navNews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7.5 9h6M7.5 12.5h6M7.5 16h4"/></svg><span></span></a>
+ <a href="./" id="navTv" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="m8.5 2.5 3.5 3.5 3.5-3.5"/></svg><span>TV</span></a>
+</div></nav>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true">
+ <div class="box">
+  <div class="top"><h3 id="cTitle"></h3><input id="cq" type="search" autocomplete="off"><button class="ib" id="cClose">✕</button></div>
+  <div class="grid" id="cGrid"></div>
+ </div>
+</div>
+<div class="sheet" id="lsheet" role="dialog" aria-modal="true">
+ <div class="box">
+  <div class="top"><h3 id="lgTitle"></h3><span style="flex:1"></span><button class="ib" id="lClose">✕</button></div>
+  <div class="lgs" id="lgs">
+   <button data-ui="ko" lang="ko">한국어<span>Korean</span></button>
+   <button data-ui="en" lang="en">English<span>영어</span></button>
+   <button data-ui="ja" lang="ja">日本語<span>Japanese</span></button>
+   <button data-ui="vi" lang="vi">Tiếng Việt<span>Vietnamese</span></button>
+  </div>
+ </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.17/hls.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const DATA='/wowtv/data/';
+const LIB={d3:'https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js',topo:'https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js',world:'https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json'};
+const N2A={"533":"aw","4":"af","24":"ao","660":"ai","248":"ax","8":"al","20":"ad","784":"ae","32":"ar","51":"am","16":"as","10":"aq","260":"tf","28":"ag","36":"au","40":"at","31":"az","108":"bi","56":"be","204":"bj","535":"bq","854":"bf","50":"bd","100":"bg","48":"bh","44":"bs","70":"ba","652":"bl","112":"by","84":"bz","60":"bm","68":"bo","76":"br","52":"bb","96":"bn","64":"bt","74":"bv","72":"bw","140":"cf","124":"ca","166":"cc","756":"ch","152":"cl","156":"cn","384":"ci","120":"cm","180":"cd","178":"cg","184":"ck","170":"co","174":"km","132":"cv","188":"cr","192":"cu","531":"cw","162":"cx","136":"ky","196":"cy","203":"cz","276":"de","262":"dj","212":"dm","208":"dk","214":"do","12":"dz","218":"ec","818":"eg","232":"er","732":"eh","724":"es","233":"ee","231":"et","246":"fi","242":"fj","238":"fk","250":"fr","234":"fo","583":"fm","266":"ga","826":"gb","268":"ge","831":"gg","288":"gh","292":"gi","324":"gn","312":"gp","270":"gm","624":"gw","226":"gq","300":"gr","308":"gd","304":"gl","320":"gt","254":"gf","316":"gu","328":"gy","344":"hk","334":"hm","340":"hn","191":"hr","332":"ht","348":"hu","360":"id","833":"im","356":"in","86":"io","372":"ie","364":"ir","368":"iq","352":"is","376":"il","380":"it","388":"jm","832":"je","400":"jo","392":"jp","398":"kz","404":"ke","417":"kg","116":"kh","296":"ki","659":"kn","410":"kr","414":"kw","418":"la","422":"lb","430":"lr","434":"ly","662":"lc","438":"li","144":"lk","426":"ls","440":"lt","442":"lu","428":"lv","446":"mo","663":"mf","504":"ma","492":"mc","498":"md","450":"mg","462":"mv","484":"mx","584":"mh","807":"mk","466":"ml","470":"mt","104":"mm","499":"me","496":"mn","580":"mp","508":"mz","478":"mr","500":"ms","474":"mq","480":"mu","454":"mw","458":"my","175":"yt","516":"na","540":"nc","562":"ne","574":"nf","566":"ng","558":"ni","570":"nu","528":"nl","578":"no","524":"np","520":"nr","554":"nz","512":"om","586":"pk","591":"pa","612":"pn","604":"pe","608":"ph","585":"pw","598":"pg","616":"pl","630":"pr","408":"kp","620":"pt","600":"py","275":"ps","258":"pf","634":"qa","638":"re","642":"ro","643":"ru","646":"rw","682":"sa","729":"sd","686":"sn","702":"sg","239":"gs","654":"sh","744":"sj","90":"sb","694":"sl","222":"sv","674":"sm","706":"so","666":"pm","688":"rs","728":"ss","678":"st","740":"sr","703":"sk","705":"si","752":"se","748":"sz","534":"sx","690":"sc","760":"sy","796":"tc","148":"td","768":"tg","764":"th","762":"tj","772":"tk","795":"tm","626":"tl","776":"to","780":"tt","788":"tn","792":"tr","798":"tv","158":"tw","834":"tz","800":"ug","804":"ua","581":"um","858":"uy","840":"us","860":"uz","336":"va","670":"vc","862":"ve","92":"vg","850":"vi","704":"vn","548":"vu","876":"wf","882":"ws","887":"ye","710":"za","894":"zm","716":"zw"};
+const PAGE=120,DEAD_MS=3*864e5;
+const store={get(k,d){try{return (function(v){return v==null?d:v})(JSON.parse(localStorage.getItem('wowtv:'+k)))}catch(e){return d}},set(k,v){try{localStorage.setItem('wowtv:'+k,JSON.stringify(v))}catch(e){}}};
+/* the news page keeps the chosen language under md:ui; share it */
+const news={get(k,d){try{const v=localStorage.getItem('md:'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('md:'+k,JSON.stringify(v))}catch(e){}}};
+const flagOf=c=>c&&/^[a-z]{2}$/i.test(c)?String.fromCodePoint(...[...c.toUpperCase()].map(x=>127397+x.charCodeAt(0))):'🌐';
+
+/* ---------- words ---------- */
+const KO={animation:'애니메이션',auto:'자동차',business:'비즈니스',classic:'클래식',comedy:'코미디',cooking:'요리',culture:'문화',documentary:'다큐',education:'교육',entertainment:'예능',family:'가족',general:'종합',kids:'키즈',legislative:'의회',lifestyle:'라이프',movies:'영화',music:'음악',news:'뉴스','top-news':'주요 뉴스',outdoor:'아웃도어',public:'공영',relax:'휴식',religious:'종교',series:'드라마',science:'과학',shop:'쇼핑',show:'쇼',sports:'스포츠',travel:'여행',weather:'날씨',interactive:'인터랙티브',
+'70s':'70년대','80s':'80년대','90s':'90년대',blues:'블루스',chill:'칠아웃',christmas:'크리스마스',classical:'클래식',country:'컨트리','easy-listening':'이지리스닝',electronic:'일렉트로닉',folk:'포크','hip-hop':'힙합',hits:'히트곡',indie:'인디',jazz:'재즈',latin:'라틴',metal:'메탈',oldies:'올디스',politics:'정치',pop:'팝',reggae:'레게',rock:'록',schlager:'슐라거',soul:'소울',talk:'토크',
+airport:'공항',animals:'동물',ski:'스키',train:'기차',harbor:'항구',landmark:'명소',traffic:'도로',river:'강',volcano:'화산',beach:'해변',mountain:'산',park:'공원',construction:'공사현장',underwater:'수중',lake:'호수',city:'도시',space:'우주',nature:'자연'};
+const EN={'top-news':'Top news','easy-listening':'Easy listening','hip-hop':'Hip-hop',shop:'Shopping',show:'Shows',auto:'Cars',kids:'Kids',movies:'Movies',general:'General',legislative:'Parliament',harbor:'Harbor',underwater:'Underwater',construction:'Construction sites'};
+const JA={animation:'アニメ',auto:'自動車',business:'ビジネス',classic:'クラシック',comedy:'コメディ',cooking:'料理',culture:'文化',documentary:'ドキュメンタリー',education:'教育',entertainment:'エンタメ',family:'ファミリー',general:'総合',kids:'キッズ',legislative:'議会',lifestyle:'ライフスタイル',movies:'映画',music:'音楽',news:'ニュース','top-news':'主要ニュース',outdoor:'アウトドア',public:'公共',relax:'リラックス',religious:'宗教',series:'ドラマ',science:'科学',shop:'ショッピング',show:'バラエティ',sports:'スポーツ',travel:'旅行',weather:'天気',interactive:'インタラクティブ',
+'70s':'70年代','80s':'80年代','90s':'90年代',blues:'ブルース',chill:'チル',christmas:'クリスマス',classical:'クラシック',country:'カントリー','easy-listening':'イージーリスニング',electronic:'エレクトロニック',folk:'フォーク','hip-hop':'ヒップホップ',hits:'ヒット曲',indie:'インディー',jazz:'ジャズ',latin:'ラテン',metal:'メタル',oldies:'オールディーズ',politics:'政治',pop:'ポップ',reggae:'レゲエ',rock:'ロック',schlager:'シュラーガー',soul:'ソウル',talk:'トーク',
+airport:'空港',animals:'動物',ski:'スキー',train:'鉄道',harbor:'港',landmark:'名所',traffic:'道路',river:'川',volcano:'火山',beach:'ビーチ',mountain:'山',park:'公園',construction:'工事現場',underwater:'水中',lake:'湖',city:'都市',space:'宇宙',nature:'自然'};
+const VI={animation:'Hoạt hình',auto:'Ô tô',business:'Kinh doanh',classic:'Kinh điển',comedy:'Hài',cooking:'Nấu ăn',culture:'Văn hóa',documentary:'Tài liệu',education:'Giáo dục',entertainment:'Giải trí',family:'Gia đình',general:'Tổng hợp',kids:'Thiếu nhi',legislative:'Quốc hội',lifestyle:'Đời sống',movies:'Phim',music:'Âm nhạc',news:'Tin tức','top-news':'Tin chính',outdoor:'Ngoài trời',public:'Công cộng',relax:'Thư giãn',religious:'Tôn giáo',series:'Phim bộ',science:'Khoa học',shop:'Mua sắm',show:'Chương trình',sports:'Thể thao',travel:'Du lịch',weather:'Thời tiết',interactive:'Tương tác',
+'70s':'Thập niên 70','80s':'Thập niên 80','90s':'Thập niên 90',christmas:'Giáng sinh',classical:'Cổ điển',country:'Đồng quê','easy-listening':'Nhạc nhẹ',electronic:'Điện tử',folk:'Dân gian',hits:'Nhạc hit',oldies:'Nhạc xưa',politics:'Chính trị',talk:'Trò chuyện',
+airport:'Sân bay',animals:'Động vật',ski:'Trượt tuyết',train:'Tàu hỏa',harbor:'Bến cảng',landmark:'Danh thắng',traffic:'Giao thông',river:'Sông',volcano:'Núi lửa',beach:'Bãi biển',mountain:'Núi',park:'Công viên',construction:'Công trường',underwater:'Dưới nước',lake:'Hồ',city:'Thành phố',space:'Không gian',nature:'Thiên nhiên'};
+const cap=g=>g.charAt(0).toUpperCase()+g.slice(1).replace(/-/g,' ');
+const GEN={ko:g=>KO[g]||cap(g),en:g=>EN[g]||cap(g),ja:g=>JA[g]||cap(g),vi:g=>VI[g]||cap(g)};
+
+const T={
+ ko:{lang:'한국어',langs:'언어',bsub:'라이브 TV',h1:'라이브 TV',h1s:c=>`전 세계 ${c}개 나라 무료 방송 · 매일 점검`,news:'뉴스',
+  kind:{tv:'TV',radio:'라디오',cam:'웹캠'},list:{tv:'TV 채널',radio:'라디오 방송',cam:'라이브 웹캠'},
+  cnt:(k,n)=>`${n}개 ${{tv:'채널',radio:'방송',cam:'웹캠'}[k]}`,none:k=>`${{tv:'채널',radio:'방송',cam:'웹캠'}[k]} 없음`,
+  q:{tv:'채널 검색',radio:'라디오 검색',cam:'웹캠 검색'},fav:'즐겨찾기',favAdd:'즐겨찾기에 추가',share:'링크 복사',cast:'TV로 보내기',pip:'화면 속 화면',
+  loading:'불러오는 중…',gLoading:'지구본 불러오는 중…',gHint:'지구본을 돌려서 나라를 눌러 보세요',zin:'확대',zout:'축소',clist:'나라 목록',few:'적음',many:'많음',watch:'채널 보기',
+  pick:'나라 고르기',globe:'지구본에서 나라 고르기',byC:'나라별',byG:'장르별 · 전 세계',genre:'장르',view:'보기 방식',all:'전체',ww:'전 세계',
+  count:n=>`${n}개`,hid:h=>` · 안 나오는 ${h}개 숨김`,favEmpty:'아직 즐겨찾기가 없어요. 채널 옆 별을 눌러 추가해 보세요.',noRes:'검색 결과가 없어요.',
+  noneIn:(c,k)=>`${c}에는 지금 볼 수 있는 ${{tv:'채널이',radio:'방송이',cam:'웹캠이'}[k]} 없어요.`,instead:o=>`대신 ${o}가 있어요.`,
+  listFail:'목록을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.',metaFail:'채널 정보를 불러오지 못했어요. 새로고침해 주세요.',more:n=>`더 보기 (${n}개 남음)`,play:n=>`${n} 재생`,
+  geo:'지역제한',next:'다음 채널',retry:'다시 시도',deadT:'재생이 안 되는 채널이에요',deadGeo:'방송사가 다른 나라 접속을 막아 둔 채널이에요. 목록에서 사흘 동안 숨길게요.',deadOff:'지금 꺼져 있거나 막혀 있어요. 이 기기 목록에서 사흘 동안 숨길게요.',
+  unmute:'소리를 켜려면 볼륨 버튼을 눌러 주세요',favOn:'즐겨찾기에 추가했어요',favOff:'즐겨찾기에서 뺐어요',copied:'링크를 복사했어요',copyFail:'주소창의 링크를 복사해 주세요',pipFail:'이 브라우저는 화면 속 화면을 지원하지 않아요',castFail:'이 채널은 TV로 보낼 수 없어요',
+  gFail:'지구본을 불러오지 못했어요. ☰ 목록에서 나라를 골라 주세요.',gAria:'나라를 고르는 지구본',countries:'나라',cq:'나라 이름 검색',close:'닫기',upd:d=>`채널 목록 업데이트: ${d}`,
+  about:'라이브 TV는 인터넷에 공개된 무료 방송을 모아 보여주는 안내 서비스예요. 영상을 직접 저장하거나 재송출하지 않아요. 채널 목록은 매일 자동으로 점검해서 끊긴 채널을 빼고, 이 기기에서 재생에 실패한 채널도 사흘 동안 숨겨요.',
+  fData:'채널 데이터',fLic:'라이선스 전문',fSrc:'원 출처',fMap:'지도',fPlay:'재생',fFav:'즐겨찾기는 이 기기에만 저장돼요'},
+ en:{lang:'EN',langs:'Language',bsub:'Live TV',h1:'Live TV',h1s:c=>`Free broadcasts from ${c} countries · checked daily`,news:'News',
+  kind:{tv:'TV',radio:'Radio',cam:'Webcams'},list:{tv:'TV channels',radio:'Radio stations',cam:'Live webcams'},
+  cnt:(k,n)=>`${n} ${{tv:n===1?'channel':'channels',radio:n===1?'station':'stations',cam:n===1?'webcam':'webcams'}[k]}`,none:k=>`No ${{tv:'channels',radio:'stations',cam:'webcams'}[k]}`,
+  q:{tv:'Search channels',radio:'Search radio',cam:'Search webcams'},fav:'Favorites',favAdd:'Add to favorites',share:'Copy link',cast:'Send to TV',pip:'Picture in picture',
+  loading:'Loading…',gLoading:'Loading the globe…',gHint:'Spin the globe and tap a country',zin:'Zoom in',zout:'Zoom out',clist:'Country list',few:'Fewer',many:'More',watch:'Watch',
+  pick:'Choose a country',globe:'Pick on the globe',byC:'By country',byG:'By genre · worldwide',genre:'Genre',view:'View',all:'All',ww:'Worldwide',
+  count:n=>`${n}`,hid:h=>` · ${h} not playing, hidden`,favEmpty:'No favorites yet. Tap the star next to a channel to add one.',noRes:'No results.',
+  noneIn:(c,k)=>`Nothing to watch in ${c} right now.`,instead:o=>`Try ${o} instead.`,
+  listFail:"Couldn't load the list. Please try again shortly.",metaFail:"Couldn't load the channels. Please refresh.",more:n=>`Show more (${n} left)`,play:n=>`Play ${n}`,
+  geo:'Region-locked',next:'Next channel',retry:'Try again',deadT:"This channel isn't playing",deadGeo:'The broadcaster blocks viewers from other countries. Hidden from your list for 3 days.',deadOff:"It's off air or blocked right now. Hidden from the list on this device for 3 days.",
+  unmute:'Tap the volume button to turn on sound',favOn:'Added to favorites',favOff:'Removed from favorites',copied:'Link copied',copyFail:'Copy the link from the address bar',pipFail:"This browser doesn't support picture in picture",castFail:"This channel can't be sent to a TV",
+  gFail:"Couldn't load the globe. Pick a country from the ☰ list.",gAria:'Globe for choosing a country',countries:'Countries',cq:'Search countries',close:'Close',upd:d=>`Channel list updated ${d}`,
+  about:'Live TV gathers free broadcasts that are already public on the internet. It does not store or rebroadcast any video. The list is checked automatically every day and dead channels are removed; channels that fail on this device are hidden for 3 days.',
+  fData:'Channel data',fLic:'license',fSrc:'Upstream',fMap:'Map',fPlay:'Player',fFav:'Favorites are saved on this device only'},
+ ja:{lang:'日本語',langs:'言語',bsub:'ライブTV',h1:'ライブTV',h1s:c=>`世界${c}か国の無料放送・毎日点検`,news:'ニュース',
+  kind:{tv:'テレビ',radio:'ラジオ',cam:'ライブカメラ'},list:{tv:'テレビチャンネル',radio:'ラジオ局',cam:'ライブカメラ'},
+  cnt:(k,n)=>`${n}${{tv:'チャンネル',radio:'局',cam:'カメラ'}[k]}`,none:k=>`${{tv:'チャンネル',radio:'ラジオ局',cam:'カメラ'}[k]}なし`,
+  q:{tv:'チャンネルを検索',radio:'ラジオを検索',cam:'カメラを検索'},fav:'お気に入り',favAdd:'お気に入りに追加',share:'リンクをコピー',cast:'テレビに送る',pip:'ピクチャ・イン・ピクチャ',
+  loading:'読み込み中…',gLoading:'地球儀を読み込み中…',gHint:'地球儀を回して国をタップしてください',zin:'拡大',zout:'縮小',clist:'国の一覧',few:'少',many:'多',watch:'見る',
+  pick:'国を選ぶ',globe:'地球儀で国を選ぶ',byC:'国別',byG:'ジャンル別・全世界',genre:'ジャンル',view:'表示',all:'すべて',ww:'全世界',
+  count:n=>`${n}件`,hid:h=>` · 再生できない${h}件を非表示`,favEmpty:'お気に入りはまだありません。チャンネル横の星をタップしてください。',noRes:'見つかりませんでした。',
+  noneIn:(c,k)=>`${c}には今見られる${{tv:'チャンネル',radio:'ラジオ局',cam:'カメラ'}[k]}がありません。`,instead:o=>`代わりに${o}があります。`,
+  listFail:'一覧を読み込めませんでした。しばらくしてからもう一度お試しください。',metaFail:'チャンネル情報を読み込めませんでした。再読み込みしてください。',more:n=>`もっと見る（残り${n}件）`,play:n=>`${n}を再生`,
+  geo:'地域制限',next:'次のチャンネル',retry:'再試行',deadT:'このチャンネルは再生できません',deadGeo:'放送局が国外からの視聴を制限しています。3日間一覧から隠します。',deadOff:'現在停止中かブロックされています。この端末の一覧から3日間隠します。',
+  unmute:'音声はボリュームボタンでオンにできます',favOn:'お気に入りに追加しました',favOff:'お気に入りから外しました',copied:'リンクをコピーしました',copyFail:'アドレスバーのリンクをコピーしてください',pipFail:'このブラウザはピクチャ・イン・ピクチャに対応していません',castFail:'このチャンネルはテレビに送れません',
+  gFail:'地球儀を読み込めませんでした。☰ の一覧から国を選んでください。',gAria:'国を選ぶ地球儀',countries:'国',cq:'国名で検索',close:'閉じる',upd:d=>`チャンネル一覧の更新：${d}`,
+  about:'ライブTVは、インターネットで公開されている無料放送をまとめて紹介するサービスです。映像を保存・再配信することはありません。チャンネル一覧は毎日自動で点検して途切れたチャンネルを除き、この端末で再生に失敗したチャンネルも3日間非表示にします。',
+  fData:'チャンネルデータ',fLic:'ライセンス全文',fSrc:'元データ',fMap:'地図',fPlay:'再生',fFav:'お気に入りはこの端末にのみ保存されます'},
+ vi:{lang:'VI',langs:'Ngôn ngữ',bsub:'Truyền hình trực tiếp',h1:'TV trực tiếp',h1s:c=>`Kênh miễn phí từ ${c} quốc gia · kiểm tra hằng ngày`,news:'Tin tức',
+  kind:{tv:'TV',radio:'Radio',cam:'Webcam'},list:{tv:'Kênh TV',radio:'Đài radio',cam:'Webcam trực tiếp'},
+  cnt:(k,n)=>`${n} ${{tv:'kênh',radio:'đài',cam:'webcam'}[k]}`,none:k=>`Không có ${{tv:'kênh',radio:'đài',cam:'webcam'}[k]}`,
+  q:{tv:'Tìm kênh',radio:'Tìm đài radio',cam:'Tìm webcam'},fav:'Yêu thích',favAdd:'Thêm vào yêu thích',share:'Sao chép liên kết',cast:'Phát lên TV',pip:'Hình trong hình',
+  loading:'Đang tải…',gLoading:'Đang tải quả địa cầu…',gHint:'Xoay quả địa cầu và chạm vào một nước',zin:'Phóng to',zout:'Thu nhỏ',clist:'Danh sách nước',few:'Ít',many:'Nhiều',watch:'Xem kênh',
+  pick:'Chọn nước',globe:'Chọn trên quả địa cầu',byC:'Theo nước',byG:'Theo thể loại · toàn cầu',genre:'Thể loại',view:'Cách xem',all:'Tất cả',ww:'Toàn cầu',
+  count:n=>`${n}`,hid:h=>` · ẩn ${h} kênh không xem được`,favEmpty:'Chưa có mục yêu thích. Chạm vào ngôi sao cạnh kênh để thêm.',noRes:'Không có kết quả.',
+  noneIn:(c,k)=>`Hiện không có ${{tv:'kênh',radio:'đài',cam:'webcam'}[k]} nào xem được ở ${c}.`,instead:o=>`Thay vào đó có ${o}.`,
+  listFail:'Không tải được danh sách. Vui lòng thử lại sau.',metaFail:'Không tải được thông tin kênh. Hãy tải lại trang.',more:n=>`Xem thêm (còn ${n})`,play:n=>`Phát ${n}`,
+  geo:'Giới hạn vùng',next:'Kênh tiếp theo',retry:'Thử lại',deadT:'Kênh này không phát được',deadGeo:'Đài chặn người xem ở nước khác. Kênh sẽ được ẩn khỏi danh sách 3 ngày.',deadOff:'Kênh đang tắt hoặc bị chặn. Kênh sẽ được ẩn trên thiết bị này 3 ngày.',
+  unmute:'Chạm nút âm lượng để bật tiếng',favOn:'Đã thêm vào yêu thích',favOff:'Đã bỏ khỏi yêu thích',copied:'Đã sao chép liên kết',copyFail:'Hãy sao chép liên kết trên thanh địa chỉ',pipFail:'Trình duyệt này không hỗ trợ hình trong hình',castFail:'Kênh này không phát lên TV được',
+  gFail:'Không tải được quả địa cầu. Hãy chọn nước trong danh sách ☰.',gAria:'Quả địa cầu để chọn nước',countries:'Quốc gia',cq:'Tìm quốc gia',close:'Đóng',upd:d=>`Cập nhật danh sách kênh: ${d}`,
+  about:'TV trực tiếp tổng hợp các kênh miễn phí đã được công khai trên internet, không lưu hay phát lại video. Danh sách được kiểm tra tự động hằng ngày để loại kênh hỏng; kênh không phát được trên thiết bị này sẽ được ẩn 3 ngày.',
+  fData:'Dữ liệu kênh',fLic:'giấy phép',fSrc:'Nguồn gốc',fMap:'Bản đồ',fPlay:'Trình phát',fFav:'Mục yêu thích chỉ lưu trên thiết bị này'}
+};
+const LOC={ko:'ko-KR',en:'en-US',ja:'ja-JP',vi:'vi-VN'};
+let UI=(()=>{const u=news.get('ui',null);if(u&&T[u])return u;const n=(navigator.language||'ko').slice(0,2);return T[n]?n:'ko'})();
+const L=()=>T[UI];
+const gname=g=>GEN[UI](g);
+let regionName=()=>null;
+function setRegion(){try{const d=new Intl.DisplayNames([UI],{type:'region'});regionName=c=>{try{const n=d.of(c.toUpperCase());return n&&n!==c.toUpperCase()?n:null}catch(e){return null}}}catch(e){regionName=()=>null}}
+setRegion();
+
+const KIND={tv:{def:'news'},radio:{def:'pop'},cam:{def:'city'}};
+const NATIVE=!!document.createElement('video').canPlayType('application/vnd.apple.mpegurl');
+const HLSJS=!!(window.Hls&&Hls.isSupported());
+
+const S={kind:'tv',browse:'country',country:null,genre:'news',cat:'all',q:'',items:[],shown:PAGE,cur:null,fav:false,hls:null,hidden:0};
+let META=null,HOME='kr';
+let favs=store.get('favs2',[]);
+let dead=store.get('dead',{});
+const keyOf=x=>x.kind+':'+x.i;
+const isFav=x=>favs.some(f=>keyOf(f)===keyOf(x));
+const nameOf=cc=>regionName(cc)||(META&&META.countries[cc]&&META.countries[cc][0])||cc.toUpperCase();
+
+const cache=new Map();
+async function getJSON(url){if(cache.has(url))return cache.get(url);const p=fetch(url).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});cache.set(url,p);try{return await p}catch(e){cache.delete(url);throw e}}
+const scripts={};
+function loadScript(src){return scripts[src]||(scripts[src]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s)}))}
+
+function detectHome(){
+  let tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
+  const alias={'Asia/Saigon':'Asia/Ho_Chi_Minh','Asia/Calcutta':'Asia/Kolkata'};tz=alias[tz]||tz;
+  for(const cc in META.countries){const z=META.countries[cc][1];if(z&&z===tz)return cc}
+  const reg=(navigator.language||'').split('-')[1];
+  return reg&&META.countries[reg.toLowerCase()]?reg.toLowerCase():'kr';
+}
+const countOf=(kind,cc)=>(META.count[kind]||{})[cc]||0;
+
+/* ---------- chrome text ---------- */
+function chrome(){
+  const t=L();
+  document.documentElement.lang=UI;
+  document.title=(S.cur?S.cur.n+' · ':'')+t.h1+' · WOW News';
+  $('bsub').textContent=t.bsub;$('langl').textContent=t.lang;$('lang').setAttribute('aria-label',t.langs);
+  $('bFav').setAttribute('aria-label',t.fav);$('bFav').title=t.fav;
+  $('h1').firstChild.nodeValue=t.h1;$('h1s').textContent=META?t.h1s(Object.keys(META.countries).length):'\u00a0';
+  document.querySelectorAll('#kinds button').forEach(b=>{b.textContent=t.kind[b.dataset.k]});
+  $('q').placeholder=t.q[S.kind];$('q').setAttribute('aria-label',t.q[S.kind]);
+  $('mNext').textContent=t.next;$('mRetry').textContent=t.retry;
+  $('gHint').textContent=t.gHint;const gl=$('gLoad');if(gl&&!gl.dataset.fail)gl.textContent=t.gLoading;
+  $('gIn').setAttribute('aria-label',t.zin);$('gOut').setAttribute('aria-label',t.zout);$('gList').setAttribute('aria-label',t.clist);
+  $('lgFew').textContent=t.few;$('lgMany').textContent=t.many;$('gGo').textContent=t.watch;
+  $('nFav').setAttribute('aria-label',t.favAdd);$('nShare').setAttribute('aria-label',t.share);$('nCast').setAttribute('aria-label',t.cast);$('nPip').setAttribute('aria-label',t.pip);
+  $('bGlobe').setAttribute('aria-label',t.globe);$('bGlobe').title=t.globe;
+  $('mCountry').textContent=t.byC;$('mGenre').textContent=t.byG;$('modes').setAttribute('aria-label',t.view);$('cats').setAttribute('aria-label',t.genre);
+  $('about').textContent=t.about;$('fData').textContent=t.fData;$('fLic').textContent=t.fLic;$('fSrc').textContent=t.fSrc;$('fMap').textContent=t.fMap;$('fPlay').textContent=t.fPlay;$('fFav').textContent=t.fFav;
+  if(META){const d=new Date(META.updated);$('upd').textContent=isNaN(d)?'':t.upd(d.toLocaleDateString(LOC[UI]))}
+  $('cTitle').textContent=t.countries;$('cq').placeholder=t.cq;$('cq').setAttribute('aria-label',t.cq);$('cClose').setAttribute('aria-label',t.close);$('lClose').setAttribute('aria-label',t.close);
+  $('lgTitle').textContent=t.langs;$('sheet').setAttribute('aria-label',t.pick);$('lsheet').setAttribute('aria-label',t.langs);
+  document.querySelectorAll('#lgs button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.ui===UI)));
+  $('navNews').querySelector('span').textContent=t.news;
+  const cv=document.querySelector('.globe canvas');if(cv)cv.setAttribute('aria-label',t.gAria);
+}
+
+/* ---------- data ---------- */
+function usable(x){
+  const d=dead[keyOf(x)];if(d&&Date.now()-d<DEAD_MS)return false;
+  if(!x.y&&x.x&&!NATIVE)return false;
+  if(!x.y&&x.s&&!NATIVE&&!HLSJS&&S.kind==='tv')return false;
+  if(x.g&&x.cc!==HOME)return false;
+  return true;
+}
+async function load(){
+  const k=S.kind;
+  const url=S.browse==='genre'?`${DATA}${k}-genre/${S.genre}.json`:`${DATA}${k}/${S.country}.json`;
+  if(S.browse==='country'&&!countOf(k,S.country))return [];
+  const raw=await getJSON(url);
+  return raw.map(o=>Object.assign({},o,{kind:k,cc:o.k||S.country}));
+}
+async function refresh(){
+  const list=$('list');list.innerHTML='<div class="empty">'+esc(L().loading)+'</div>';
+  S.cat='all';S.shown=PAGE;
+  try{const all=await load();S.items=all.filter(usable);S.hidden=all.length-S.items.length}
+  catch(e){S.items=[];S.hidden=0;list.innerHTML='<div class="empty">'+esc(L().listFail)+'</div>';return}
+  render();
+}
+
+/* ---------- list ---------- */
+function header(){
+  const t=L();
+  $('cFlag').textContent=flagOf(S.country);$('cName').textContent=nameOf(S.country);
+  $('bCountry').parentElement.style.display=S.browse==='country'&&!S.fav?'':'none';
+  $('cCnt').textContent=t.cnt(S.kind,S.items.length);
+}
+function filtered(){
+  let it=S.fav?favs.filter(f=>f.kind===S.kind):S.items;
+  if(S.cat!=='all')it=it.filter(x=>(x.c||[]).includes(S.cat));
+  const q=S.q.trim().toLowerCase();if(q)it=it.filter(x=>x.n.toLowerCase().includes(q)||(x.c||[]).some(c=>gname(c).toLowerCase().includes(q)||c.includes(q)));
+  return it;
+}
+function renderCats(){
+  const box=$('cats'),t=L();
+  if(S.browse==='genre'&&!S.fav){
+    const gs=Object.keys(META.genres[S.kind]||{});
+    box.innerHTML=gs.map(g=>`<button class="chip" data-g="${esc(g)}" aria-pressed="${g===S.genre}">${esc(gname(g))}</button>`).join('');
+    return;
+  }
+  const src=S.fav?favs.filter(f=>f.kind===S.kind):S.items,cnt={};
+  for(const x of src)for(const g of x.c||[])cnt[g]=(cnt[g]||0)+1;
+  const top=Object.keys(cnt).map(g=>[g,cnt[g]]).sort((a,b)=>b[1]-a[1]).slice(0,30);
+  box.innerHTML=top.length?`<button class="chip" data-c="all" aria-pressed="${S.cat==='all'}">${esc(t.all)} ${src.length}</button>`+top.map(([g,n])=>`<button class="chip" data-c="${esc(g)}" aria-pressed="${S.cat===g}">${esc(gname(g))} ${n}</button>`).join(''):'';
+}
+const hue=s=>{let h=0;for(const ch of s)h=(h*31+ch.codePointAt(0))>>>0;return h%360};
+const badge=x=>`<span class="lg" style="background:hsl(${hue(x.n)} 38% 42%)">${esc((x.n||'?').replace(/[^\p{L}\p{N}]/gu,'').slice(0,2).toUpperCase()||'TV')}</span>`;
+function subOf(x){
+  const parts=[];
+  if(S.browse==='genre'||S.fav)parts.push(flagOf(x.cc)+' '+nameOf(x.cc));
+  if(x.c)parts.push(x.c.map(gname).join(' · '));
+  return parts.join('  ');
+}
+let view=[];
+function itemHTML(x,i){
+  const t=L();
+  const tags=(x.g?`<span class="tag geo">${esc(t.geo)}</span>`:'')+(x.y&&!x.s?'<span class="tag ytb">YouTube</span>':'');
+  const cur=S.cur&&keyOf(S.cur)===keyOf(x);
+  return `<div class="ch${cur?' cur':''}" data-i="${i}"><button class="lgb" data-play="${i}" aria-label="${esc(t.play(x.n))}">${badge(x)}</button><button class="nm" data-play="${i}"><b>${esc(x.n)}</b><small>${tags}${esc(subOf(x))}</small></button><button class="star${isFav(x)?' on':''}" data-fav="${i}" aria-label="${esc(t.fav)}"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.6l-5.8 3.1 1.1-6.5L2.6 9.6l6.5-.9z"/></svg></button></div>`;
+}
+function render(){
+  const t=L();
+  header();renderCats();
+  view=filtered();
+  $('lTitle').textContent=S.fav?t.fav:S.browse==='genre'?gname(S.genre)+' · '+t.ww:t.list[S.kind];
+  $('lCount').textContent=t.count(view.length)+(S.hidden&&!S.fav?t.hid(S.hidden):'');
+  if(!view.length){
+    const other=Object.keys(KIND).filter(k=>k!==S.kind&&countOf(k,S.country)).map(k=>t.list[k]+' '+countOf(k,S.country)).join(', ');
+    $('list').innerHTML=`<div class="empty">${S.fav?esc(t.favEmpty):S.q?esc(t.noRes):esc(t.noneIn(nameOf(S.country),S.kind))+(other&&S.browse==='country'?'<br>'+esc(t.instead(other)):'')}</div>`;return}
+  $('list').innerHTML=view.slice(0,S.shown).map(itemHTML).join('')+(view.length>S.shown?`<button class="more" id="more">${esc(t.more(view.length-S.shown))}</button>`:'');
+}
+
+/* ---------- player ---------- */
+const v=$('v');
+let yt=null;
+function showMsg(tt,p,next){$('msgT').textContent=tt;$('msgP').textContent=p;$('mNext').hidden=next===false;$('msg').hidden=false;$('spin').hidden=true}
+function stop(){
+  clearTimeout(S.to);
+  if(S.hls){S.hls.destroy();S.hls=null}
+  v.pause();v.removeAttribute('src');try{v.load()}catch(e){}
+  if(yt){yt.parentNode.removeChild(yt);yt=null}
+  const ra=document.querySelector('.radio-art');if(ra)ra.parentNode.removeChild(ra);
+}
+function srcs(x){return (x.s||[]).map(u=>({t:'h',u})).concat((x.y||[]).map(u=>({t:'y',u})))}
+function setNow(x){
+  $('now').hidden=false;$('nName').textContent=x.n;
+  $('nSub').textContent=[flagOf(x.cc)+' '+nameOf(x.cc),(x.c||[]).map(gname).join(' · ')].filter(Boolean).join('  ·  ');
+  const lo=$('nLogo');lo.style.background=`hsl(${hue(x.n)} 38% 42%)`;lo.className='lg';lo.textContent=(x.n||'?').replace(/[^\p{L}\p{N}]/gu,'').slice(0,2).toUpperCase()||'TV';
+  $('nFav').classList.toggle('on',isFav(x));
+  chrome();
+}
+function play(x,si){
+  si=si||0;
+  if(!x)return;
+  const list=srcs(x);
+  if(si>=list.length)return fail(x);
+  S.cur=x;S.si=si;stop();hideGlobe();
+  document.body.classList.add('playing');
+  $('msg').hidden=true;$('spin').hidden=false;
+  setNow(x);
+  const src=list[si];
+  $('nPip').hidden=!(document.pictureInPictureEnabled&&src.t==='h'&&x.kind==='tv');
+  $('nCast').hidden=!(src.t==='h'&&(window.WebKitPlaybackTargetAvailabilityEvent||('remote' in v)));
+  if(src.t==='y'){
+    yt=document.createElement('iframe');yt.className='yt';
+    yt.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';yt.allowFullscreen=true;
+    yt.referrerPolicy='strict-origin-when-cross-origin';
+    yt.src=src.u+(src.u.indexOf('?')>-1?'&':'?')+'autoplay=1&playsinline=1&rel=0&modestbranding=1&hl='+UI;
+    yt.onload=()=>{$('spin').hidden=true};
+    $('screen').insertBefore(yt,$('spin'));
+  }else{
+    if(x.kind==='radio'){const a=document.createElement('div');a.className='radio-art';a.innerHTML=`<div><b>${esc(x.n)}</b><span>${esc(flagOf(x.cc)+' '+nameOf(x.cc))}</span><div class="eq"><i></i><i style="animation-delay:.2s"></i><i style="animation-delay:.4s"></i><i style="animation-delay:.1s"></i><i style="animation-delay:.3s"></i></div></div>`;$('screen').insertBefore(a,$('spin'))}
+    const isHls=/\.m3u8?(\?|$)/i.test(src.u)||(x.kind==='tv'&&!/\.(mp4|webm|mp3|aac|ogg)(\?|$)/i.test(src.u));
+    if(isHls&&!NATIVE&&HLSJS){
+      const h=new Hls({enableWorker:true,lowLatencyMode:true,manifestLoadingMaxRetry:1,levelLoadingMaxRetry:2,fragLoadingMaxRetry:2});S.hls=h;
+      h.on(Hls.Events.ERROR,(_,d)=>{if(!d.fatal||S.cur!==x||S.si!==si)return;if(d.type===Hls.ErrorTypes.MEDIA_ERROR&&!h._rec){h._rec=1;h.recoverMediaError();return}play(x,si+1)});
+      h.loadSource(src.u);h.attachMedia(v);
+    }else{v.src=src.u}
+    v.muted=false;
+    const pr=v.play();
+    if(pr&&pr.catch)pr.catch(e=>{if(e&&e.name==='NotAllowedError'){v.muted=true;const p2=v.play();if(p2&&p2.then)p2.then(()=>toast(L().unmute)).catch(()=>{$('spin').hidden=true})}});
+    S.to=setTimeout(()=>{if(S.cur===x&&S.si===si&&v.readyState<2&&$('msg').hidden&&!v.paused)play(x,si+1)},15000);
+  }
+  markCur();
+  history.replaceState(null,'','#'+`${x.kind}/${S.fav?'fav':S.browse==='genre'?'g-'+S.genre:S.country}/${encodeURIComponent(x.i)}`);
+  store.set('last',{kind:S.kind,browse:S.browse,country:S.country,genre:S.genre});
+}
+function fail(x){
+  if(S.cur!==x)return;stop();
+  dead[keyOf(x)]=Date.now();store.set('dead',dead);
+  showMsg(L().deadT,x.g?L().deadGeo:L().deadOff);
+  const i=view.findIndex(y=>keyOf(y)===keyOf(x));
+  if(i>-1){S.items=S.items.filter(y=>keyOf(y)!==keyOf(x));S.hidden++;const keep=S.shown;render();S.shown=keep;S.nextIdx=i}
+}
+v.addEventListener('playing',()=>{$('spin').hidden=true;$('msg').hidden=true;clearTimeout(S.to)});
+v.addEventListener('waiting',()=>{if($('msg').hidden)$('spin').hidden=false});
+v.addEventListener('error',()=>{const x=S.cur;if(!x||S.hls||!v.getAttribute('src'))return;play(x,S.si+1)});
+function markCur(){document.querySelectorAll('.ch.cur').forEach(e=>e.classList.remove('cur'));const i=view.findIndex(x=>S.cur&&keyOf(x)===keyOf(S.cur));if(i>-1){const el=document.querySelector(`.ch[data-i="${i}"]`);if(el)el.classList.add('cur')}}
+function step(d){
+  if(!view.length)return;
+  let i=view.findIndex(x=>S.cur&&keyOf(x)===keyOf(S.cur));
+  if(i<0)i=(S.nextIdx==null?0:S.nextIdx)-(d>0?1:0);
+  S.nextIdx=null;i=(i+d+view.length)%view.length;
+  if(i>=S.shown){S.shown=i+PAGE;render()}
+  play(view[i]);
+}
+
+/* ---------- globe (canvas: light on every phone, iPhone included) ---------- */
+const G={on:true,ready:false,rot:[-127,-20],spin:true,k:1};
+const darkQ=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):null;
+const isDark=()=>{const th=document.documentElement.getAttribute('data-theme');return th?th==='dark':!!(darkQ&&darkQ.matches)};
+function showGlobe(){
+  stop();S.cur=null;document.body.classList.remove('playing');
+  $('now').hidden=true;$('msg').hidden=true;$('spin').hidden=true;$('globe').hidden=false;G.on=true;
+  chrome();markCur();
+  if(!G.ready)initGlobe();else{G.resize();G.paint();G.select(S.country,true);G.loop()}
+}
+function hideGlobe(){$('globe').hidden=true;G.on=false}
+async function initGlobe(){
+  if(G.busy)return;G.busy=true;
+  try{
+    await loadScript(LIB.d3);await loadScript(LIB.topo);
+    const world=await getJSON(LIB.world);
+    const feats=topojson.feature(world,world.objects.countries).features;
+    const byName={'Kosovo':'xk','N. Cyprus':'cy','Somaliland':'so'};
+    for(const f of feats)f.cc=N2A[String(+f.id)]||byName[f.properties.name]||null;
+    const box=$('globe');const l0=$('gLoad');if(l0)l0.parentNode.removeChild(l0);
+    const cv=document.createElement('canvas');cv.setAttribute('role','img');cv.setAttribute('aria-label',L().gAria);
+    box.insertBefore(cv,box.firstChild);
+    const ctx=cv.getContext('2d');
+    const proj=d3.geoOrthographic().clipAngle(90).precision(1);
+    const path=d3.geoPath(proj,ctx);
+    const grat=d3.geoGraticule10(),sphere={type:'Sphere'};
+    const PAL={
+      light:{ramp:['#fff1bd','#ffd84a','#f5a400','#c96a00'],glow:'rgba(255,216,74,0.45)',o0:'#f4f7fa',o1:'#cdd7e1',grid:'rgba(16,20,24,0.06)',edge:'#ffffff',land:'#e4e9ee',hov:'#101418',sel:'#101418',shade:'rgba(16,20,24,0.16)'},
+      dark:{ramp:['#4a3d12','#9a7a12','#e0b520','#fff0a8'],glow:'rgba(255,216,74,0.22)',o0:'#24303c',o1:'#0f151c',grid:'rgba(255,255,255,0.06)',edge:'#101418',land:'#2a323c',hov:'#ffd84a',sel:'#ffffff',shade:'rgba(0,0,0,0.38)'}
+    };
+    let P=PAL[isDark()?'dark':'light'],ramp=d3.interpolateRgbBasis(P.ramp);
+    let W=0,H=0,base=1,dpr=1,fill={},hov=null,sel=null,raf=0,last=0;
+    const cx=()=>W/2,cy=()=>H/2+6;
+    function draw(){
+      proj.rotate(G.rot);
+      ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+      const r=proj.scale();
+      let g=ctx.createRadialGradient(cx(),cy(),r*.9,cx(),cy(),r*1.12);
+      g.addColorStop(0,P.glow);g.addColorStop(1,'rgba(255,216,74,0)');
+      ctx.fillStyle=g;ctx.beginPath();ctx.arc(cx(),cy(),r*1.12,0,7);ctx.fill();
+      g=ctx.createRadialGradient(cx()-r*.3,cy()-r*.38,0,cx(),cy(),r);
+      g.addColorStop(0,P.o0);g.addColorStop(1,P.o1);
+      ctx.fillStyle=g;ctx.beginPath();path(sphere);ctx.fill();
+      ctx.strokeStyle=P.grid;ctx.lineWidth=.6;ctx.beginPath();path(grat);ctx.stroke();
+      ctx.strokeStyle=P.edge;ctx.lineWidth=.6;
+      for(const f of feats){ctx.beginPath();path(f);ctx.fillStyle=fill[f.cc]||P.land;ctx.fill();ctx.stroke()}
+      if(hov&&hov!==sel){ctx.strokeStyle=P.hov;ctx.lineWidth=1.3;ctx.beginPath();path(hov);ctx.stroke()}
+      if(sel){ctx.strokeStyle=P.sel;ctx.lineWidth=2.2;ctx.beginPath();path(sel);ctx.stroke()}
+      g=ctx.createRadialGradient(cx()-r*.3,cy()-r*.4,0,cx(),cy(),r);
+      g.addColorStop(0,'rgba(255,255,255,0.14)');g.addColorStop(.62,'rgba(255,255,255,0)');g.addColorStop(1,P.shade);
+      ctx.fillStyle=g;ctx.beginPath();path(sphere);ctx.fill();
+    }
+    G.resize=()=>{
+      W=box.clientWidth;H=box.clientHeight;if(!W||!H)return;
+      dpr=Math.min(window.devicePixelRatio||1,2);
+      cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);cv.style.width=W+'px';cv.style.height=H+'px';
+      base=Math.min(W,H)/2*.84;proj.translate([cx(),cy()]).scale(base*G.k);draw();
+    };
+    G.paint=()=>{
+      P=PAL[isDark()?'dark':'light'];ramp=d3.interpolateRgbBasis(P.ramp);
+      const cnt=META.count[S.kind]||{},vals=Object.keys(cnt).map(k=>cnt[k]),mx=Math.max.apply(null,[1].concat(vals)),lm=Math.log(mx+1);
+      fill={};for(const k in cnt)if(cnt[k])fill[k]=ramp(Math.log(cnt[k]+1)/lm);
+      if(S.country)pill(S.country);draw();
+    };
+    if(darkQ){const re=()=>{if(G.ready)G.paint()};if(darkQ.addEventListener)darkQ.addEventListener('change',re);else if(darkQ.addListener)darkQ.addListener(re)}
+    function pill(cc){
+      const n=countOf(S.kind,cc);
+      $('gFl').textContent=flagOf(cc);$('gNm').textContent=nameOf(cc);$('gN').textContent=n?L().cnt(S.kind,n):L().none(S.kind);$('gPill').hidden=false;
+    }
+    G.pill=()=>{if(S.country)pill(S.country)};
+    function animate(to,ms,done){
+      const r0=G.rot.slice(),k0=G.k,t0=performance.now();
+      const it=d3.interpolate(r0,to.rot||r0),ik=d3.interpolateNumber(k0,to.k||k0);
+      G.anim=true;
+      (function f(now){const t=Math.min(1,(now-t0)/ms),e=d3.easeCubicInOut(t);G.rot=it(e);G.k=ik(e);proj.scale(base*G.k);draw();if(t<1&&G.anim)requestAnimationFrame(f);else{G.anim=false;if(done)done()}})(t0);
+    }
+    G.select=(cc,fly)=>{
+      sel=feats.find(f=>f.cc===cc)||null;pill(cc);draw();
+      if(sel&&fly){G.spin=false;const c=d3.geoCentroid(sel);animate({rot:[-c[0],Math.max(-60,Math.min(60,-c[1]))]},1000)}
+    };
+    function hit(x,y){
+      const dx=x-cx(),dy=y-cy();if(dx*dx+dy*dy>proj.scale()*proj.scale())return null;
+      const ll=proj.invert([x,y]);if(!ll)return null;
+      for(const f of feats)if(f.cc&&d3.geoContains(f,ll))return f;
+      return null;
+    }
+    const tip=$('gTip');
+    let down=null;
+    const pos=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+    cv.addEventListener('pointerdown',e=>{down={id:e.pointerId,x:e.clientX,y:e.clientY,px:e.clientX,py:e.clientY,moved:false};G.anim=false});
+    cv.addEventListener('pointermove',e=>{
+      if(down&&down.id===e.pointerId){
+        const ddx=e.clientX-down.px,ddy=e.clientY-down.py;down.px=e.clientX;down.py=e.clientY;
+        if(!down.moved&&Math.hypot(e.clientX-down.x,e.clientY-down.y)>6){down.moved=true;G.spin=false;tip.hidden=true;try{cv.setPointerCapture(e.pointerId)}catch(_){}}
+        if(down.moved){const s=57/proj.scale();G.rot=[G.rot[0]+ddx*s,Math.max(-85,Math.min(85,G.rot[1]-ddy*s))];draw()}
+        return;
+      }
+      if(e.pointerType!=='mouse')return;
+      const p=pos(e),f=hit(p[0],p[1]);
+      if(f!==hov){hov=f;cv.style.cursor=f?'pointer':'grab';draw()}
+      if(f){tip.hidden=false;tip.style.left=p[0]+'px';tip.style.top=p[1]+'px';const n=countOf(S.kind,f.cc);tip.textContent=`${flagOf(f.cc)} ${nameOf(f.cc)} · ${n?L().cnt(S.kind,n):L().none(S.kind)}`}else tip.hidden=true;
+    });
+    const end=e=>{
+      if(!down||down.id!==e.pointerId)return;
+      const wasTap=!down.moved&&e.type==='pointerup';down=null;
+      if(wasTap){const p=pos(e),f=hit(p[0],p[1]);if(f){tip.hidden=true;pickCountry(f.cc,false)}}
+    };
+    cv.addEventListener('pointerup',end);cv.addEventListener('pointercancel',end);
+    cv.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){hov=null;tip.hidden=true;draw()}});
+    const zoomBy=m=>{G.spin=false;animate({k:Math.max(.8,Math.min(8,G.k*m))},250)};
+    cv.addEventListener('wheel',e=>{e.preventDefault();G.spin=false;G.k=Math.max(.8,Math.min(8,G.k*Math.pow(2,-e.deltaY*.002)));proj.scale(base*G.k);draw()},{passive:false});
+    $('gIn').onclick=()=>zoomBy(1.6);
+    $('gOut').onclick=()=>zoomBy(1/1.6);
+    let vis=true;
+    if(window.IntersectionObserver)new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis)G.loop()}).observe(box);
+    G.loop=()=>{
+      if(raf)return;
+      raf=requestAnimationFrame(function tick(now){
+        raf=0;
+        if(!G.on||!G.spin||document.hidden||!vis)return;
+        if(now-last>=33){G.rot=[G.rot[0]+.25*Math.min(3,(now-last)/33||1),G.rot[1]];last=now;if(!G.anim&&!down)draw()}
+        raf=requestAnimationFrame(tick);
+      });
+    };
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden)G.loop()});
+    if(window.ResizeObserver)new ResizeObserver(()=>{if(G.on)G.resize()}).observe(box);
+    else window.addEventListener('resize',()=>{if(G.on)G.resize()});
+    G.ready=true;
+    const f0=feats.find(f=>f.cc===(S.country||HOME));if(f0){const c=d3.geoCentroid(f0);G.rot=[-c[0]-25,Math.max(-50,Math.min(50,-c[1]))]}
+    sel=feats.find(f=>f.cc===S.country)||null;
+    G.resize();G.paint();G.loop();
+  }catch(e){const l=$('gLoad');if(l){l.dataset.fail='1';l.textContent=L().gFail}}
+  G.busy=false;
+}
+function pickCountry(cc,fly){
+  if(fly==null)fly=true;
+  S.country=cc;S.browse='country';S.fav=false;$('bFav').classList.remove('on');
+  $('mCountry').setAttribute('aria-pressed',true);$('mGenre').setAttribute('aria-pressed',false);
+  store.set('country',cc);
+  if(G.ready)G.select(cc,fly);
+  refresh();
+}
+$('gGo').onclick=()=>{$('side').scrollIntoView({behavior:'smooth'})};
+$('gList').onclick=()=>openSheet();
+$('bGlobe').onclick=()=>{showGlobe();scrollTo({top:0,behavior:'smooth'})};
+
+/* ---------- UI ---------- */
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),1800)}
+function toggleFav(x){
+  if(isFav(x))favs=favs.filter(f=>keyOf(f)!==keyOf(x));else favs.unshift(Object.assign({},x));
+  store.set('favs2',favs);toast(isFav(x)?L().favOn:L().favOff);
+  if(S.cur&&keyOf(S.cur)===keyOf(x))$('nFav').classList.toggle('on',isFav(x));
+}
+$('list').addEventListener('click',e=>{
+  if(e.target.id==='more'){S.shown+=PAGE;render();return}
+  const p=e.target.closest('[data-play]'),f=e.target.closest('[data-fav]');
+  if(f){const x=view[+f.dataset.fav];toggleFav(x);f.classList.toggle('on',isFav(x));if(S.fav)render();return}
+  if(p){play(view[+p.dataset.play]);$('stage').scrollIntoView({behavior:'smooth',block:'start'})}
+});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;if(b.dataset.g){S.genre=b.dataset.g;refresh()}else{S.cat=b.dataset.c;S.shown=PAGE;render()}});
+function setKind(k){
+  S.kind=k;document.querySelectorAll('#kinds button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+  if(S.browse==='genre')S.genre=KIND[k].def;
+  S.fav=false;$('bFav').classList.remove('on');chrome();
+  if(G.ready)G.paint();
+  refresh();
+}
+document.querySelectorAll('#kinds button').forEach(b=>b.onclick=()=>setKind(b.dataset.k));
+function setBrowse(b){S.browse=b;S.fav=false;$('bFav').classList.remove('on');$('mCountry').setAttribute('aria-pressed',b==='country');$('mGenre').setAttribute('aria-pressed',b==='genre');if(b==='genre'&&!(S.genre in (META.genres[S.kind]||{})))S.genre=KIND[S.kind].def;refresh()}
+$('mCountry').onclick=()=>setBrowse('country');$('mGenre').onclick=()=>setBrowse('genre');
+$('bFav').onclick=()=>{S.fav=!S.fav;$('bFav').classList.toggle('on',S.fav);S.cat='all';S.shown=PAGE;render();if(S.fav)$('side').scrollIntoView({behavior:'smooth'})};
+let qt;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{S.q=e.target.value;S.shown=PAGE;render()},150)});
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.target.blur();$('side').scrollIntoView({behavior:'smooth'})}});
+$('mNext').onclick=()=>step(1);$('mRetry').onclick=()=>{if(!S.cur)return;delete dead[keyOf(S.cur)];store.set('dead',dead);play(S.cur,0)};
+$('nFav').onclick=()=>{if(S.cur)toggleFav(S.cur)};
+$('nShare').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);toast(L().copied)}catch(e){toast(L().copyFail)}};
+$('nPip').onclick=async()=>{try{document.pictureInPictureElement?await document.exitPictureInPicture():await v.requestPictureInPicture()}catch(e){toast(L().pipFail)}};
+$('nCast').onclick=async()=>{try{if(v.webkitShowPlaybackTargetPicker)v.webkitShowPlaybackTargetPicker();else await v.remote.prompt()}catch(e){toast(L().castFail)}};
+$('navTv').onclick=e=>{e.preventDefault();history.replaceState(null,'',location.pathname);showGlobe();scrollTo({top:0,behavior:'smooth'})};
+$('bCountry').onclick=()=>openSheet();
+
+/* language: same choice as the news page */
+const lsheet=$('lsheet');
+$('lang').onclick=()=>lsheet.classList.add('open');
+$('lClose').onclick=()=>lsheet.classList.remove('open');
+lsheet.addEventListener('click',e=>{if(e.target===lsheet){lsheet.classList.remove('open');return}const b=e.target.closest('[data-ui]');if(!b)return;UI=b.dataset.ui;news.set('ui',UI);setRegion();lsheet.classList.remove('open');chrome();if(META){render();if(G.ready){G.pill()}if(S.cur)setNow(S.cur)}});
+
+/* country sheet: every country in the world */
+function renderGrid(){
+  const q=$('cq').value.trim().toLowerCase();
+  const all=Object.keys(META.countries).map(cc=>({cc,nm:nameOf(cc),en:META.countries[cc][0],n:countOf(S.kind,cc)}));
+  all.sort((a,b)=>(!b.n-!a.n)||a.nm.localeCompare(b.nm,LOC[UI]));
+  $('cGrid').innerHTML=all.filter(c=>!q||c.nm.toLowerCase().includes(q)||c.en.toLowerCase().includes(q)||c.cc===q).map(c=>`<button class="cty${c.n?'':' zero'}" data-c="${esc(c.cc)}" aria-pressed="${c.cc===S.country}"><span class="fl">${flagOf(c.cc)}</span><span>${esc(c.nm)}</span><em>${c.n||'–'}</em></button>`).join('');
+}
+const sheet=$('sheet');
+function openSheet(){sheet.classList.add('open');$('cq').value='';renderGrid();if(window.matchMedia&&matchMedia('(min-width:760px)').matches)$('cq').focus()}
+$('cClose').onclick=()=>sheet.classList.remove('open');
+sheet.addEventListener('click',e=>{if(e.target===sheet)sheet.classList.remove('open');const b=e.target.closest('.cty');if(b){sheet.classList.remove('open');pickCountry(b.dataset.c,true);if(!$('globe').hidden)scrollTo({top:0,behavior:'smooth'})}});
+$('cq').addEventListener('input',renderGrid);
+addEventListener('keydown',e=>{if(e.key==='Escape'){sheet.classList.remove('open');lsheet.classList.remove('open')}if(/input/i.test((document.activeElement&&document.activeElement.tagName)||''))return;if(e.key==='ArrowDown'||e.key==='PageDown'){e.preventDefault();step(1)}if(e.key==='ArrowUp'||e.key==='PageUp'){e.preventDefault();step(-1)}});
+$('yr').textContent=new Date().getFullYear();
+chrome();
+
+/* boot */
+(async()=>{
+  try{META=await getJSON(DATA+'meta.json')}catch(e){$('list').innerHTML='<div class="empty">'+esc(L().metaFail)+'</div>';return}
+  HOME=detectHome();
+  S.country=store.get('country',null)||HOME;
+  if(!META.countries[S.country])S.country=HOME;
+  const m=location.hash.slice(1).split('/');let want=null;
+  if(KIND[m[0]]){
+    S.kind=m[0];document.querySelectorAll('#kinds button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===S.kind));
+    if(m[1]&&m[1].indexOf('g-')===0){S.browse='genre';S.genre=m[1].slice(2);$('mCountry').setAttribute('aria-pressed',false);$('mGenre').setAttribute('aria-pressed',true)}
+    else if(m[1]&&META.countries[m[1]])S.country=m[1];
+    want=m[2]?decodeURIComponent(m[2]):null;
+  }
+  chrome();
+  await refresh();
+  const x=want&&(S.items.find(i=>i.i===want)||favs.find(f=>f.i===want));
+  if(x)play(x);else initGlobe();
+})();
+}
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("../sw.js",{scope:"../"}).catch(function(){})})}</script>
+</body></html>

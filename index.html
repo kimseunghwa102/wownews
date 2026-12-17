@@ -113,6 +113,13 @@ header.top{padding:18px 0 8px}
 .lg button:hover,.lg button[aria-current=true]{border-color:var(--ink)}
 @supports not (aspect-ratio:1){.tools>*+*,.tape>*+*,.tabs .row>*+*,.act>*+*,.chips>*+*,.tw>*+*{margin-left:6px}.lg>*+*{margin-top:10px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.appnav{position:fixed;left:0;right:0;bottom:0;z-index:18;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.appnav .in{max-width:760px;margin:0 auto;display:flex}
+.appnav a{flex:1;height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;color:var(--mut);font-size:11.5px;font-weight:700}
+.appnav a svg{width:24px;height:24px}
+.appnav a[aria-current=page]{color:var(--ink)}
+body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
+.new{bottom:calc(76px + env(safe-area-inset-bottom))}
 </style></head><body>
 <div class="wrap">
 <header class="top">
@@ -137,6 +144,10 @@ header.top{padding:18px 0 8px}
 </main>
 <div class="sheet" id="csheet"><div class="in"><div class="chd"><h2 id="catt"></h2><button class="ebtn" id="cedit"></button></div><p class="chint" id="chint"></p><div id="cats"></div></div></div>
 <div class="sheet" id="sheet"><div class="in"><h2 id="pastt"></h2><div id="eds"></div></div></div>
+<nav class="appnav" aria-label="WOW News"><div class="in">
+ <a href="./" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7.5 9h6M7.5 12.5h6M7.5 16h4"/></svg><span id="navNewsL">뉴스</span></a>
+ <a href="tv/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="m8.5 2.5 3.5 3.5 3.5-3.5"/></svg><span>TV</span></a>
+</div></nav>
 <button class="new" id="newb"></button>
 <div class="welcome" id="welcome" role="dialog" aria-modal="true" aria-labelledby="wt"><div class="box">
  <button class="ib wx" id="wclose" aria-label="Close">✕</button>
@@ -158,6 +169,7 @@ if(!Array.prototype.flatMap){Array.prototype.flatMap=function(f,t){return [].con
     document.documentElement.lang = st.ui;
     $("bsub").textContent = t.bsub;
     $("langl").textContent = t.lang;
+    $("navNewsL").textContent = { ko: "뉴스", en: "News", ja: "ニュース", vi: "Tin tức" }[st.ui] || "뉴스";
     $("lang").setAttribute("aria-label", t.langs);
     $("fsd").setAttribute("aria-label", t.smaller);
     $("fsu").setAttribute("aria-label", t.larger);
