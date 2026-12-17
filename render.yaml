@@ -1,0 +1,17 @@
+# Render Blueprint: WOW News (뉴스 + 라이브 TV) as a free static site.
+# In Render: New > Blueprint > pick this repo. Every push (incl. the daily
+# edition commit) redeploys automatically. GitHub Pages keeps working too.
+services:
+  - type: web
+    name: wow-news
+    runtime: static
+    buildCommand: echo "static site, no build"
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /sw.js
+        name: Cache-Control
+        value: no-cache
+      - path: /data/*
+        name: Cache-Control
+        value: no-cache
