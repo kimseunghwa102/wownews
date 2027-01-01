@@ -1,4 +1,4 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<!doctype html><html lang="ko" data-theme="dark"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>파워맵 · 와우뉴스</title>
 <meta name="description" content="와우뉴스 파워맵: 65개 나라 재벌 가문·기업 지분·정치인·엘리트 포럼의 관계 지도">
@@ -28,7 +28,7 @@ html,body{margin:0;height:100%;background:#010604;overflow:hidden;font-family:sy
 <script>
 (function(){
  var PM='https://kimseunghwa102.github.io/powermap/';
- function g(k){try{var v=localStorage.getItem(k);try{return JSON.parse(v)}catch(x){return v}}catch(e){return null}}var th=g('md:theme');if(th==='light'||th==='dark')document.documentElement.dataset.theme=th;
+ function g(k){try{var v=localStorage.getItem(k);try{return JSON.parse(v)}catch(x){return v}}catch(e){return null}}document.documentElement.dataset.theme='dark';
  var ui=g('md:ui')||(navigator.language||'').slice(0,2)||'ko';
  var L={ko:['뉴스','TV','파워맵'],en:['News','TV','PowerMap'],ja:['ニュース','TV','パワーマップ'],vi:['Tin tức','TV','PowerMap']}[ui]||['뉴스','TV','파워맵'];
  ['nNews','nTv','nPm'].forEach(function(id,i){document.getElementById(id).querySelector('span').textContent=L[i]});
